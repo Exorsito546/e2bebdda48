@@ -1,0 +1,713 @@
+{
+ "format": 1,
+ "number": 4,
+ "modules": [
+  {
+   "id": "avisos_cuarto",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.4,<1",
+     "requires": {},
+     "events": [
+      "SENSOR_READING"
+     ],
+     "publishes": [
+      "CUARTO_*"
+     ],
+     "devices": [
+      "humedad",
+      "temperatura"
+     ],
+     "data": "Los límites que elegiste.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "avisos_cuarto-1.0.0.vanta",
+     "size": 4043,
+     "sha256": "0c0b7e79375e697e4d2496fdc27fe472c9de90f503a0d26542454ea20c98961c"
+    }
+   ],
+   "name": "Avisos del cuarto",
+   "summary": "Te avisa si el cuarto se pone muy frío, caliente, húmedo o seco.",
+   "description": "Vigila la temperatura y la humedad con los límites que tú pongas y deja un aviso en Inicio cuando se pasan. Espera cinco minutos seguidos para no avisar por un cambio momentáneo.",
+   "category": "Casa",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1d5f55'/><path d='M27 14a6 6 0 0 1 12 0v22a11 11 0 1 1-12 0z' fill='#e9f1f0'/><circle cx='33' cy='45' r='6' fill='#e76624'/><path d='M33 45V24' stroke='#e76624' stroke-width='4' stroke-linecap='round'/></svg>"
+  },
+  {
+   "id": "contactos",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.6,<1",
+     "requires": {},
+     "events": [
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "CONTACTO_*"
+     ],
+     "devices": [
+      "rele"
+     ],
+     "data": "Los horarios y límites de cada contacto.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "contactos-1.0.0.vanta",
+     "size": 5610,
+     "sha256": "5ead7726c0eb8ffb0f481b4e8fe713192db470b33e80de390acff9c5ec361569"
+    },
+    {
+     "version": "1.0.1",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.6,<1",
+     "requires": {},
+     "events": [
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "CONTACTO_*"
+     ],
+     "devices": [
+      "rele"
+     ],
+     "data": "Los horarios y límites de cada contacto.",
+     "data_version": 1,
+     "changes": "La placa también apaga cada relé a su hora, aunque VANTA se caiga.",
+     "file": "contactos-1.0.1.vanta",
+     "size": 5744,
+     "sha256": "b1874a061d9aa429b4d7365a9ba363351e5151e3b4195f9cf307a83830d2e35c"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.8,<1",
+     "requires": {},
+     "events": [
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "CONTACTO_*"
+     ],
+     "devices": [
+      "rele"
+     ],
+     "needs": [
+      "rele"
+     ],
+     "data": "Los horarios y límites de cada contacto.",
+     "data_version": 1,
+     "changes": "Espera a que VANTA reconozca su placa y trae la guía para conectarla.",
+     "file": "contactos-1.1.0.vanta",
+     "size": 6345,
+     "sha256": "860b08a9429753dc14a69bc06cb432e4df52c9e3ebff76e6e11d102e76225fb7"
+    }
+   ],
+   "name": "Contactos",
+   "summary": "Contactos inteligentes y relés, con horarios y apagado automático.",
+   "description": "Enciende y apaga lo que tengas enchufado, déjalo un rato, ponle horario o haz que se apague cuando no hay nadie. Nada se enciende solo hasta que tú lo permites en cada contacto, y al reiniciar VANTA nunca se encienden por su cuenta. No lo uses con calefactores ni aparatos que sean peligrosos sin alguien cerca.",
+   "category": "Casa",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#8a4a1c'/><rect x='15' y='15' width='34' height='34' rx='9' fill='#f3e6d6'/><rect x='24' y='25' width='4.5' height='11' rx='2' fill='#5a2f10'/><rect x='35.5' y='25' width='4.5' height='11' rx='2' fill='#5a2f10'/><path d='M28 42a4 4 0 0 1 8 0z' fill='#5a2f10'/></svg>",
+   "guide": {
+    "board": "Una ESP32-S3 (o ESP32 WROOM) nueva, solo para luces y relés. No es la de sensores ni las de las peceras.",
+    "firmware": "VANTA_LUCES_RELES 0.1.0, que se carga desde la compu. Ya compila, pero aún no se prueba en una placa real.",
+    "parts": [
+     "Módulo de 1 a 4 relés que se active con nivel alto de 3.3 V (los que traen puente H/L, en H)",
+     "Cables para la placa"
+    ],
+    "pins": [
+     [
+      "Pin 4",
+      "IN1 del módulo de relés"
+     ],
+     [
+      "Pin 16",
+      "IN2"
+     ],
+     [
+      "Pin 17",
+      "IN3"
+     ],
+     [
+      "Pin 21",
+      "IN4"
+     ],
+     [
+      "5V (VIN)",
+      "VCC del módulo"
+     ],
+     [
+      "GND",
+      "GND del módulo"
+     ]
+    ],
+    "steps": [
+     "Con todo desconectado, haz las conexiones de la tabla.",
+     "Carga el programa en la placa.",
+     "Pruébalo primero sin nada enchufado: el relé hace clic.",
+     "Conéctala a la corriente. Aparece sola en Dispositivos como «Luces y relés».",
+     "Toca «Permitir»: VANTA la enlaza y ninguna otra podrá hacerse pasar por ella.",
+     "Regresa a Módulos y toca «Activar»."
+    ],
+    "warnings": [
+     "Corriente de casa: nunca la cablees enchufada. Va en caja cerrada, con fusible y lejos del agua. Si no lo has hecho antes, que lo haga alguien que sepa.",
+     "No lo uses con calefactores ni con nada peligroso sin alguien cerca."
+    ]
+   }
+  },
+  {
+   "id": "demo_movimiento",
+   "versions": [
+    {
+     "version": "1.2.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.4,<1",
+     "requires": {},
+     "events": [
+      "MOTION_DETECTED"
+     ],
+     "publishes": [
+      "DEMO_*"
+     ],
+     "devices": [
+      "luz"
+     ],
+     "data": "Cuántas veces ha detectado movimiento.",
+     "data_version": 1,
+     "changes": "Primera versión en la tienda.",
+     "file": "demo_movimiento-1.2.0.vanta",
+     "size": 1984,
+     "sha256": "ab40d09a5adc51ef7ac117a9e30600f941b1917cc0b31e331d750dcd0f0509ee"
+    }
+   ],
+   "name": "Luz con movimiento",
+   "summary": "Un destello de luz cuando alguien se mueve.",
+   "description": "Cuando un sensor detecta movimiento, pide un destello a la tira de luz que haya. Sin tira conectada solo lleva la cuenta. Sirve de ejemplo para hacer otros módulos.",
+   "category": "Casa",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#5b4312'/><path d='M36 8L16 36h13l-3 20 22-30H34z' fill='#ffb454'/></svg>"
+  },
+  {
+   "id": "descansos",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.8,<1",
+     "requires": {
+      "sensores": ">=1.0"
+     },
+     "events": [
+      "PRESENCIA_*"
+     ],
+     "publishes": [
+      "DESCANSO_*"
+     ],
+     "devices": [
+      "movimiento"
+     ],
+     "talks": [
+      "sensores"
+     ],
+     "data": "Cada cuánto avisar y los minutos de hoy.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "descansos-1.0.0.vanta",
+     "size": 3554,
+     "sha256": "39ab086cbe5454ba327714ad39b6816f73573d1405bef6edea99352c5fb25cec"
+    }
+   ],
+   "name": "Descansos",
+   "summary": "Te recuerda levantarte cuando llevas mucho rato en el cuarto.",
+   "description": "Usa el sensor de movimiento para saber cuánto llevas aquí sin parar y te avisa en el teléfono que toca estirarse o tomar agua. Si sales un rato, la cuenta empieza de nuevo. No avisa de noche ni si no quieres.",
+   "category": "Bienestar",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#2d6b3f'/><path d='M16 26h26v12a11 11 0 0 1-11 11h-4a11 11 0 0 1-11-11z' fill='#f1f5e6'/><path d='M42 29h4a6 6 0 0 1 0 12h-5' fill='none' stroke='#f1f5e6' stroke-width='4'/><path d='M23 20c-3-4 3-5 0-9M33 20c-3-4 3-5 0-9' fill='none' stroke='#ffb454' stroke-width='3.5' stroke-linecap='round'/></svg>\n"
+  },
+  {
+   "id": "luces",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.6,<1",
+     "requires": {},
+     "events": [
+      "CUARTO_AVISO",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "LUZ_*",
+      "PECERA_*",
+      "POWER_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [],
+     "devices": [
+      "luz"
+     ],
+     "talks": [
+      "sensores"
+     ],
+     "data": "La escena, el brillo y a qué reaccionan.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "luces-1.0.0.vanta",
+     "size": 7195,
+     "sha256": "b63cd5c479d486e73fe139eda3052cfac0f00f03ddd4468dca064b8704734c68"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.8,<1",
+     "requires": {},
+     "events": [
+      "CUARTO_AVISO",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "LUZ_*",
+      "PECERA_*",
+      "POWER_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [],
+     "devices": [
+      "luz"
+     ],
+     "talks": [
+      "sensores"
+     ],
+     "needs": [
+      "luz"
+     ],
+     "data": "La escena, el brillo y a qué reaccionan.",
+     "data_version": 1,
+     "changes": "Espera a que VANTA reconozca su placa y trae la guía para conectarla.",
+     "file": "luces-1.1.0.vanta",
+     "size": 7882,
+     "sha256": "fea25e06b0121863921e20e9ffb4047b90844977a7eadea13dcbd8755636060a"
+    }
+   ],
+   "name": "Luces",
+   "summary": "Tus tiras RGBIC con escenas que reaccionan a la pecera y a la casa.",
+   "description": "Elige una escena o un color y deja que las luces reaccionen: ola verde cuando comen tus peces, azul profundo cuando se duermen, ámbar con los avisos y rojo suave si se va la corriente. Lo urgente siempre gana a lo decorativo. Con el módulo Sensores se apagan solas cuando no hay nadie.",
+   "category": "Casa",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#253a7a'/><path d='M12 44c9-24 14 8 22-10s11-12 18-16' fill='none' stroke='#12b8c9' stroke-width='7' stroke-linecap='round'/><circle cx='14' cy='40' r='5' fill='#ffb454'/><circle cx='33' cy='36' r='5' fill='#ff5a9a'/><circle cx='51' cy='19' r='5' fill='#8fe36b'/></svg>",
+   "guide": {
+    "board": "Una ESP32-S3 (o ESP32 WROOM) nueva, solo para luces y relés. No es la de sensores ni las de las peceras.",
+    "firmware": "VANTA_LUCES_RELES 0.1.0, que se carga desde la compu. Ya compila, pero aún no se prueba en una placa real.",
+    "parts": [
+     "Tira RGBIC de 3 cables: WS2812B o SK6812 RGB (5 V), o WS2811 (12 V)",
+     "Fuente del mismo voltaje que la tira",
+     "Resistencia de 330 Ω",
+     "Condensador de 1000 µF"
+    ],
+    "pins": [
+     [
+      "Pin 18 de la placa, con la resistencia de 330 Ω",
+      "Datos de la tira (DI o DIN)"
+     ],
+     [
+      "GND de la placa",
+      "− de la fuente de la tira"
+     ],
+     [
+      "+ y − de la fuente",
+      "+ y − de la tira"
+     ],
+     [
+      "Condensador de 1000 µF",
+      "Entre + y − de la fuente, cuidando su polaridad"
+     ]
+    ],
+    "steps": [
+     "Con todo desconectado, haz las conexiones de la tabla.",
+     "Carga el programa en la placa.",
+     "Conéctala a la corriente. Aparece sola en Dispositivos como «Luces y relés».",
+     "Toca «Permitir»: VANTA la enlaza y ninguna otra podrá hacerse pasar por ella.",
+     "Regresa a Módulos y toca «Activar»."
+    ],
+    "warnings": [
+     "La tira nunca se alimenta de los pines de la placa.",
+     "Las tiras de 4 cables (+, R, G, B) no sirven: todas sus luces van del mismo color.",
+     "Si parpadea con cable largo, hace falta un convertidor 74AHCT125."
+    ]
+   }
+  },
+  {
+   "id": "pendientes",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.8,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [
+      "PENDIENTE_*"
+     ],
+     "devices": [],
+     "data": "Tu lista de pendientes.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "pendientes-1.0.0.vanta",
+     "size": 4210,
+     "sha256": "d3d1fa3ea2b5f3e19ce6fcc91b305da0d543fcc903d7488c7107163b3b0e5898"
+    }
+   ],
+   "name": "Pendientes",
+   "summary": "Tu lista de cosas por hacer, con avisos en el teléfono.",
+   "description": "Apunta lo que no quieres olvidar y, si quieres, ponle día y hora: VANTA te avisa en Inicio y en el teléfono. Se puede repetir cada día o cada semana. También se lo puedes pedir a VANTA AI: «agrega comprar botones a mis pendientes».",
+   "category": "Herramientas",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#7a2f55'/><rect x='14' y='12' width='36' height='40' rx='7' fill='#f7e9ef'/><path d='M20 23l3 3 5-6M20 38l3 3 5-6' fill='none' stroke='#c23a78' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/><path d='M33 24h11M33 39h11' stroke='#7a2f55' stroke-width='3.5' stroke-linecap='round'/></svg>\n"
+  },
+  {
+   "id": "rutinas",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.8,<1",
+     "requires": {},
+     "events": [
+      "LUZ_*",
+      "PECERA_*",
+      "POWER_*",
+      "PRESENCIA_*"
+     ],
+     "publishes": [
+      "RUTINA_*"
+     ],
+     "devices": [
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "contactos",
+      "luces"
+     ],
+     "data": "Las rutinas que hagas.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "rutinas-1.0.0.vanta",
+     "size": 6781,
+     "sha256": "fc0ade3953d4f6c9e1a53fd94d8d9eab9ee1673f63a1bb8af81af4cfca8b86c9"
+    }
+   ],
+   "name": "Rutinas",
+   "summary": "Si pasa esto, haz aquello: tú eliges las dos partes.",
+   "description": "Junta lo que VANTA siente con lo que sabe hacer. Por ejemplo: cuando llegues, saluda a los peces; si hace mucho calor, avísame; a las 10 de la noche, apaga las luces. Puede encender un contacto solo si en Contactos permitiste que se encienda sin ti.",
+   "category": "Casa",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#3d3a8c'/><circle cx='17' cy='32' r='8' fill='#ffb454'/><path d='M26 32h14M35 25l7 7-7 7' fill='none' stroke='#e9f1f0' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/><rect x='45' y='24' width='9' height='16' rx='4.5' fill='#7fd6c2'/></svg>\n"
+  },
+  {
+   "id": "sensores",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.6,<1",
+     "requires": {},
+     "events": [
+      "SENSOR_READING"
+     ],
+     "publishes": [
+      "LUZ_*",
+      "PRESENCIA_*"
+     ],
+     "devices": [
+      "corriente",
+      "distancia",
+      "exterior",
+      "humedad",
+      "movimiento",
+      "oscuro",
+      "temperatura"
+     ],
+     "data": "Cuánto esperar para dar el cuarto por vacío.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "sensores-1.0.0.vanta",
+     "size": 5650,
+     "sha256": "5cd98980d7dea8fbdb015c67a3120516ecb336ac9fc91561b662ecbd6be4d69f"
+    },
+    {
+     "version": "1.0.1",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.6,<1",
+     "requires": {},
+     "events": [
+      "SENSOR_READING"
+     ],
+     "publishes": [
+      "LUZ_*",
+      "PRESENCIA_*"
+     ],
+     "devices": [
+      "corriente",
+      "distancia",
+      "exterior",
+      "humedad",
+      "movimiento",
+      "oscuro",
+      "temperatura"
+     ],
+     "data": "Cuánto esperar para dar el cuarto por vacío.",
+     "data_version": 1,
+     "changes": "Trae la guía de conexión de la placa de sensores, con el ultrasónico.",
+     "file": "sensores-1.0.1.vanta",
+     "size": 6209,
+     "sha256": "afeac5e27a8d7e269bb9cf57729500f1adb1680977afbd6eae4d3d2f86fffda1"
+    }
+   ],
+   "name": "Sensores",
+   "summary": "Todo lo que sienten tus placas, con gráficas y presencia.",
+   "description": "Junta las lecturas de todos tus dispositivos: temperatura, humedad, luz, movimiento, distancia y corriente. Muestra el mínimo y el máximo del día y sabe si hay alguien en el cuarto, para que las luces y los contactos puedan reaccionar.",
+   "category": "Casa",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1f6f66'/><path d='M10 40l9-1 6-19 8 28 7-17 4 9h10' fill='none' stroke='#e9f1f0' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/><circle cx='50' cy='19' r='5' fill='#ffb454'/></svg>",
+   "guide": {
+    "board": "La ESP32-S3 de sensores. La cuadrada también entrega los suyos.",
+    "firmware": "VANTA_SENSORES. El ultrasónico necesita la 0.2.0 o más nueva.",
+    "parts": [
+     "DHT11: temperatura y humedad",
+     "HW-072: luz",
+     "HC-SR501: movimiento",
+     "HC-SR04: distancia (si lo quieres)",
+     "Tres resistencias de 1 kΩ, para el HC-SR04"
+    ],
+    "pins": [
+     [
+      "DHT11, S",
+      "Pin 6"
+     ],
+     [
+      "DHT11, centro y −",
+      "3V3 y GND"
+     ],
+     [
+      "HW-072, DO",
+      "Pin 7"
+     ],
+     [
+      "HW-072, VCC y GND",
+      "3V3 y GND"
+     ],
+     [
+      "HC-SR501, OUT",
+      "Pin 15"
+     ],
+     [
+      "HC-SR501, VCC y GND",
+      "5V y GND"
+     ],
+     [
+      "HC-SR04, TRIG",
+      "Pin 13"
+     ],
+     [
+      "HC-SR04, ECHO",
+      "Resistencia de 1 kΩ y luego al pin 14"
+     ],
+     [
+      "Pin 14",
+      "Dos resistencias de 1 kΩ, una tras otra, y luego a GND"
+     ],
+     [
+      "HC-SR04, VCC y GND",
+      "5V y GND"
+     ]
+    ],
+    "steps": [
+     "Desconecta la placa antes de mover cables.",
+     "Conecta solo los sensores que tengas: los demás no hacen falta.",
+     "Al encender, el de movimiento tarda unos 30 segundos en acomodarse.",
+     "Con el ultrasónico aparece un dispositivo nuevo en Dispositivos: toca «Permitir»."
+    ],
+    "warnings": [
+     "El ECHO del ultrasónico da 5 V y el pin solo aguanta 3.3 V: sin las resistencias se puede dañar la placa."
+    ]
+   }
+  },
+  {
+   "id": "temporizadores",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.4,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [
+      "TEMPORIZADOR_*"
+     ],
+     "devices": [],
+     "data": "Los temporizadores en marcha.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "temporizadores-1.0.0.vanta",
+     "size": 4129,
+     "sha256": "4e3e326bf0ed9e17cfb66fbee8964e4e399617acc8f44939dd0084eaf8c7a8c4"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.6,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [
+      "TEMPORIZADOR_*"
+     ],
+     "devices": [],
+     "data": "Los temporizadores en marcha.",
+     "data_version": 1,
+     "changes": "Otros módulos, como VANTA AI, pueden poner temporizadores.",
+     "file": "temporizadores-1.1.0.vanta",
+     "size": 4180,
+     "sha256": "ffc11466d774186cf44f74a576e091e2ca11ce816fae4ac0da50c8fdc512e6fa"
+    }
+   ],
+   "name": "Temporizadores",
+   "summary": "Cuentas atrás que siguen aunque cierres la pantalla.",
+   "description": "Pon varios temporizadores a la vez con un toque. Siguen contando aunque cierres la pantalla o se reinicie VANTA, y al terminar dejan un aviso en Inicio.",
+   "category": "Herramientas",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#7a2f22'/><circle cx='32' cy='35' r='19' fill='#e9f1f0'/><path d='M32 35V22M32 35l8 6M27 10h10' stroke='#7a2f22' stroke-width='4' stroke-linecap='round'/></svg>"
+  },
+  {
+   "id": "vanta_ai",
+   "versions": [
+    {
+     "version": "0.1.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.6,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "contactos",
+      "luces",
+      "sensores",
+      "temporizadores"
+     ],
+     "data": "Lo que le pides recordar, la personalidad y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Primera versión: órdenes, memoria y personalidades.",
+     "file": "vanta_ai-0.1.0.vanta",
+     "size": 11409,
+     "sha256": "c1aa13e70f827e53aeb2947e44713769db62a45d8e8cf62dd17fc207726d66d3"
+    },
+    {
+     "version": "0.2.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.8,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "contactos",
+      "luces",
+      "pendientes",
+      "sensores",
+      "temporizadores"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, la personalidad y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Inventario de materiales, tus pendientes y un mensaje cuando te detecta.",
+     "file": "vanta_ai-0.2.0.vanta",
+     "size": 20004,
+     "sha256": "0f96c9f2e62edae6dd9a660a19ccde44713a32c94ad0182e4fee75096c40da6d"
+    }
+   ],
+   "name": "VANTA AI",
+   "summary": "Pídele cosas a VANTA con tus palabras. Funciona sin internet.",
+   "description": "Entiende órdenes y preguntas sobre tu casa: luces, contactos, sensores, temporizadores, pendientes y peces. Lleva la cuenta de tus materiales («compré 4 botones», «¿qué me falta para las luces?»), recuerda lo que le pidas y te escribe cuando llegas. Tiene cinco personalidades que comparten la misma memoria. Es la base: todavía no lleva un modelo de inteligencia, así que no conversa de cualquier tema.",
+   "category": "Asistente",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#4a3b6b'/><path d='M14 18h36v24H32l-10 9v-9h-8z' fill='#e9f1f0'/><circle cx='25' cy='30' r='3' fill='#4a3b6b'/><circle cx='39' cy='30' r='3' fill='#4a3b6b'/></svg>"
+  },
+  {
+   "id": "vls",
+   "versions": [],
+   "name": "VLS",
+   "summary": "El ecosistema vivo de tus peces.",
+   "description": "Un mundo que continúa viviendo, incluso cuando no lo estás mirando. Tus peces tendrán identidad, rutinas y relaciones propias.",
+   "category": "Vida virtual",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1673b8'/><path d='M9 21q12-7 23 0t23 0v28a6 6 0 0 1-6 6H15a6 6 0 0 1-6-6z' fill='#2fa3e6'/><path d='M43 36c-5-7-15-8-22-2l-7-5v14l7-5c7 6 17 5 22-2z' fill='#ffb454'/><circle cx='35' cy='34' r='2' fill='#0b1d26'/></svg>"
+  }
+ ],
+ "core": {
+  "versions": [
+   {
+    "version": "0.8.0",
+    "channel": "stable",
+    "date": "2026-12-28",
+    "schema": 3,
+    "changes": "Módulos y Tienda van aparte, los módulos esperan a su placa y el teléfono recibe avisos.",
+    "file": "core-0.8.0.vanta",
+    "size": 122893,
+    "sha256": "6023a8a70fa9a3148cae9afcef474639c643fe3ec4e04bbfdee2a59025f2bb6c"
+   }
+  ]
+ },
+ "app": {
+  "versions": [
+   {
+    "code": 12,
+    "version": "0.11.0",
+    "channel": "stable",
+    "date": "2026-12-28",
+    "changes": "Entra sola, inicio nuevo, avisos y actualización desde la app.",
+    "file": "app-0.11.0.apk",
+    "size": 201533,
+    "sha256": "33c9b77292ffe3a74ce1ff15d9311be62a3ec3ad17643846f256874612cdecf0"
+   }
+  ]
+ }
+}
