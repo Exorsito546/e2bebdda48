@@ -1,7 +1,174 @@
 {
  "format": 1,
- "number": 11,
+ "number": 24,
  "modules": [
+  {
+   "id": "accesos",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.8,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "El nombre y la dirección de cada página.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "accesos-1.0.0.vanta",
+     "size": 4112,
+     "sha256": "154734153d4575f08a389eb5214e6d0ed586bd4b08f945b5f2dbf23c849f9c74"
+    },
+    {
+     "version": "1.0.1",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.8,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "El nombre y la dirección de cada página.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "accesos-1.0.1.vanta",
+     "size": 4282,
+     "sha256": "3bbf204ace1368ccc6856c16d6ac669088a4ba5c1ca85326d74f234d083188d1"
+    }
+   ],
+   "name": "Accesos",
+   "summary": "Tus páginas de internet, cada una como un botón.",
+   "description": "Guarda las páginas que más usas y ábrelas con un toque, desde CORE o desde el teléfono. Se abren en tu navegador, con tus sesiones de siempre: VANTA solo guarda el nombre y la dirección, y no visita nada por su cuenta.",
+   "category": "Herramientas",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#2f6fae'/><circle cx='31' cy='33' r='18' fill='#e8f2fb'/><path d='M13 33h36M31 15c-11 11-11 25 0 36M31 15c11 11 11 25 0 36' fill='none' stroke='#2f6fae' stroke-width='3'/><path d='M38 26l14-14M42 11h11v11' fill='none' stroke='#ffb454' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/></svg>\n"
+  },
+  {
+   "id": "acertijos",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Qué puertas has abierto.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "acertijos-1.0.0.vanta",
+     "size": 7691,
+     "sha256": "154cafeec49fc4ff93349fcf4a26ef4f6250d2a387593bb7e3e888d6592cd9a7"
+    }
+   ],
+   "name": "Salas de escape",
+   "summary": "Puertas cerradas, pistas y candados. Sal pensando.",
+   "description": "Cuatro salas con acertijos de lógica, códigos y un poco de electrónica. No hay reloj ni castigo: si te atoras, pide una pista. Cada sala que abres deja un regalo, y la última solo aparece cuando terminas las demás.",
+   "category": "Juegos",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#3a4a2f'/><rect x='15' y='28' width='34' height='25' rx='6' fill='#e6c25a'/><path d='M22 28v-7a10 10 0 0 1 20 0v7' fill='none' stroke='#cfd8c4' stroke-width='6'/><path d='M27 37a5 5 0 1 1 7 4.500c-1.500.8-2 1.500-2 3' fill='none' stroke='#3a4a2f' stroke-width='3.500' stroke-linecap='round'/><circle cx='32' cy='49' r='2.200' fill='#3a4a2f'/></svg>\n"
+  },
+  {
+   "id": "arcade",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus récords.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "arcade-1.0.0.vanta",
+     "size": 8835,
+     "sha256": "5f7ed0695cab2658fea752b8f6c4bea832f8f877e46e9d76f3daadb850d450e4"
+    }
+   ],
+   "name": "Arcade",
+   "summary": "Cinco juegos rápidos bajo el agua.",
+   "description": "Anguila: come y crece sin chocar. Perlas: junta las iguales hasta llegar a la más grande. Memoria: encuentra los pares. Coral: rompe los bloques con la perla. Corriente: nada entre las rocas. Se juegan con el dedo o con el teclado y guardan tu récord.",
+   "category": "Vida virtual",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#5a3fb0'/><rect x='9' y='21' width='46' height='26' rx='13' fill='#efe8ff'/><path d='M21 28v12M15 34h12' stroke='#5a3fb0' stroke-width='5' stroke-linecap='round'/><circle cx='42' cy='38' r='3.600' fill='#e8574f'/><circle cx='48' cy='30' r='3.600' fill='#2fa3e6'/><path d='M32 21v-8' stroke='#efe8ff' stroke-width='4' stroke-linecap='round'/></svg>\n"
+  },
+  {
+   "id": "archivos",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.13,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los archivos que subas y las notas que escribas.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "archivos-1.0.0.vanta",
+     "size": 7202,
+     "sha256": "19742323b25382346a5aec1af343f56db68aa445269de358f41be3d52594e935"
+    },
+    {
+     "version": "1.0.1",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.13,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los archivos que subas y las notas que escribas.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "archivos-1.0.1.vanta",
+     "size": 7403,
+     "sha256": "8e81528a50c6dc9eb2d4ef96ca8398c82058ff205d8ab1c04146bb4a03dc4f33"
+    }
+   ],
+   "name": "Archivos",
+   "summary": "Tu carpeta en VANTA: guarda y abre archivos desde cualquier aparato de la casa.",
+   "description": "Sube fotos, música, documentos o lo que quieras desde el teléfono o la compu, y ábrelos o descárgalos desde el otro. Escribe notas rápidas. Lo que borras se queda 30 días en la papelera. Solo ve su propia carpeta: no toca nada más de este equipo, y nada sale a internet.",
+   "category": "Herramientas",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#8a5a1c'/><path d='M11 20a5 5 0 0 1 5-5h11l5 6h16a5 5 0 0 1 5 5v3H11Z' fill='#e0a24a'/><path d='M11 27h42v18a5 5 0 0 1-5 5H16a5 5 0 0 1-5-5Z' fill='#ffc875'/><path d='M22 36h20M22 42h13' stroke='#8a5a1c' stroke-width='3.500' stroke-linecap='round'/></svg>\n"
+  },
+  {
+   "id": "arena",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los mundos que guardas.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "arena-1.0.0.vanta",
+     "size": 6064,
+     "sha256": "c1f64dfc5713ee063040c04b7895caf71c8e05ba940be23c4c1a79495b6f24cf"
+    }
+   ],
+   "name": "Arena",
+   "summary": "Arena, agua, fuego, plantas y lava que se mueven de verdad.",
+   "description": "Dibuja con el dedo y mira qué pasa: el agua apaga el fuego, las plantas crecen si beben, la lava se vuelve piedra, el aceite arde. Hay catorce materiales y combinaciones por descubrir. Guarda tus mejores mundos.",
+   "category": "Juegos",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#5b3f2b'/><path d='M8 50q12-22 24-14t24-6v26H8z' fill='#e9bd6a'/><path d='M8 56V46q14 4 24 0t24 2v8z' fill='#3f9fe0'/><g fill='#e9bd6a'><circle cx='34' cy='11' r='3'/><circle cx='31' cy='19' r='3'/><circle cx='36' cy='26' r='3'/></g></svg>\n"
+  },
   {
    "id": "avisos_cuarto",
    "versions": [
@@ -27,14 +194,217 @@
      "file": "avisos_cuarto-1.0.0.vanta",
      "size": 4043,
      "sha256": "0c0b7e79375e697e4d2496fdc27fe472c9de90f503a0d26542454ea20c98961c"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.13,<1",
+     "requires": {
+      "sensores": ">=1.2"
+     },
+     "events": [
+      "SENSOR_READING"
+     ],
+     "publishes": [
+      "CUARTO_*"
+     ],
+     "devices": [
+      "humedad",
+      "temperatura"
+     ],
+     "data": "Los límites que elegiste.",
+     "data_version": 1,
+     "changes": "Vive dentro de Sensores y ocupa menos espacio.",
+     "file": "avisos_cuarto-1.1.0.vanta",
+     "size": 3403,
+     "sha256": "7993f4e16b4468576a61db81415ab2b2f06cd3e850c93677d81fdfd3f14de4c1"
+    },
+    {
+     "version": "1.1.1",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.13,<1",
+     "requires": {
+      "sensores": ">=1.2"
+     },
+     "events": [
+      "SENSOR_READING"
+     ],
+     "publishes": [
+      "CUARTO_*"
+     ],
+     "devices": [
+      "humedad",
+      "temperatura"
+     ],
+     "data": "Los límites que elegiste.",
+     "data_version": 1,
+     "changes": "Vive dentro de Sensores y ocupa menos espacio.",
+     "file": "avisos_cuarto-1.1.1.vanta",
+     "size": 3479,
+     "sha256": "95836db0cf0f63f3d28247dd515e68e9f962ef881729a90ccb6d69454d0c76af"
     }
    ],
    "name": "Avisos del cuarto",
    "summary": "Te avisa si el cuarto se pone muy frío, caliente, húmedo o seco.",
-   "description": "Vigila la temperatura y la humedad con los límites que tú pongas y deja un aviso en Inicio cuando se pasan. Espera cinco minutos seguidos para no avisar por un cambio momentáneo.",
+   "description": "Extra de Sensores. Vigila la temperatura y la humedad con los límites que tú pongas y deja un aviso cuando se pasan. Espera cinco minutos seguidos para no avisar por un cambio momentáneo.",
    "category": "Casa",
    "author": "VANTA",
-   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1d5f55'/><path d='M27 14a6 6 0 0 1 12 0v22a11 11 0 1 1-12 0z' fill='#e9f1f0'/><circle cx='33' cy='45' r='6' fill='#e76624'/><path d='M33 45V24' stroke='#e76624' stroke-width='4' stroke-linecap='round'/></svg>"
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1d5f55'/><path d='M27 14a6 6 0 0 1 12 0v22a11 11 0 1 1-12 0z' fill='#e9f1f0'/><circle cx='33' cy='45' r='6' fill='#e76624'/><path d='M33 45V24' stroke='#e76624' stroke-width='4' stroke-linecap='round'/></svg>",
+   "extends": "sensores"
+  },
+  {
+   "id": "caja",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "talks": [
+      "luces"
+     ],
+     "data": "Lo que te ha salido.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "caja-1.0.0.vanta",
+     "size": 9834,
+     "sha256": "8962b3067108692872b5a3b56706ec089a7ee2304349e14e934f7836b2dde8fe"
+    }
+   ],
+   "name": "Caja sorpresa",
+   "summary": "Una caja cada día. Nadie sabe qué trae.",
+   "description": "Todos los días aparece una caja cerrada. Ábrela y quédate con lo que traiga. No caduca ni castiga: si un día no la abres, mañana hay otra. Dicen que quien es curioso con VANTA encuentra más.",
+   "category": "Vida virtual",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1d3557'/><rect x='13' y='29' width='38' height='23' rx='4' fill='#e8574f'/><rect x='10' y='21' width='44' height='11' rx='4' fill='#ff7a6b'/><rect x='28' y='21' width='8' height='31' fill='#ffd34d'/><path d='M32 21c-13 0-14-12-7-11 5 1 7 11 7 11s2-10 7-11c7-1 6 11-7 11z' fill='none' stroke='#ffd34d' stroke-width='4' stroke-linejoin='round'/></svg>\n"
+  },
+  {
+   "id": "calculadora",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.8,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus últimas 30 cuentas.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "calculadora-1.0.0.vanta",
+     "size": 7435,
+     "sha256": "7627859ce8b3a6eb0ece43b38a6fd421fe9f0c94eed6f9003b8fe41ef02853a2"
+    },
+    {
+     "version": "1.0.1",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.8,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus últimas 30 cuentas.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "calculadora-1.0.1.vanta",
+     "size": 7677,
+     "sha256": "d367604e0ee21b0f85fc584397137b699bdfef0784467b6b416c76a23b9e6445"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.8,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus últimas 30 cuentas.",
+     "data_version": 1,
+     "changes": "En Resistencias pones los colores que ves, uno por uno sobre el dibujo, y te dice cuánto vale y entre qué valores puede medir. Lee de 3 a 6 bandas y avisa si la tienes al revés.",
+     "file": "calculadora-1.1.0.vanta",
+     "size": 9625,
+     "sha256": "9cba8fb261b10fb66207de274f0cb82251935a8a852828f3c1c548da6d42b66a"
+    }
+   ],
+   "name": "Calculadora",
+   "summary": "Cuentas, resistencias para tus proyectos y medidas.",
+   "description": "Hace cuentas con paréntesis, porcentajes, raíces y funciones, y guarda las últimas. En Resistencias pones los colores que ves y te dice cuánto vale, te dice cuáles buscar y calcula la que necesita un LED. En Medidas convierte largo, peso, temperatura, volumen y datos.",
+   "category": "Herramientas",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#2b4a86'/><rect x='15' y='11' width='34' height='42' rx='7' fill='#e6edfb'/><rect x='21' y='17' width='22' height='9' rx='3' fill='#2b4a86'/><g fill='#2b4a86'><circle cx='24' cy='33' r='2.6'/><circle cx='32' cy='33' r='2.6'/><circle cx='24' cy='40' r='2.6'/><circle cx='32' cy='40' r='2.6'/><circle cx='24' cy='47' r='2.6'/><circle cx='32' cy='47' r='2.6'/></g><rect x='37.400' y='30.400' width='5.200' height='19.200' rx='2.600' fill='#ffb454'/></svg>\n"
+  },
+  {
+   "id": "calendario",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.8,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [
+      "CALENDARIO_*"
+     ],
+     "devices": [],
+     "talks": [
+      "pendientes"
+     ],
+     "data": "Las fechas que apuntes.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "calendario-1.0.0.vanta",
+     "size": 7430,
+     "sha256": "fd30281f7796a17ac3cb5270ca2c0036c7001270e36c63ac83abea65078c92e0"
+    },
+    {
+     "version": "1.0.1",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.8,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [
+      "CALENDARIO_*"
+     ],
+     "devices": [],
+     "talks": [
+      "pendientes"
+     ],
+     "data": "Las fechas que apuntes.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "calendario-1.0.1.vanta",
+     "size": 7470,
+     "sha256": "fc90a3a26db9a2a234f9a03c550c718f4bbb8606f988d13884788d5546c2ddb6"
+    }
+   ],
+   "name": "Calendario",
+   "summary": "Tus fechas y tus pendientes en un mes, con aviso.",
+   "description": "Apunta cumpleaños, exámenes, pagos o lo que quieras, una vez o que se repita cada semana, mes o año. Avisa a la hora que pongas; si es de todo el día, a las 9 de la mañana, y si quieres también un día antes. Enseña en el mismo mes tus Pendientes con fecha y los días festivos de México.",
+   "category": "Herramientas",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1f6b5b'/><rect x='13' y='15' width='38' height='36' rx='7' fill='#eef8f4'/><path d='M13 22a7 7 0 0 1 7-7h24a7 7 0 0 1 7 7v4H13Z' fill='#ffb454'/><path d='M23 10v9M41 10v9' stroke='#eef8f4' stroke-width='4' stroke-linecap='round'/><g fill='#1f6b5b'><circle cx='23' cy='34' r='2.800'/><circle cx='32' cy='34' r='2.800'/><circle cx='41' cy='34' r='2.800'/><circle cx='23' cy='43' r='2.800'/></g><circle cx='32' cy='43' r='4.600' fill='#e2574c'/></svg>\n"
+  },
+  {
+   "id": "cine",
+   "versions": [],
+   "name": "Cine",
+   "summary": "Tus películas y series en la tele, desde donde las dejaste.",
+   "description": "Lee la carpeta de videos de tu NAS, la ordena en películas y series, y recuerda en qué minuto te quedaste. Eso ya funciona, y en el módulo NAS ya puedes verlos en el teléfono. Falta la Raspberry Pi conectada a la tele.",
+   "category": "Entretenimiento",
+   "author": "VANTA",
+   "icon": ""
   },
   {
    "id": "clima",
@@ -59,6 +429,27 @@
      "file": "clima-1.0.0.vanta",
      "size": 11861,
      "sha256": "e7cc14426f507a549f8625a08f1e6ed14fac63a1fcd467f5310f81f77aefa61a"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.11,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [
+      "cielo",
+      "exterior",
+      "humedad",
+      "temperatura"
+     ],
+     "data": "Tu lugar y el último clima. Le pide el clima a Open-Meteo con las coordenadas redondeadas de ese lugar, sin decir quién eres.",
+     "data_version": 1,
+     "changes": "Icono nuevo, pantallas más compactas y el paisaje del dibujo a elegir. VANTA AI ya le puede preguntar si va a llover.",
+     "file": "clima-1.1.0.vanta",
+     "size": 12165,
+     "sha256": "164f28d8a039850313f77b0ed70d457bd2bbafab5f6d183c2874d80882249aef"
     }
    ],
    "name": "Clima",
@@ -66,7 +457,7 @@
    "description": "El cielo de donde vives, con la pirámide, los nopales y la hora de verdad: amanece, se nubla y llueve al mismo tiempo que afuera. También muestra tu cuarto y lo que viene en las próximas horas y días. Sin elegir lugar usa lo que dice la cuadrada; si eliges uno, funciona aunque ella esté apagada.",
    "category": "Casa",
    "author": "VANTA",
-   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#2f8fd0'/><circle cx='43' cy='21' r='9' fill='#ffcf5a'/><path d='M0 49h64v1a14 14 0 0 1-14 14H14A14 14 0 0 1 0 50z' fill='#7a9c4f'/><path d='M10 49l5-6h4l4-6h4l3-5h6l3 5h4l4 6h4l5 6z' fill='#c9a46c'/><path d='M30 32h6l3 17H27z' fill='#e3c793'/><path d='M12 27a5 5 0 1 1 1-9 7 7 0 0 1 13 2 4 4 0 1 1 1 7z' fill='#f4fbff'/></svg>\n"
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#3b7fc4'/><circle cx='40' cy='23' r='9' fill='#ffcf5a'/><path d='M40 8v4M55 23h-4M50.600 12.400l-2.800 2.800M29.400 12.400l2.800 2.800' stroke='#ffcf5a' stroke-width='3.500' stroke-linecap='round'/><path d='M21 50a10 10 0 0 1-.500-20A13 13 0 0 1 45 33a8.600 8.600 0 0 1 0 17Z' fill='#f4f9fd'/></svg>\n"
   },
   {
    "id": "contactos",
@@ -195,6 +586,50 @@
    }
   },
   {
+   "id": "creador",
+   "versions": [],
+   "name": "Creador de apps",
+   "summary": "Pide una app y VANTA la arma.",
+   "description": "Le dices a tu IA «hazme una app para contar mis vasos de agua» y te la deja lista para probar. Ya arma apps con textos, contadores, listas y botones que ponen tus modos. Falta el modelo de IA que entienda lo que pides, que llega con Mente.",
+   "category": "Creación",
+   "author": "VANTA",
+   "icon": ""
+  },
+  {
+   "id": "cuarto",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "talks": [
+      "clima",
+      "contactos",
+      "luces",
+      "pecera",
+      "sensores"
+     ],
+     "data": "Cómo acomodaste tu cuarto.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "cuarto-1.0.0.vanta",
+     "size": 8230,
+     "sha256": "1347edaf28a9f18a57fd4d4e8a1417f72fa7d4c9a5d07c0152c9b120aca53e16"
+    }
+   ],
+   "name": "Mi cuarto",
+   "summary": "Tu cuarto dibujado desde arriba, vivo: luces, gente, clima y peces.",
+   "description": "Arma tu cuarto con muebles y aparatos, y míralo como está en este momento: el foco brilla del color que tiene de verdad, se ve si hay alguien, a cuánto está la temperatura y si los peces duermen. Toca el foco para prenderlo o apagarlo, o un contacto para usarlo.",
+   "category": "Casa",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#335c67'/><rect x='11' y='11' width='42' height='42' rx='4' fill='#f0e6d2'/><rect x='15' y='15' width='16' height='22' rx='3' fill='#7aa5c9'/><rect x='17' y='17' width='12' height='6' rx='2' fill='#fff'/><rect x='38' y='15' width='11' height='18' rx='2' fill='#b98a5b'/><circle cx='38' cy='44' r='6' fill='#ffb454'/></svg>\n"
+  },
+  {
    "id": "demo_movimiento",
    "versions": [
     {
@@ -245,14 +680,67 @@
      "file": "demo_movimiento-2.0.0.vanta",
      "size": 4166,
      "sha256": "0334406dd0f3cc4e1ff5b6ee92f7602ba7b168f42d6b56b509f6554ebb25aa29"
+    },
+    {
+     "version": "2.1.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.13,<1",
+     "requires": {
+      "luces": ">=1.4"
+     },
+     "events": [
+      "MOTION_DETECTED"
+     ],
+     "publishes": [],
+     "devices": [
+      "movimiento",
+      "oscuro"
+     ],
+     "talks": [
+      "luces"
+     ],
+     "data": "Sus ajustes.",
+     "data_version": 1,
+     "changes": "Vive dentro de Luces. Ahora también apaga las luces que prendiste tú cuando ya no hay nadie, y dice cuánto falta.",
+     "file": "demo_movimiento-2.1.0.vanta",
+     "size": 4763,
+     "sha256": "80281b97067abf351c0785200821f5d95d411a66700f8fcdd11418763e90952a"
+    },
+    {
+     "version": "2.2.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.13,<1",
+     "requires": {
+      "luces": ">=1.6"
+     },
+     "events": [
+      "MOTION_DETECTED"
+     ],
+     "publishes": [],
+     "devices": [
+      "movimiento",
+      "oscuro"
+     ],
+     "talks": [
+      "luces"
+     ],
+     "data": "Sus ajustes.",
+     "data_version": 1,
+     "changes": "Si apagas la luz tú y luego sales y regresas, ya se vuelve a encender. Eliges cuánto espera.",
+     "file": "demo_movimiento-2.2.0.vanta",
+     "size": 4978,
+     "sha256": "2ecacd745c138a9fcd3258d4a9e85870a88c9b8bcd49d875402312cbf7d52685"
     }
    ],
    "name": "Luz con movimiento",
-   "summary": "Las luces se encienden al pasar y se apagan solas.",
-   "description": "Cuando el sensor de movimiento te ve, enciende las luces con la escena que tengas en el módulo Luces y las apaga un rato después. Puede ser solo si está oscuro o solo a ciertas horas. Si apagas las luces a mano, no estorba.",
+   "summary": "Las luces se encienden al pasar y se apagan cuando ya no hay nadie.",
+   "description": "Extra de Luces. Cuando el sensor de movimiento te ve, enciende tu escena; cuando pasa un rato sin que nadie se mueva, la apaga, aunque la hayas prendido tú. Puede ser solo si está oscuro o solo a ciertas horas. De noche descansa. El sensor no ve a quien está quieto: si se te apaga sentado, dale más minutos.",
    "category": "Casa",
    "author": "VANTA",
-   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#5b4312'/><path d='M36 8L16 36h13l-3 20 22-30H34z' fill='#ffb454'/></svg>"
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#5b4312'/><path d='M36 8L16 36h13l-3 20 22-30H34z' fill='#ffb454'/></svg>",
+   "extends": "luces"
   },
   {
    "id": "descansos",
@@ -291,6 +779,126 @@
    "category": "Bienestar",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#2d6b3f'/><path d='M16 26h26v12a11 11 0 0 1-11 11h-4a11 11 0 0 1-11-11z' fill='#f1f5e6'/><path d='M42 29h4a6 6 0 0 1 0 12h-5' fill='none' stroke='#f1f5e6' stroke-width='4'/><path d='M23 20c-3-4 3-5 0-9M33 20c-3-4 3-5 0-9' fill='none' stroke='#ffb454' stroke-width='3.5' stroke-linecap='round'/></svg>\n"
+  },
+  {
+   "id": "diario",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [
+      "PECERA_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [],
+     "devices": [
+      "temperatura"
+     ],
+     "data": "Lo que escribes y tus caritas. Entra en los respaldos.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "diario-1.0.0.vanta",
+     "size": 5758,
+     "sha256": "72c395c63f39bcf65ba77cefb37bbc28962cb464b9ffa5bb7892852a32d9a0fe"
+    }
+   ],
+   "name": "Diario",
+   "summary": "Cómo estuvo tu día: con una carita basta, y VANTA pone el resto.",
+   "description": "Elige una carita y, si quieres, escribe algo. VANTA agrega solo lo que pasó en casa: a qué hora llegaste, qué hicieron los peces, la temperatura y las sorpresas. Mira tus días en colores y lo que escribiste hace un mes o un año. Se queda en tu VANTA; nadie más lo lee, ni la IA.",
+   "category": "Vida diaria",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#9c4a5c'/><rect x='15' y='11' width='35' height='42' rx='5' fill='#fff4e6'/><path d='M22 11v42' stroke='#e0a9a9' stroke-width='3'/><circle cx='31' cy='28' r='2.500' fill='#5c2c38'/><circle cx='42' cy='28' r='2.500' fill='#5c2c38'/><path d='M29 36q7.500 8 15 0' fill='none' stroke='#5c2c38' stroke-width='3.500' stroke-linecap='round'/></svg>\n"
+  },
+  {
+   "id": "estudio",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus canciones.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "estudio-1.0.0.vanta",
+     "size": 7405,
+     "sha256": "72f8bb385dc24de18b94d171b5415eaba3ac8f7ece698ed1b6b0e4064972a693"
+    }
+   ],
+   "name": "Estudio de sonido",
+   "summary": "Haz ritmos y melodías tocando cuadritos, sin saber música.",
+   "description": "Prende cuadritos y suena: batería, bajo y melodía con notas que siempre combinan. Cambia el instrumento, la velocidad y el ambiente, o deja que VANTA invente uno. Guarda tus canciones y usa el tablero de sonidos para hacer ruidos cuando quieras. Todo suena en el teléfono o la compu donde lo abras.",
+   "category": "Creación",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#6a2f8a'/><g fill='#a56cc6'><rect x='11' y='11' width='12' height='12' rx='3'/><rect x='26' y='26' width='12' height='12' rx='3'/><rect x='41' y='11' width='12' height='12' rx='3'/><rect x='11' y='41' width='12' height='12' rx='3'/><rect x='41' y='41' width='12' height='12' rx='3'/></g><g fill='#ffd36a'><rect x='11' y='26' width='12' height='12' rx='3'/><rect x='26' y='11' width='12' height='12' rx='3'/><rect x='41' y='26' width='12' height='12' rx='3'/><rect x='26' y='41' width='12' height='12' rx='3'/></g></svg>\n"
+  },
+  {
+   "id": "habitos",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus hábitos y los días que los marcaste.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "habitos-1.0.0.vanta",
+     "size": 4780,
+     "sha256": "abbf19571e64e7dfb2a62379a3c9abacbff9ad86e86fe036f638dfdc7bfbe404"
+    }
+   ],
+   "name": "Hábitos",
+   "summary": "Marca lo que quieres hacer seguido y mira tu racha.",
+   "description": "Agua, ejercicio, leer, lo que tú quieras. Eliges cuántos días por semana, lo marcas con un toque y ves tu racha y tus últimas cuatro semanas. Si un día no se pudo, no pasa nada: tu mejor racha se queda guardada.",
+   "category": "Bienestar",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#2e8b57'/><circle cx='32' cy='32' r='18' fill='none' stroke='#bfe8c9' stroke-width='6' stroke-dasharray='84 30' stroke-linecap='round' transform='rotate(-90 32 32)'/><path d='M23 33l7 7 13-15' fill='none' stroke='#fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/></svg>\n"
+  },
+  {
+   "id": "lienzo",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "talks": [
+      "clima",
+      "luces",
+      "sensores"
+     ],
+     "data": "Tus cuadros guardados. Son archivos grandes: no entran en los respaldos.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "lienzo-1.0.0.vanta",
+     "size": 6127,
+     "sha256": "08f8fbb95c50c0d0a9ba52e39a11036b52daad446123cac40471772834d5a015"
+    }
+   ],
+   "name": "Lienzo",
+   "summary": "Dibuja con simetría, o deja que tu cuarto pinte solo.",
+   "description": "Traza una línea y se repite como en un caleidoscopio: salen mandalas aunque no sepas dibujar. En «Pinta solo», el cuadro cambia con la temperatura, la humedad, el movimiento y la luz de tus sensores, y nunca sale igual. Guarda los que te gusten en tu galería.",
+   "category": "Creación",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#101a2e'/><g fill='none' stroke-width='4' stroke-linecap='round'><path d='M32 32q-6-12 0-21 6 9 0 21M32 32q6 12 0 21-6-9 0-21' stroke='#ff8fb0'/><path d='M32 32q-12 6-21 0 9-6 21 0M32 32q12-6 21 0-9 6-21 0' stroke='#58d0e8'/><path d='M32 32L18 18M32 32l14 14M32 32l14-14M32 32L18 46' stroke='#ffd36a'/></g></svg>\n"
   },
   {
    "id": "luces",
@@ -421,6 +1029,212 @@
      "file": "luces-1.3.0.vanta",
      "size": 12238,
      "sha256": "1275bbe0b4475b5e420882a932f9fa90b5a78f91eae616780f4bce229850c175"
+    },
+    {
+     "version": "1.3.1",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.12,<1",
+     "requires": {},
+     "events": [
+      "CUARTO_AVISO",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "LUZ_*",
+      "PECERA_*",
+      "POWER_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [],
+     "devices": [
+      "luz"
+     ],
+     "talks": [
+      "sensores"
+     ],
+     "data": "La escena, el brillo y a qué reaccionan.",
+     "data_version": 1,
+     "changes": "«Blanca» es ahora blanco frío. Las reacciones son un color por unos segundos y la luz vuelve a como estaba; eliges el color y cuánto dura. Descansan desde las 10 de la noche (se cambia en Ajustes) y los sensores ya no las mueven. La tira tiene su apartado y el foco se agrega paso a paso.",
+     "file": "luces-1.3.1.vanta",
+     "size": 12354,
+     "sha256": "eea7b31a9f880a39fef8f2b271591d875a5ea18cf4a421dfb57f62aae2b2766c"
+    },
+    {
+     "version": "1.4.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.12,<1",
+     "requires": {},
+     "events": [
+      "CUARTO_AVISO",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "LUZ_*",
+      "PECERA_*",
+      "POWER_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [],
+     "devices": [
+      "luz"
+     ],
+     "talks": [
+      "sensores"
+     ],
+     "data": "La escena, el brillo y a qué reaccionan.",
+     "data_version": 1,
+     "changes": "«Luz con movimiento» ahora vive aquí adentro, como extra, y puede apagar las luces cuando no hay nadie aunque las hayas prendido tú. «Blanca» es ahora blanco frío. Las reacciones son un color por unos segundos y la luz vuelve a como estaba; eliges el color y cuánto dura. Descansan desde las 10 de la noche (se cambia en Ajustes) y los sensores ya no las mueven. La tira tiene su apartado y el foco se agrega paso a paso.",
+     "file": "luces-1.4.0.vanta",
+     "size": 12655,
+     "sha256": "640081261aa0db61930b92744360c0360580e774b7719e1d6da6603f56966bb8"
+    },
+    {
+     "version": "1.5.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.14.1,<1",
+     "requires": {},
+     "events": [
+      "CALENDARIO_AVISO",
+      "CUARTO_AVISO",
+      "DESCANSO_AVISO",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "INTERNET_*",
+      "LUZ_*",
+      "PECERA_*",
+      "PENDIENTE_AVISO",
+      "POWER_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [],
+     "devices": [
+      "luz"
+     ],
+     "talks": [
+      "sensores"
+     ],
+     "data": "La escena, el brillo y a qué reaccionan.",
+     "data_version": 1,
+     "changes": "Atardecer, aurora, fogata y arcoíris ahora cambian suave: los mueve el propio foco, y eliges qué tan rápido. Puedes crear tus propias reacciones: cuándo pasa, qué colores, cómo se mueven y cuánto duran. Los tiempos empiezan desde medio segundo.",
+     "file": "luces-1.5.0.vanta",
+     "size": 15966,
+     "sha256": "052686e86393627cdb046d6ddbf72810e5d189caa73173ed2e2cd5c8c74bc032"
+    },
+    {
+     "version": "1.5.1",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.14.1,<1",
+     "requires": {},
+     "events": [
+      "CALENDARIO_AVISO",
+      "CUARTO_AVISO",
+      "DESCANSO_AVISO",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "INTERNET_*",
+      "LUZ_*",
+      "PECERA_*",
+      "PENDIENTE_AVISO",
+      "POWER_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [],
+     "devices": [
+      "luz"
+     ],
+     "talks": [
+      "sensores"
+     ],
+     "data": "La escena, el brillo y a qué reaccionan.",
+     "data_version": 1,
+     "changes": "Atardecer, aurora, fogata y arcoíris ahora cambian suave: los mueve el propio foco, y eliges qué tan rápido. Puedes crear tus propias reacciones: cuándo pasa, qué colores, cómo se mueven y cuánto duran. Los tiempos empiezan desde medio segundo.",
+     "file": "luces-1.5.1.vanta",
+     "size": 16021,
+     "sha256": "e19b6166c8f782925f4ab9bf6f3decca5645e93ee27387a750503f23e0071ff7"
+    },
+    {
+     "version": "1.6.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.0,<1",
+     "requires": {},
+     "events": [
+      "CALENDARIO_AVISO",
+      "CUARTO_AVISO",
+      "DESCANSO_AVISO",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "INTERNET_*",
+      "LUZ_*",
+      "NETS_TESTED",
+      "PECERA_*",
+      "PENDIENTE_AVISO",
+      "POWER_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [],
+     "devices": [
+      "luz"
+     ],
+     "talks": [
+      "sensores"
+     ],
+     "data": "La escena, el brillo y a qué reaccionan.",
+     "data_version": 1,
+     "changes": "A cada reacción, tuya o de fábrica, le cambias nombre, colores, movimiento, cuánto dura y cada cuánto sale; también la puedes borrar. Las visitas de la pecera ya no encienden la luz a cada rato. Escenas más claras, con colores al azar en océano, fogata, bosque, atardecer y aurora. Se pueden encender cuando oscurece.",
+     "file": "luces-1.6.0.vanta",
+     "size": 18287,
+     "sha256": "2cc0d22d3e81b38d740be07c821348bd59199c33a1713485f95da7d48b1a6073"
+    },
+    {
+     "version": "1.7.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.0,<1",
+     "requires": {},
+     "events": [
+      "CALENDARIO_AVISO",
+      "CUARTO_AVISO",
+      "DESCANSO_AVISO",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "INTERNET_*",
+      "LUZ_*",
+      "NETS_TESTED",
+      "PECERA_*",
+      "PENDIENTE_AVISO",
+      "POWER_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [
+      "LUCES_*"
+     ],
+     "devices": [
+      "luz"
+     ],
+     "talks": [
+      "sensores"
+     ],
+     "data": "La escena, el brillo y a qué reaccionan.",
+     "data_version": 1,
+     "changes": "Ahora apunta por qué cambió cada luz: lo ves en Actividad y en la Máquina del tiempo, y se lo puedes preguntar a tu IA.",
+     "file": "luces-1.7.0.vanta",
+     "size": 18962,
+     "sha256": "ccb85b9f70dd27972d6e2c5b04a31b20241f80883d7af448d34c16849a4d3b8b"
     }
    ],
    "name": "Luces",
@@ -472,6 +1286,290 @@
    }
   },
   {
+   "id": "luz_pantalla",
+   "versions": [],
+   "name": "Luz de pantalla",
+   "summary": "La tira de atrás copia lo que se ve en la tele.",
+   "description": "Los colores de la película se salen a la pared. Ya está hecho el cálculo de colores: quita las franjas negras, suaviza los cambios y cuida tu fuente de poder. Falta la Raspberry Pi conectada a la tele y tu tira de LED.",
+   "category": "Casa",
+   "author": "VANTA",
+   "icon": "",
+   "extends": "luces"
+  },
+  {
+   "id": "mapa",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "talks": [
+      "clima"
+     ],
+     "data": "Tus lugares, dónde dejaste el mapa y los pedazos de mapa que ya viste.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "mapa-1.0.0.vanta",
+     "size": 9134,
+     "sha256": "302e38670228abaca0c5290ffd99b10219fd8eb2da979b8e97b67bc251563ca5"
+    }
+   ],
+   "name": "Mapa",
+   "summary": "Un mapa del mundo con tus lugares, para buscar y medir.",
+   "description": "Muévete por el mapa, busca una dirección, guarda tus lugares y mide distancias tocando puntos. Tiene modo noche. Lo que ya viste se queda guardado y se ve sin internet. El mapa es de OpenStreetMap: a ellos les llega qué zona miras y lo que buscas, pero no tus lugares guardados.",
+   "category": "Herramientas",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#2b7a5b'/><path d='M12 18l13-5 14 5 13-5v33l-13 5-14-5-13 5z' fill='#d7f0dc'/><path d='M25 13v33M39 18v33' stroke='#8cc3a0' stroke-width='3'/><path d='M32 42c-6-7-9-11-9-15a9 9 0 0 1 18 0c0 4-3 8-9 15z' fill='#e8574f'/><circle cx='32' cy='27' r='3.500' fill='#fff'/></svg>\n"
+  },
+  {
+   "id": "mente",
+   "versions": [],
+   "name": "Mente",
+   "summary": "Que tus IA piensen de verdad.",
+   "description": "Un modelo de inteligencia para Martes, Helios, Iris, Atenea y Argos: que entiendan cualquier frase y platiquen de lo que sea, con la misma memoria y forma de ser. Ya está hecha la parte que revisa lo que propone el modelo y pide permiso antes de tocar algo delicado. Falta la Raspberry Pi y elegir el modelo.",
+   "category": "Asistente",
+   "author": "VANTA",
+   "icon": "",
+   "extends": "vanta_ai"
+  },
+  {
+   "id": "nas",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.2,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [
+      "NAS_*"
+     ],
+     "devices": [
+      "carpetas"
+     ],
+     "data": "La dirección de tu NAS, qué carpetas escondes y dónde te quedaste en cada video.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "nas-1.0.0.vanta",
+     "size": 13556,
+     "sha256": "3854d2d9a8fd7686165f5dbdaa975f20319afc22559277d88d98d32dde4e92d0"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.2,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [
+      "NAS_*"
+     ],
+     "devices": [
+      "carpetas"
+     ],
+     "data": "La dirección de tu NAS, qué carpetas escondes y dónde te quedaste en cada video.",
+     "data_version": 1,
+     "changes": "Portarretratos: tus fotos a pantalla completa, con la hora encima si quieres. Los videos leen sus subtítulos (.srt o .vtt) y siguen solos con el próximo capítulo.",
+     "file": "nas-1.1.0.vanta",
+     "size": 15267,
+     "sha256": "2e7d03cf9519a289bdd2aa7d413d55f4bf46486a3195c7bc9625779782ab7556"
+    },
+    {
+     "version": "1.1.1",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.2,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [
+      "NAS_*"
+     ],
+     "devices": [
+      "carpetas"
+     ],
+     "data": "La dirección de tu NAS, qué carpetas escondes y dónde te quedaste en cada video.",
+     "data_version": 1,
+     "changes": "Portarretratos: tus fotos a pantalla completa, con la hora encima si quieres. Los videos leen sus subtítulos (.srt o .vtt) y siguen solos con el próximo capítulo.",
+     "file": "nas-1.1.1.vanta",
+     "size": 15280,
+     "sha256": "b24f90b84874544fce1b22b6c935222c0647a15ff4413255c8d66ac5223dab1b"
+    }
+   ],
+   "name": "NAS",
+   "summary": "Tus películas, fotos y música del NAS, desde VANTA. Solo lee.",
+   "description": "Entra a las carpetas compartidas de tu NAS (QNAP, Synology o cualquiera con carpetas de Windows): mira fotos y videos, pon música, lee textos y baja archivos. Tiene portarretratos con la hora, lee los subtítulos de tus películas, recuerda en qué minuto dejaste cada video y te dice cuánto espacio queda. Solo lee: no puede cambiar, mover ni borrar nada. La contraseña la guarda tu sistema, no VANTA; lo mejor es un usuario del NAS con permiso de solo lectura.",
+   "category": "Casa",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#2b4c7e'/><rect x='13' y='11' width='38' height='42' rx='6' fill='#dfe8f3'/><g fill='#2b4c7e'><rect x='18' y='17' width='7' height='24' rx='2'/><rect x='28.500' y='17' width='7' height='24' rx='2'/><rect x='39' y='17' width='7' height='24' rx='2'/></g><circle cx='20' cy='47' r='2.200' fill='#5ec98a'/><path d='M27 47h18' stroke='#9fb3cc' stroke-width='3' stroke-linecap='round'/></svg>\n"
+  },
+  {
+   "id": "notas",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Lo que escribas en tus notas.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "notas-1.0.0.vanta",
+     "size": 3659,
+     "sha256": "8267c342405a2fba9796cc842812db9e163d81c5c23d215136ae6cd78da02442"
+    }
+   ],
+   "name": "Notas",
+   "summary": "Ideas, listas y lo que no quieras olvidar.",
+   "description": "Notas de colores que ves igual en CORE y en tu teléfono. Fija las importantes, búscalas por una palabra y, si borras una sin querer, regrésala.",
+   "category": "Herramientas",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#d99a1c'/><path d='M15 14h34v25L38 50H15z' fill='#fff3cf'/><path d='M49 39H38v11z' fill='#e6c877'/><path d='M22 23h20M22 30h20M22 37h11' stroke='#8a6414' stroke-width='3.500' stroke-linecap='round'/></svg>\n"
+  },
+  {
+   "id": "observatorio",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "talks": [
+      "clima"
+     ],
+     "data": "Nada: todo se calcula.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "observatorio-1.0.0.vanta",
+     "size": 10576,
+     "sha256": "f13d7a6447ba152b90ae9fd325475d9b0a0caf4e3a8f3f7769aaf3f56bab2fba"
+    }
+   ],
+   "name": "Observatorio",
+   "summary": "El cielo de esta noche sobre tu casa: estrellas, planetas y Luna.",
+   "description": "Mira qué hay ahora mismo en tu cielo: constelaciones, planetas y la Luna, calculado para tu lugar de Clima y sin internet. Adelanta o atrasa la hora, toca una estrella para saber cuál es, y revisa la próxima luna llena y las lluvias de estrellas del año.",
+   "category": "Ciencia",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1b2350'/><path d='M15 20l14 8 9-12 11 9-7 14-13-11' fill='none' stroke='#5f74d6' stroke-width='2.500'/><g fill='#fff'><circle cx='15' cy='20' r='3'/><circle cx='29' cy='28' r='4'/><circle cx='38' cy='16' r='3'/><circle cx='49' cy='25' r='4.500' fill='#ffd98a'/><circle cx='42' cy='39' r='3'/></g><path d='M8 54c10-9 38-9 48 0v10H8z' fill='#0b1026'/></svg>\n"
+  },
+  {
+   "id": "oido",
+   "versions": [],
+   "name": "Oído",
+   "summary": "Háblale al cuarto sin sacar el teléfono.",
+   "description": "Un micrófono en la Pi para llamar a tus IA desde donde estés, con horas en que no escucha nada. Ya sabe separar tu voz del ruido, notar cuándo terminaste de hablar y no oírse a sí misma. Falta la Raspberry Pi, un micrófono y una bocina.",
+   "category": "Asistente",
+   "author": "VANTA",
+   "icon": "",
+   "extends": "vanta_ai"
+  },
+  {
+   "id": "ojos",
+   "versions": [],
+   "name": "Ojos",
+   "summary": "Una cámara que avisa si algo se movió, sin mandar nada a internet.",
+   "description": "Para ver tu cuarto desde el teléfono, tomarte fotos con un gesto y saber si algo se movió cuando no estabas. Todo se queda en casa, con zonas que no mira y horas de privacidad. Ya nota el movimiento sin confundirse cuando cambia la luz. Falta la Raspberry Pi y su cámara.",
+   "category": "Casa",
+   "author": "VANTA",
+   "icon": ""
+  },
+  {
+   "id": "pecera",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.13,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [
+      "pecera"
+     ],
+     "data": "El último dibujo de tu pecera, para enseñarla aunque las placas estén apagadas.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "pecera-1.0.0.vanta",
+     "size": 7205,
+     "sha256": "9767de840a0b9959050bb0d271488e028c78c51730e06e4bf330d49fda1296f3"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.14,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [
+      "pecera"
+     ],
+     "data": "El último dibujo de tu pecera, para enseñarla aunque las placas estén apagadas.",
+     "data_version": 1,
+     "changes": "Las peceras se ven igual que en la app: redonda y cuadrada en vivo, con sus peces donde de verdad están. Puedes verlas separadas, juntas o como están las pantallas reales.",
+     "file": "pecera-1.1.0.vanta",
+     "size": 13281,
+     "sha256": "1d0a7a212b9827ad6299eeef522b509f72819a65abd43326d5660a7b25aee657"
+    },
+    {
+     "version": "1.1.1",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.14,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [
+      "pecera"
+     ],
+     "data": "El último dibujo de tu pecera, para enseñarla aunque las placas estén apagadas.",
+     "data_version": 1,
+     "changes": "Las peceras se ven igual que en la app: redonda y cuadrada en vivo, con sus peces donde de verdad están. Puedes verlas separadas, juntas o como están las pantallas reales. El dibujo gasta menos.",
+     "file": "pecera-1.1.1.vanta",
+     "size": 13894,
+     "sha256": "2775c8ac51485f25dd1f649bf4e4ec5387f876044b77af4744222333e8f320f9"
+    },
+    {
+     "version": "1.2.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [
+      "pecera"
+     ],
+     "data": "El último dibujo de tu pecera, para enseñarla aunque las placas estén apagadas.",
+     "data_version": 1,
+     "changes": "A los peces se les nota en los ojos cómo están: contentos, mareados, con hambre o con sueño. Las visitas de World nadan en tu pecera hasta que las recibes.",
+     "file": "pecera-1.2.0.vanta",
+     "size": 14632,
+     "sha256": "5841a751e066308f565c5f9a1d85ba66e0823a84a90cf02fc33f6edc9f150584"
+    }
+   ],
+   "name": "VLS",
+   "summary": "Tu pecera: los mismos peces de las placas, para verlos y cuidarlos.",
+   "description": "La pecera de VANTA en la pantalla de CORE y en el teléfono. Tus peces se ven igual que en las placas, con sus colores y accesorios, y desde aquí los alimentas y los saludas. World es su extra: agrega lo que hay debajo de la arena y más allá.",
+   "category": "Vida virtual",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1673b8'/><path d='M9 21q12-7 23 0t23 0v28a6 6 0 0 1-6 6H15a6 6 0 0 1-6-6z' fill='#2fa3e6'/><path d='M43 36c-5-7-15-8-22-2l-7-5v14l7-5c7 6 17 5 22-2z' fill='#ffb454'/><circle cx='35' cy='34' r='2' fill='#0b1d26'/></svg>\n"
+  },
+  {
    "id": "pendientes",
    "versions": [
     {
@@ -499,6 +1597,120 @@
    "category": "Herramientas",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#7a2f55'/><rect x='14' y='12' width='36' height='40' rx='7' fill='#f7e9ef'/><path d='M20 23l3 3 5-6M20 38l3 3 5-6' fill='none' stroke='#c23a78' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/><path d='M33 24h11M33 39h11' stroke='#7a2f55' stroke-width='3.5' stroke-linecap='round'/></svg>\n"
+  },
+  {
+   "id": "radio",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus radios favoritas.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "radio-1.0.0.vanta",
+     "size": 7052,
+     "sha256": "bf73415a8ad3b9b91a78ee3223a8bd3a5a4492692d0f18f3c7fc20435d1fc615"
+    }
+   ],
+   "name": "Radio",
+   "summary": "Miles de radios de todo el mundo, con tus favoritas a la mano.",
+   "description": "Busca una estación por nombre, género o país, ponla con un toque y guarda las que te gusten. Se puede apagar sola después de un rato. Suena en el teléfono o la compu donde la abras. La búsqueda usa Radio Browser, un directorio público: a ellos les llega lo que buscas y a la estación, que alguien la escucha.",
+   "category": "Entretenimiento",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#c4502f'/><path d='M18 20L46 9' stroke='#ffe3b8' stroke-width='4' stroke-linecap='round'/><rect x='10' y='20' width='44' height='32' rx='7' fill='#ffe3b8'/><circle cx='24' cy='36' r='9' fill='#7a2f1b'/><circle cx='24' cy='36' r='3.500' fill='#ffe3b8'/><path d='M38 29h11M38 36h11' stroke='#7a2f1b' stroke-width='4' stroke-linecap='round'/><circle cx='47' cy='44' r='3' fill='#7a2f1b'/></svg>\n"
+  },
+  {
+   "id": "red",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.14,<1",
+     "requires": {},
+     "events": [
+      "BOARD_*",
+      "CORE_*",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "INTERNET_*",
+      "NETWORK_CHANGED"
+     ],
+     "publishes": [],
+     "devices": [],
+     "data": "Nada propio: ordena lo que CORE ya anota en Actividad, hasta 90 días.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "red-1.0.0.vanta",
+     "size": 5431,
+     "sha256": "435b6e867029d66e7a40aa0226997b11367ecaf85aac0ccc57ece3e689a185d2"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "BOARD_*",
+      "CORE_*",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "INTERNET_*",
+      "NETWORK_CHANGED"
+     ],
+     "publishes": [],
+     "devices": [],
+     "data": "Nada propio: ordena lo que CORE ya anota en Actividad, hasta 90 días.",
+     "data_version": 1,
+     "changes": "Mis redes: cambia las 3 redes de tus placas, ponlas en orden y prueba si la clave sirve.",
+     "file": "red-1.1.0.vanta",
+     "size": 7694,
+     "sha256": "e5cad72bd056aca1682529749257ecb0197016aea2f1e5380d768e7c843c6451"
+    }
+   ],
+   "name": "Red",
+   "summary": "Cómo está tu red, qué se ha caído y las redes de tus placas.",
+   "description": "Dice en qué WiFi está VANTA, si hay internet y en cuál de sus redes está cada placa. Lleva el registro de las caídas: cuándo empezó cada una, cuánto duró y a quién afectó. En Mis redes cambias las 3 redes de tus placas, las ordenas y pruebas si la clave es correcta, por USB. Si varios aparatos se desconectan a la vez, lo cuenta como una sola caída de la red.",
+   "category": "Casa",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#20808d'/><path d='M12 27a29 29 0 0 1 40 0M20 35.500a17.500 17.500 0 0 1 24 0' fill='none' stroke='#e6f7f8' stroke-width='5' stroke-linecap='round'/><circle cx='32' cy='46' r='5' fill='#ffb454'/></svg>\n"
+  },
+  {
+   "id": "reloj",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "talks": [
+      "clima"
+     ],
+     "data": "Qué reloj elegiste y cómo se ve.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "reloj-1.0.0.vanta",
+     "size": 6566,
+     "sha256": "dc9d7aa84f3ec1de33eff11d8f742d8858f0ce0163d54c838759c4a538794b77"
+    }
+   ],
+   "name": "Reloj",
+   "summary": "Relojes a pantalla completa para el teléfono que dejas fijo.",
+   "description": "Ocho relojes distintos para llenar la pantalla: el sencillo, el de manecillas, el que lo dice con palabras, uno de arena, uno con burbujas y más. De noche se pone tenue y rojizo para no molestar, y puede enseñar la temperatura de adentro y de afuera. Mientras está abierto, la pantalla no se apaga.",
+   "category": "Pantalla",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#22313a'/><circle cx='32' cy='32' r='20' fill='#e9f1f0'/><path d='M32 20v13l9 6' fill='none' stroke='#22313a' stroke-width='4.500' stroke-linecap='round' stroke-linejoin='round'/><circle cx='32' cy='32' r='3' fill='#e76624'/></svg>\n"
   },
   {
    "id": "rutinas",
@@ -533,11 +1745,184 @@
      "file": "rutinas-1.0.0.vanta",
      "size": 6781,
      "sha256": "fc0ade3953d4f6c9e1a53fd94d8d9eab9ee1673f63a1bb8af81af4cfca8b86c9"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.8,<1",
+     "requires": {},
+     "events": [
+      "LUZ_*",
+      "PECERA_*",
+      "POWER_*",
+      "PRESENCIA_*"
+     ],
+     "publishes": [
+      "RUTINA_*"
+     ],
+     "devices": [
+      "distancia",
+      "gas",
+      "humedad",
+      "pecera",
+      "suelo",
+      "temperatura"
+     ],
+     "talks": [
+      "contactos",
+      "luces",
+      "sensores"
+     ],
+     "data": "Las rutinas que hagas.",
+     "data_version": 1,
+     "changes": "Condiciones: «cuando llegue alguien, si está oscuro y hace más de 28 °C, enciende las luces». También puede reaccionar cuando algo se acerca al ultrasónico y, cuando los tengas, con sensores de tierra y de gas.",
+     "file": "rutinas-1.1.0.vanta",
+     "size": 8073,
+     "sha256": "fea9f622e441cbf16a16bd8d1c624bd0e2f077c763e2a565cb0ce1ce8c779d5f"
+    },
+    {
+     "version": "1.1.1",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.8,<1",
+     "requires": {},
+     "events": [
+      "LUZ_*",
+      "PECERA_*",
+      "POWER_*",
+      "PRESENCIA_*"
+     ],
+     "publishes": [
+      "RUTINA_*"
+     ],
+     "devices": [
+      "distancia",
+      "gas",
+      "humedad",
+      "pecera",
+      "suelo",
+      "temperatura"
+     ],
+     "talks": [
+      "contactos",
+      "luces",
+      "sensores"
+     ],
+     "data": "Las rutinas que hagas.",
+     "data_version": 1,
+     "changes": "Condiciones: «cuando llegue alguien, si está oscuro y hace más de 28 °C, enciende las luces». También puede reaccionar cuando algo se acerca al ultrasónico y, cuando los tengas, con sensores de tierra y de gas.",
+     "file": "rutinas-1.1.1.vanta",
+     "size": 8311,
+     "sha256": "5cf1605005fce0e1dc994bf0ef83d06e9eb482d3947c1f139c2b65f5b7569a2c"
+    },
+    {
+     "version": "1.2.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "CALENDARIO_AVISO",
+      "DESCANSO_AVISO",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "INTERNET_*",
+      "LUZ_*",
+      "PECERA_*",
+      "PENDIENTE_AVISO",
+      "POWER_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [
+      "RUTINA_*"
+     ],
+     "devices": [
+      "distancia",
+      "gas",
+      "humedad",
+      "pecera",
+      "suelo",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "descansos",
+      "luces",
+      "pecera",
+      "pendientes",
+      "sensores",
+      "temporizadores",
+      "vanta_ai",
+      "vls"
+     ],
+     "data": "Las rutinas que hagas.",
+     "data_version": 1,
+     "changes": "Muchas más opciones: reacciona a la lluvia, el internet, los dispositivos, temporizadores, calendario, pendientes, los peces y World, o cada cierto tiempo. Condiciones nuevas: entre semana, fin de semana, luces y lluvia. Cada rutina hace hasta tres cosas: color, brillo, un contacto por un rato, temporizadores, pendientes o pedirle algo a tu IA.",
+     "file": "rutinas-1.2.0.vanta",
+     "size": 11298,
+     "sha256": "4d073da31ee5d2c7dddcc8117030ec51b7ce0a0ab191afddec72c6357bea8deb"
+    },
+    {
+     "version": "1.3.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [
+      "CALENDARIO_AVISO",
+      "DESCANSO_AVISO",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "INTERNET_*",
+      "LUCES_*",
+      "LUZ_*",
+      "PECERA_*",
+      "PENDIENTE_AVISO",
+      "POWER_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [
+      "RUTINA_*"
+     ],
+     "devices": [
+      "distancia",
+      "gas",
+      "humedad",
+      "pecera",
+      "suelo",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "descansos",
+      "luces",
+      "pecera",
+      "pendientes",
+      "sensores",
+      "temporizadores",
+      "vanta_ai",
+      "vls"
+     ],
+     "data": "Las rutinas que hagas.",
+     "data_version": 1,
+     "changes": "Modos: un botón que hace varias cosas, con nueve ya armados y la opción de guardar tu cuarto como está ahora. Cada rutina se puede cambiar y hace hasta cinco cosas. Nuevas condiciones: sale o se mete el sol y se encienden o apagan las luces. Si repites algo a mano varios días, te lo sugiere; nunca lo activa sola.",
+     "file": "rutinas-1.3.0.vanta",
+     "size": 15575,
+     "sha256": "9f25a97b9fc6fcc04c3e90cc0b4aacd0c27becf2b224c325b11eb39e4357b94c"
     }
    ],
    "name": "Rutinas",
-   "summary": "Si pasa esto, haz aquello: tú eliges las dos partes.",
-   "description": "Junta lo que VANTA siente con lo que sabe hacer. Por ejemplo: cuando llegues, saluda a los peces; si hace mucho calor, avísame; a las 10 de la noche, apaga las luces. Puede encender un contacto solo si en Contactos permitiste que se encienda sin ti.",
+   "summary": "Modos de un toque, y lo que VANTA hace sola cuando pasa algo.",
+   "description": "Un modo hace varias cosas con un toque: Cine, Enfoque, Dormir o los que tú armes, también desde el teléfono o pidiéndoselo a tu IA. Una rutina hace lo mismo pero sola: cuando llegues, prende la luz y saluda a los peces; si empieza a llover, avísame. Cada una puede tener hasta tres condiciones y hacer hasta cinco cosas. Puede encender un contacto solo si en Contactos permitiste que se encienda sin ti.",
    "category": "Casa",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#3d3a8c'/><circle cx='17' cy='32' r='8' fill='#ffb454'/><path d='M26 32h14M35 25l7 7-7 7' fill='none' stroke='#e9f1f0' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/><rect x='45' y='24' width='9' height='16' rx='4.5' fill='#7fd6c2'/></svg>\n"
@@ -631,11 +2016,85 @@
      "file": "sensores-1.1.0.vanta",
      "size": 6476,
      "sha256": "43478e9fa7922b640500b92c4fb8a87192858194c1f426188fadce9f397df301"
+    },
+    {
+     "version": "1.2.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.13,<1",
+     "requires": {},
+     "events": [
+      "SENSOR_READING"
+     ],
+     "publishes": [
+      "LUZ_*",
+      "PRESENCIA_*",
+      "SENSOR_CALLADO"
+     ],
+     "devices": [
+      "claridad",
+      "corriente",
+      "distancia",
+      "exterior",
+      "gas",
+      "humedad",
+      "inclinacion",
+      "movimiento",
+      "oscuro",
+      "puerta",
+      "radar",
+      "suelo",
+      "temperatura",
+      "vibracion"
+     ],
+     "data": "Cuánto esperar para dar el cuarto por vacío.",
+     "data_version": 1,
+     "changes": "Tarjetas con dibujo y más compactas, la inclinación, cuánto movimiento hay y tu día en barras. Avisa si un sensor deja de contestar. «Avisos del cuarto» ahora vive aquí adentro, como extra.",
+     "file": "sensores-1.2.0.vanta",
+     "size": 10577,
+     "sha256": "115ecc3e9eecc951601a5643ac82314298b32fc9e7f8a3c720b566449871aadd"
+    },
+    {
+     "version": "1.2.1",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.13,<1",
+     "requires": {},
+     "events": [
+      "SENSOR_READING"
+     ],
+     "publishes": [
+      "LUZ_*",
+      "PRESENCIA_*",
+      "SENSOR_CALLADO"
+     ],
+     "devices": [
+      "claridad",
+      "corriente",
+      "distancia",
+      "exterior",
+      "gas",
+      "humedad",
+      "inclinacion",
+      "movimiento",
+      "oscuro",
+      "puerta",
+      "radar",
+      "suelo",
+      "temperatura",
+      "vibracion"
+     ],
+     "data": "Cuánto esperar para dar el cuarto por vacío.",
+     "data_version": 1,
+     "changes": "Tarjetas con dibujo y más compactas, la inclinación, cuánto movimiento hay y tu día en barras. Avisa si un sensor deja de contestar. «Avisos del cuarto» ahora vive aquí adentro, como extra.",
+     "file": "sensores-1.2.1.vanta",
+     "size": 10652,
+     "sha256": "5d461b41050899ae2c8bf2031354858d1ed62aa4b0f27a7dc5522f41a7449cfc"
     }
    ],
    "name": "Sensores",
    "summary": "Todo lo que sienten tus placas, con gráficas y presencia.",
-   "description": "Junta las lecturas de todos tus dispositivos: temperatura, humedad, luz, movimiento, distancia y corriente. Muestra el mínimo y el máximo del día y sabe si hay alguien en el cuarto, para que las luces y los contactos puedan reaccionar.",
+   "description": "Junta las lecturas de todos tus dispositivos: temperatura, humedad, luz, movimiento, distancia, inclinación y corriente; y ya está listo para radar, tierra de plantas, gas, puertas y vibración. Muestra el mínimo y el máximo del día y sabe si hay alguien en el cuarto, para que las luces y los contactos puedan reaccionar.",
    "category": "Casa",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1f6f66'/><path d='M10 40l9-1 6-19 8 28 7-17 4 9h10' fill='none' stroke='#e9f1f0' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/><circle cx='50' cy='19' r='5' fill='#ffb454'/></svg>",
@@ -703,6 +2162,43 @@
    }
   },
   {
+   "id": "suerte",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus ruletas.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "suerte-1.0.0.vanta",
+     "size": 5594,
+     "sha256": "93a53b3c8223cf2792a04fb029e11df04416d5c9cd45c09ec9fa609604f6995d"
+    }
+   ],
+   "name": "Suerte",
+   "summary": "Dados, moneda, números al azar y una ruleta con tus opciones.",
+   "description": "Para cuando nadie se decide. Tira hasta seis dados, echa un volado, saca un número o gira una ruleta con las opciones que tú escribas; las que más uses se quedan guardadas.",
+   "category": "Herramientas",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#b8324f'/><rect x='14' y='14' width='36' height='36' rx='9' fill='#fff4ea' transform='rotate(-10 32 32)'/><g fill='#b8324f'><circle cx='23' cy='26' r='3.800'/><circle cx='41' cy='22' r='3.800'/><circle cx='32' cy='32' r='3.800'/><circle cx='23' cy='42' r='3.800'/><circle cx='41' cy='38' r='3.800'/></g></svg>\n"
+  },
+  {
+   "id": "tele",
+   "versions": [],
+   "name": "VANTA en la tele",
+   "summary": "Todo VANTA en pantalla grande y con control.",
+   "description": "El menú, la pecera, los relojes y los juegos en la tele, para usarlos con un control remoto o de consola. Ya se puede mover por los botones con flechas. Falta la Raspberry Pi y el control.",
+   "category": "Pantalla",
+   "author": "VANTA",
+   "icon": ""
+  },
+  {
    "id": "temporizadores",
    "versions": [
     {
@@ -740,6 +2236,24 @@
      "file": "temporizadores-1.1.0.vanta",
      "size": 4180,
      "sha256": "ffc11466d774186cf44f74a576e091e2ca11ce816fae4ac0da50c8fdc512e6fa"
+    },
+    {
+     "version": "1.2.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.6,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [
+      "TEMPORIZADOR_*"
+     ],
+     "devices": [],
+     "data": "Los temporizadores en marcha.",
+     "data_version": 1,
+     "changes": "Pantalla más compacta.",
+     "file": "temporizadores-1.2.0.vanta",
+     "size": 3742,
+     "sha256": "fa3a56e40fac874023e9e48f2c14979573357bc14c7c2b2fce2afeb3b67f1ff4"
     }
    ],
    "name": "Temporizadores",
@@ -748,6 +2262,87 @@
    "category": "Herramientas",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#7a2f22'/><circle cx='32' cy='35' r='19' fill='#e9f1f0'/><path d='M32 35V22M32 35l8 6M27 10h10' stroke='#7a2f22' stroke-width='4' stroke-linecap='round'/></svg>"
+  },
+  {
+   "id": "tiempo",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [
+      "BOARD_*",
+      "CALENDARIO_AVISO",
+      "CONTACTO_*",
+      "CORE_*",
+      "CUARTO_AVISO",
+      "DESCANSO_AVISO",
+      "DEVICE_*",
+      "IA_MENSAJE",
+      "INTERNET_*",
+      "LUCES_*",
+      "LUZ_*",
+      "NETWORK_CHANGED",
+      "PECERA_*",
+      "PENDIENTE_AVISO",
+      "POWER_*",
+      "PRESENCIA_*",
+      "RUTINA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [],
+     "devices": [
+      "humedad",
+      "luz",
+      "movimiento",
+      "pecera",
+      "rele",
+      "temperatura"
+     ],
+     "data": "Nada propio: lee lo que CORE ya guarda.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "tiempo-1.0.0.vanta",
+     "size": 8042,
+     "sha256": "b4f01944f2277d5066a807077981f778b6ea4d102dd88d55ec4290f1655cbf04"
+    }
+   ],
+   "name": "Máquina del tiempo",
+   "summary": "Regresa a cualquier hora y mira qué pasó y por qué.",
+   "description": "Mueve la línea del día y ve cómo estaba tu cuarto a esa hora: si había alguien, la luz, la temperatura y los peces. Toca algo que pasó y te dice por qué, con lo que venía antes. Usa lo que VANTA ya guarda (hasta 90 días); no graba imagen ni sonido.",
+   "category": "Casa",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#4b3a8f'/><path d='M14 32a18 18 0 1 1 5 12.500' fill='none' stroke='#cfc3ff' stroke-width='5' stroke-linecap='round'/><path d='M7 25l7 8 8-7' fill='none' stroke='#cfc3ff' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><path d='M32 22v11l8 5' fill='none' stroke='#ffb454' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/></svg>\n"
+  },
+  {
+   "id": "universo",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los planetas que guardas y cuántos has visitado.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "universo-1.0.0.vanta",
+     "size": 10893,
+     "sha256": "a31050f3a9d2a7da7fb185199b2e01d2245327d70034fb6669865fec6c7eefb0"
+    }
+   ],
+   "name": "Universo",
+   "summary": "Un universo entero para explorar, siempre con mundos nuevos.",
+   "description": "Viaja entre estrellas, entra a sus sistemas y visita planetas que nadie ha visto: con mares, anillos, tormentas o seres propios. Cada estrella siempre es la misma, así que puedes volver. Ponle nombre a tus planetas favoritos y quédate con ellos. Dicen que hay algunos lugares muy raros.",
+   "category": "Ciencia",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#241447'/><circle cx='32' cy='32' r='14' fill='#ff8f5a'/><path d='M20 27q12 6 25-1M19 35q13 6 26 0' stroke='#d9643a' stroke-width='3' fill='none'/><ellipse cx='32' cy='33' rx='26' ry='8' fill='none' stroke='#f3d6a4' stroke-width='4' transform='rotate(-18 32 33)' stroke-dasharray='58 28 200'/><g fill='#fff'><circle cx='12' cy='14' r='2'/><circle cx='52' cy='12' r='1.500'/><circle cx='50' cy='53' r='2'/></g></svg>\n"
   },
   {
    "id": "vanta_ai",
@@ -919,11 +2514,219 @@
      "file": "vanta_ai-0.4.0.vanta",
      "size": 32165,
      "sha256": "eaeb0ceca5ee984c0eb9267374bf18edcea672d23ceba12ad24322ea8417b507"
+    },
+    {
+     "version": "0.5.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.11,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "demo_movimiento",
+      "luces",
+      "pendientes",
+      "sensores",
+      "temporizadores",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, tus atajos, lo programado, la personalidad y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Entiende varias órdenes juntas, órdenes para después, «apágala» y «otra vez». Aprende tus atajos, dice si va a llover, lee tu Calendario y, cuando no entiende, propone lo más parecido.",
+     "file": "vanta_ai-0.5.0.vanta",
+     "size": 40031,
+     "sha256": "1af4e93571f3ea50cbb57ab68fe9364b3632a431aad6d406e2aa8aab10951992"
+    },
+    {
+     "version": "0.6.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "demo_movimiento",
+      "luces",
+      "pendientes",
+      "sensores",
+      "temporizadores",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, lo que Martes te va a preguntar, tus atajos, lo programado, con quién hablas y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Ahora son cinco, con nombre, color y forma de ser: llámalos por su nombre. Entienden «luces en azul», «escena blanco» y «azules», comparan con ayer, dan ideas, dicen qué notaron, saben cómo se usa VANTA y Martes te pregunta por lo que le cuentas.",
+     "file": "vanta_ai-0.6.0.vanta",
+     "size": 59686,
+     "sha256": "3c40dd977106376f12282521233e99cd7b5106150046ce58b84de9a21e611c2a"
+    },
+    {
+     "version": "0.7.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "demo_movimiento",
+      "luces",
+      "notas",
+      "observatorio",
+      "pendientes",
+      "rutinas",
+      "sensores",
+      "temporizadores",
+      "tiempo",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, lo que Martes te va a preguntar, tus atajos, lo programado, con quién hablas y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Ya hablan: cada quien con su voz, en el teléfono que elijas, y en la app puedes hablarles con el micrófono. Guarda notas («nota: comprar pan»), pone tus modos («modo cine»), te dice por qué se prendió la luz y cómo está la Luna, y conoce las apps nuevas. Ahora son cinco, con nombre, color y forma de ser: llámalos por su nombre. Entienden «luces en azul», «escena blanco» y «azules», comparan con ayer, dan ideas, dicen qué notaron, saben cómo se usa VANTA y Martes te pregunta por lo que le cuentas.",
+     "file": "vanta_ai-0.7.0.vanta",
+     "size": 65701,
+     "sha256": "db9cf6515fc613e4bfe133e46ee79e38f087d1127c160d56d91deddae11e0ee0"
+    },
+    {
+     "version": "0.7.1",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "demo_movimiento",
+      "luces",
+      "notas",
+      "observatorio",
+      "pendientes",
+      "rutinas",
+      "sensores",
+      "temporizadores",
+      "tiempo",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, lo que Martes te va a preguntar, tus atajos, lo programado, con quién hablas y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Ya hablan: cada quien con su voz, en el teléfono que elijas, y en la app puedes hablarles con el micrófono. Guarda notas («nota: comprar pan»), pone tus modos («modo cine»), te dice por qué se prendió la luz y cómo está la Luna, y conoce las apps nuevas. Ahora son cinco, con nombre, color y forma de ser: llámalos por su nombre. Entienden «luces en azul», «escena blanco» y «azules», comparan con ayer, dan ideas, dicen qué notaron, saben cómo se usa VANTA y Martes te pregunta por lo que le cuentas.",
+     "file": "vanta_ai-0.7.1.vanta",
+     "size": 65700,
+     "sha256": "3f6c48f4cf856926ba9400cdba5a10886faa38adaf4057c0911fc8f1731045a9"
+    },
+    {
+     "version": "0.7.2",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "demo_movimiento",
+      "luces",
+      "nas",
+      "notas",
+      "observatorio",
+      "pendientes",
+      "rutinas",
+      "sensores",
+      "temporizadores",
+      "tiempo",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, lo que Martes te va a preguntar, tus atajos, lo programado, con quién hablas y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Ya hablan: cada quien con su voz, en el teléfono que elijas, y en la app puedes hablarles con el micrófono. Guarda notas («nota: comprar pan»), pone tus modos («modo cine»), te dice por qué se prendió la luz y cómo está la Luna, y conoce las apps nuevas. Ahora son cinco, con nombre, color y forma de ser: llámalos por su nombre. Entienden «luces en azul», «escena blanco» y «azules», comparan con ayer, dan ideas, dicen qué notaron, saben cómo se usa VANTA y Martes te pregunta por lo que le cuentas.",
+     "file": "vanta_ai-0.7.2.vanta",
+     "size": 65988,
+     "sha256": "4c5b55effb2be12a1529d677d47c21b9b0536c6ab26b71a0dd81508d4d35d507"
     }
    ],
    "name": "VANTA AI",
-   "summary": "Pídele cosas a VANTA con tus palabras. Funciona sin internet.",
-   "description": "Entiende órdenes y preguntas sobre tu casa: luces, contactos, sensores, temporizadores, pendientes y peces. Lleva la cuenta de tus materiales («compré 4 botones», «¿qué me falta para las luces?»), recuerda lo que le pidas y te escribe cuando llegas. Platica lo de todos los días, entiende abreviaturas y errores de dedo, hace cuentas y cuenta chistes. Tiene cinco personalidades que comparten la misma memoria. Todavía no lleva un modelo de inteligencia, así que no conversa de cualquier tema.",
+   "summary": "Cinco IA que te ayudan y platican contigo. Funcionan sin internet.",
+   "description": "Martes, Helios, Iris, Atenea y Argos. Comparten la misma memoria y hacen lo mismo, pero cada quien es distinto: Martes se acuerda de lo que le cuentas y luego te pregunta, Helios da reportes, Iris propone ideas, Atenea compara y Argos se fija en todo. Los llamas por su nombre: «Oye Helios, dame el reporte». Entienden órdenes y preguntas sobre tu casa: luces, contactos, sensores, clima, temporizadores, pendientes, calendario y peces. Hacen varias cosas de una frase, las dejan para después y aprenden tus atajos. Llevan la cuenta de tus materiales y te escriben cuando llegas, nunca de noche. Todavía no llevan un modelo de inteligencia: ese llega con la Raspberry Pi.",
    "category": "Asistente",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#4a3b6b'/><path d='M14 18h36v24H32l-10 9v-9h-8z' fill='#e9f1f0'/><circle cx='25' cy='30' r='3' fill='#4a3b6b'/><circle cx='39' cy='30' r='3' fill='#4a3b6b'/></svg>"
@@ -950,14 +2753,103 @@
      "file": "vls-0.1.0.vanta",
      "size": 27040,
      "sha256": "90e32d622bc0f5c861163c953c60afda19bdc409ec586afd6575df054553e58e"
+    },
+    {
+     "version": "0.2.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.13,<1",
+     "requires": {
+      "pecera": ">=1"
+     },
+     "events": [
+      "PECERA_*"
+     ],
+     "publishes": [
+      "VLS_*"
+     ],
+     "devices": [],
+     "data": "Tu mundo: peces, monedas, cultivos, hallazgos y diario.",
+     "data_version": 1,
+     "changes": "Ahora la pecera y World son un mismo lugar, con tus peces tal como se ven en las placas. Llegan ayudantes que trabajan solos: riegan, cuidan el almacén, buscan vetas, traen cosas de lejos y más. Tu mundo se conserva.",
+     "file": "vls-0.2.0.vanta",
+     "size": 34001,
+     "sha256": "867d6b2b49169e12024d0335a05fe619a96f449a0b14de217d9fa7f979a3aa25"
+    },
+    {
+     "version": "0.3.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.13,<1",
+     "requires": {
+      "pecera": ">=1"
+     },
+     "events": [
+      "PECERA_*"
+     ],
+     "publishes": [
+      "VLS_*"
+     ],
+     "devices": [],
+     "data": "Tu mundo: peces, monedas, cultivos, hallazgos y diario.",
+     "data_version": 1,
+     "changes": "Tus dos peceras se ven como en la app y arriba eliges: juntas en una sola agua, separadas o las pantallas reales. Todo lo de World sigue debajo de la arena y tu mundo se conserva.",
+     "file": "vls-0.3.0.vanta",
+     "size": 34178,
+     "sha256": "26fe94c971d5fac200b2b733b10f94345f23bb97ba735586344341eed43af260"
+    },
+    {
+     "version": "0.3.1",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.14.1,<1",
+     "requires": {
+      "pecera": ">=1"
+     },
+     "events": [
+      "PECERA_*"
+     ],
+     "publishes": [
+      "VLS_*"
+     ],
+     "devices": [],
+     "data": "Tu mundo: peces, monedas, cultivos, hallazgos y diario.",
+     "data_version": 1,
+     "changes": "Tus dos peceras se ven como en la app y arriba eliges: juntas en una sola agua, separadas o las pantallas reales. Todo lo de World sigue debajo de la arena y tu mundo se conserva. Y ya no se quedan dormidos si las placas dicen que despertaron.",
+     "file": "vls-0.3.1.vanta",
+     "size": 34463,
+     "sha256": "afaf2969ac45bbfb60844d7263e70defe0bfe8d5f42d60e171e509b4c9734f65"
+    },
+    {
+     "version": "0.4.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15,<1",
+     "requires": {
+      "pecera": ">=1.2"
+     },
+     "events": [
+      "PECERA_*"
+     ],
+     "publishes": [
+      "VLS_*"
+     ],
+     "devices": [],
+     "data": "Tu mundo: peces, monedas, cultivos, hallazgos y diario.",
+     "data_version": 1,
+     "changes": "Menú nuevo, con apartados y un botón para recoger todo. Quien llega por primera vez te espera 12 horas en tu pecera y te avisa: tócalo o presiona Aceptar en la placa para recibirlo. El cangrejo ya trae casco y a tus peces se les nota en los ojos cómo están. Tu mundo se conserva.",
+     "file": "vls-0.4.0.vanta",
+     "size": 38460,
+     "sha256": "4ba1782fd71bff0930ac8196ae48c2aeea863fe963e08897ede8db2bde2d17f8"
     }
    ],
-   "name": "Mundo VLS",
-   "summary": "La mina, los cultivos, las expediciones y las batallas de tus peces.",
-   "description": "Un mundo que continúa viviendo, incluso cuando no lo estás mirando. Tus dos peces salen a explorar, siembran, descubren cosas y a veces se topan con alguien. Un cangrejo minero puede quedarse a trabajar, los ladrones intentan llevarse lo del almacén y las batallas se juegan apuntando con el dedo. Nada es obligatorio y nadie se pierde: si no entras, ellos se las arreglan.",
+   "name": "World",
+   "summary": "Lo que hay debajo de la arena: mina, cultivos, expediciones, batallas y ayudantes.",
+   "description": "Extra de VLS. Tu pecera continúa debajo de la arena y sigue viviendo aunque no la mires. Tus dos peces salen a explorar, siembran, descubren cosas y a veces se topan con alguien. Un cangrejo minero puede quedarse a trabajar y de vez en cuando llegan ayudantes que hacen lo suyo solos: si los tratas bien, algunos se quedan a vivir. Nada es obligatorio y nadie se pierde.",
    "category": "Vida virtual",
    "author": "VANTA",
-   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1673b8'/><path d='M9 21q12-7 23 0t23 0v28a6 6 0 0 1-6 6H15a6 6 0 0 1-6-6z' fill='#2fa3e6'/><path d='M43 36c-5-7-15-8-22-2l-7-5v14l7-5c7 6 17 5 22-2z' fill='#ffb454'/><circle cx='35' cy='34' r='2' fill='#0b1d26'/></svg>\n"
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1673b8'/><path d='M0 33q16-5 32 0t32 0v16a15 15 0 0 1-15 15H15A15 15 0 0 1 0 49z' fill='#d9bf87'/><path d='M0 41q16-4 32 0t32 0v8a15 15 0 0 1-15 15H15A15 15 0 0 1 0 49z' fill='#4a372c'/><rect x='12' y='46' width='40' height='11' rx='5.500' fill='#1e1512'/><path d='M22 48l4 3.500-4 3.500-4-3.500z' fill='#b98cff'/><path d='M40 48l4 3.500-4 3.500-4-3.500z' fill='#ffd35c'/><path d='M42 18c-4-5-12-6-17-1l-6-4v11l6-4c5 5 13 4 17-2z' fill='#ffb454'/><circle cx='36' cy='17' r='1.700' fill='#0b1d26'/></svg>\n",
+   "extends": "pecera"
   }
  ],
  "core": {
@@ -1011,6 +2903,86 @@
     "file": "core-0.12.0.vanta",
     "size": 146110,
     "sha256": "de6862a17ac72596062b1633451671855c68a2f051d4a94ab953658662c1707a"
+   },
+   {
+    "version": "0.13.0",
+    "channel": "stable",
+    "date": "2026-12-28",
+    "schema": 3,
+    "changes": "Los extras viven dentro de su módulo (World en VLS, Luz con movimiento en Luces, Avisos del cuarto en Sensores), la tienda se puede filtrar, Ajustes ocupa menos y hay un Monitor para ver qué trabaja. Un sensor que deja de contestar ya no enseña un dato viejo.",
+    "file": "core-0.13.0.vanta",
+    "size": 152851,
+    "sha256": "9d69a12503a91cac0d603544ab09f497c5b05ae992ab4cf5ada51086a86ceec8"
+   },
+   {
+    "version": "0.13.1",
+    "channel": "stable",
+    "date": "2026-12-28",
+    "schema": 3,
+    "changes": "Los videos y canciones de Archivos se pueden adelantar, y varios arreglos.",
+    "file": "core-0.13.1.vanta",
+    "size": 153228,
+    "sha256": "61ddbe243412ba2078321facd3efd2453d009add068e56b52b717541924a933b"
+   },
+   {
+    "version": "0.14.0",
+    "channel": "stable",
+    "date": "2026-12-29",
+    "schema": 3,
+    "changes": "Tres redes por placa y la siguiente si una falla. CORE encuentra las placas y el foco aunque cambie el módem, y puede ponerles su versión nueva por WiFi. VLS se ve igual que en la app: separadas, juntas o las pantallas reales. Sin VLS instalado ya no se habla de peces.",
+    "file": "core-0.14.0.vanta",
+    "size": 162964,
+    "sha256": "2dfd4083825c8570c8e1c9551e196184be6fea0ff63be98166952dc801f84dab"
+   },
+   {
+    "version": "0.14.1",
+    "channel": "stable",
+    "date": "2026-12-29",
+    "schema": 3,
+    "changes": "El foco mueve solo sus escenas, suaves y sin cortes. World ya se da cuenta cuando los peces despiertan.",
+    "file": "core-0.14.1.vanta",
+    "size": 163964,
+    "sha256": "a7ee14a2ba0bc7c51ab7a75cb8fe15c33e644652fd74d6ca37ef89c9d47be7c5"
+   },
+   {
+    "version": "0.14.2",
+    "channel": "stable",
+    "date": "2026-12-29",
+    "schema": 3,
+    "changes": "El foco mueve solo sus escenas, suaves y sin cortes, y obedece más rápido. World ya se da cuenta cuando los peces despiertan.",
+    "file": "core-0.14.2.vanta",
+    "size": 164431,
+    "sha256": "ee303d7957766870a6b65efa510a36413ed663b7ef69c5bae3adda92d75b95e8"
+   },
+   {
+    "version": "0.15.0",
+    "channel": "stable",
+    "date": "2026-12-29",
+    "schema": 3,
+    "changes": "Mis redes: cambia las 3 redes de tus placas, ponlas en orden y prueba si la clave sirve; te avisa con la luz y en el teléfono. La luz obedece al instante y las visitas de World te esperan en la pecera.",
+    "file": "core-0.15.0.vanta",
+    "size": 170310,
+    "sha256": "9b9561ecc7a030bc86523d2d1c0c4525fad6ac39336da784c6bfe13b5431efa0"
+   },
+   {
+    "version": "0.15.1",
+    "channel": "stable",
+    "date": "2026-12-29",
+    "schema": 3,
+    "changes": "Más apps y modos de un toque. En Actividad ya se ve por qué cambió cada luz, el sonido de los módulos llega al teléfono y los avisos dicen más claro qué pasó.",
+    "file": "core-0.15.1.vanta",
+    "size": 171889,
+    "sha256": "3134375964a2223a188a784323708a56b93885992314fe7bdefe758c8b4c12f2"
+   },
+   {
+    "version": "0.15.2",
+    "channel": "stable",
+    "date": "2026-12-29",
+    "schema": 3,
+    "changes": "Conecta tu NAS: el módulo NAS enseña tus carpetas, fotos, videos y música sin poder cambiarles nada. Las contraseñas solo se escriben en la compu o por Tailscale.",
+    "file": "core-0.15.2.vanta",
+    "size": 172110,
+    "sha256": "36ea36415fe37e1cd1948b92acf58c7905943ed9d5771e585ffd80e9b1b39143"
    }
   ]
  },
@@ -1085,6 +3057,46 @@
     "file": "app-0.16.0.apk",
     "size": 525036,
     "sha256": "e2d2de1271085111a8acf91a12092f48fd9f1578e3e10cf85c16c4437d3c77a3"
+   },
+   {
+    "code": 20,
+    "version": "0.17.0",
+    "channel": "stable",
+    "date": "2026-12-29",
+    "changes": "Personaliza arrastrando y con vista previa, Módulos como menú, Sensores en su propio lugar, World dentro de VLS y menús más compactos.",
+    "file": "app-0.17.0.apk",
+    "size": 541639,
+    "sha256": "6b3c1623d8a283b01d1a9960539c74cb91d07e5c6993ad3e2c2e6dc82e71f40e"
+   },
+   {
+    "code": 21,
+    "version": "0.18.0",
+    "channel": "stable",
+    "date": "2026-12-29",
+    "changes": "VLS y VANTA AI solo aparecen si los tienes instalados; al instalarlos se acomodan solos. En VLS eliges peceras separadas, juntas o las pantallas reales, también con World.",
+    "file": "app-0.18.0.apk",
+    "size": 541639,
+    "sha256": "65942d9357c516265495d5d99f4c939a7f405cc359d4b8b6275ec2882f509b43"
+   },
+   {
+    "code": 22,
+    "version": "0.18.1",
+    "channel": "stable",
+    "date": "2026-12-29",
+    "changes": "World ya se conecta en el teléfono: la app perdía la respuesta de CORE al abrir VLS. Si CORE no contesta, lo vuelve a intentar sola.",
+    "file": "app-0.18.1.apk",
+    "size": 541636,
+    "sha256": "5f888b78d91829ff009aca1ff932f1ae8a1a00bfa72d747da03a7cb9484f7269"
+   },
+   {
+    "code": 23,
+    "version": "0.19.0",
+    "channel": "stable",
+    "date": "2026-12-29",
+    "changes": "Tus IA ya hablan y las puedes llamar con el micrófono. Widget de modos, botones de luces y modos en la cortina del teléfono, y tarjetas NFC que ponen un modo al acercarlas.",
+    "file": "app-0.19.0.apk",
+    "size": 570650,
+    "sha256": "ea92dcfadf1bbf1ac4ac62fcf89c06542063ba69d6e9456f1b4757a868c66d16"
    }
   ]
  }
