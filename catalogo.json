@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 4,
+ "number": 7,
  "modules": [
   {
    "id": "avisos_cuarto",
@@ -662,11 +662,46 @@
      "file": "vanta_ai-0.2.0.vanta",
      "size": 20004,
      "sha256": "0f96c9f2e62edae6dd9a660a19ccde44713a32c94ad0182e4fee75096c40da6d"
+    },
+    {
+     "version": "0.3.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.8,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "contactos",
+      "luces",
+      "pendientes",
+      "sensores",
+      "temporizadores"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, la personalidad y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Ya entiende «ola», abreviaturas y errores de dedo. Platica, cuenta chistes, hace cuentas y dice cuánto falta para una fecha.",
+     "file": "vanta_ai-0.3.0.vanta",
+     "size": 31620,
+     "sha256": "11d2624a44179476c9e75aa4d18419e9baf3c93116d8a72ab4310fae05ec3fe8"
     }
    ],
    "name": "VANTA AI",
    "summary": "Pídele cosas a VANTA con tus palabras. Funciona sin internet.",
-   "description": "Entiende órdenes y preguntas sobre tu casa: luces, contactos, sensores, temporizadores, pendientes y peces. Lleva la cuenta de tus materiales («compré 4 botones», «¿qué me falta para las luces?»), recuerda lo que le pidas y te escribe cuando llegas. Tiene cinco personalidades que comparten la misma memoria. Es la base: todavía no lleva un modelo de inteligencia, así que no conversa de cualquier tema.",
+   "description": "Entiende órdenes y preguntas sobre tu casa: luces, contactos, sensores, temporizadores, pendientes y peces. Lleva la cuenta de tus materiales («compré 4 botones», «¿qué me falta para las luces?»), recuerda lo que le pidas y te escribe cuando llegas. Platica lo de todos los días, entiende abreviaturas y errores de dedo, hace cuentas y cuenta chistes. Tiene cinco personalidades que comparten la misma memoria. Todavía no lleva un modelo de inteligencia, así que no conversa de cualquier tema.",
    "category": "Asistente",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#4a3b6b'/><path d='M14 18h36v24H32l-10 9v-9h-8z' fill='#e9f1f0'/><circle cx='25' cy='30' r='3' fill='#4a3b6b'/><circle cx='39' cy='30' r='3' fill='#4a3b6b'/></svg>"
@@ -676,10 +711,11 @@
    "versions": [],
    "name": "VLS",
    "summary": "El ecosistema vivo de tus peces.",
-   "description": "Un mundo que continúa viviendo, incluso cuando no lo estás mirando. Tus peces tendrán identidad, rutinas y relaciones propias.",
+   "description": "Un mundo que continúa viviendo, incluso cuando no lo estás mirando. Dos peceras conectadas, clima, música, juegos y sorpresas.",
    "category": "Vida virtual",
    "author": "VANTA",
-   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1673b8'/><path d='M9 21q12-7 23 0t23 0v28a6 6 0 0 1-6 6H15a6 6 0 0 1-6-6z' fill='#2fa3e6'/><path d='M43 36c-5-7-15-8-22-2l-7-5v14l7-5c7 6 17 5 22-2z' fill='#ffb454'/><circle cx='35' cy='34' r='2' fill='#0b1d26'/></svg>"
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1673b8'/><path d='M9 21q12-7 23 0t23 0v28a6 6 0 0 1-6 6H15a6 6 0 0 1-6-6z' fill='#2fa3e6'/><path d='M43 36c-5-7-15-8-22-2l-7-5v14l7-5c7 6 17 5 22-2z' fill='#ffb454'/><circle cx='35' cy='34' r='2' fill='#0b1d26'/></svg>",
+   "note": "Ya funciona: tus peces viven en las placas y se manejan desde la app, en Inicio › VLS. No hay nada que instalar aquí."
   }
  ],
  "core": {
@@ -693,6 +729,26 @@
     "file": "core-0.8.0.vanta",
     "size": 122893,
     "sha256": "6023a8a70fa9a3148cae9afcef474639c643fe3ec4e04bbfdee2a59025f2bb6c"
+   },
+   {
+    "version": "0.9.0",
+    "channel": "stable",
+    "date": "2026-12-28",
+    "schema": 3,
+    "changes": "Ajustes de notificaciones, la cuadrada ya no se pierde a cada rato e iconos en Ajustes.",
+    "file": "core-0.9.0.vanta",
+    "size": 124841,
+    "sha256": "55c9f34134e82c6775b7049b4cb8dd354db204084dad2e35e93afe3c3c5ab0ad"
+   },
+   {
+    "version": "0.10.1",
+    "channel": "stable",
+    "date": "2026-12-28",
+    "schema": 3,
+    "changes": "Una guirnalda en el inicio que cambia sola con la temporada, y otra para tu cumpleaños. Se eligen en Ajustes › Temporadas.",
+    "file": "core-0.10.1.vanta",
+    "size": 138960,
+    "sha256": "073a72a46bfd1554272a453192e88fedda485e06f0ff05cbd739cb02ed185ea6"
    }
   ]
  },
@@ -707,6 +763,26 @@
     "file": "app-0.11.0.apk",
     "size": 201533,
     "sha256": "33c9b77292ffe3a74ce1ff15d9311be62a3ec3ad17643846f256874612cdecf0"
+   },
+   {
+    "code": 13,
+    "version": "0.12.0",
+    "channel": "stable",
+    "date": "2026-12-28",
+    "changes": "Icono nuevo a elegir, barra con iconos, tus peces en vivo en el inicio y notificaciones a tu gusto.",
+    "file": "app-0.12.0.apk",
+    "size": 224126,
+    "sha256": "b30612b9b4ecf9ac4fc34751115f1ba75ecc9349d3f18c3ab69918f636e4afc4"
+   },
+   {
+    "code": 15,
+    "version": "0.13.1",
+    "channel": "stable",
+    "date": "2026-12-28",
+    "changes": "La guirnalda de temporada en el inicio, igual que en CORE. Se apaga en Ajustes.",
+    "file": "app-0.13.1.apk",
+    "size": 313652,
+    "sha256": "8e2483031882384d5f2ad0f494aedd72bb3bbdb4cc4ff37558ce3d7037fcb1a4"
    }
   ]
  }
