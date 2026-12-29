@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 9,
+ "number": 10,
  "modules": [
   {
    "id": "avisos_cuarto",
@@ -35,6 +35,38 @@
    "category": "Casa",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1d5f55'/><path d='M27 14a6 6 0 0 1 12 0v22a11 11 0 1 1-12 0z' fill='#e9f1f0'/><circle cx='33' cy='45' r='6' fill='#e76624'/><path d='M33 45V24' stroke='#e76624' stroke-width='4' stroke-linecap='round'/></svg>"
+  },
+  {
+   "id": "clima",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.11,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [
+      "cielo",
+      "exterior",
+      "humedad",
+      "temperatura"
+     ],
+     "data": "Tu lugar y el último clima. Le pide el clima a Open-Meteo con las coordenadas redondeadas de ese lugar, sin decir quién eres.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "clima-1.0.0.vanta",
+     "size": 11861,
+     "sha256": "e7cc14426f507a549f8625a08f1e6ed14fac63a1fcd467f5310f81f77aefa61a"
+    }
+   ],
+   "name": "Clima",
+   "summary": "La pantalla del clima de la cuadrada, con pronóstico y widget para el teléfono.",
+   "description": "El cielo de donde vives, con la pirámide, los nopales y la hora de verdad: amanece, se nubla y llueve al mismo tiempo que afuera. También muestra tu cuarto y lo que viene en las próximas horas y días. Sin elegir lugar usa lo que dice la cuadrada; si eliges uno, funciona aunque ella esté apagada.",
+   "category": "Casa",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#2f8fd0'/><circle cx='43' cy='21' r='9' fill='#ffcf5a'/><path d='M0 49h64v1a14 14 0 0 1-14 14H14A14 14 0 0 1 0 50z' fill='#7a9c4f'/><path d='M10 49l5-6h4l4-6h4l3-5h6l3 5h4l4 6h4l5 6z' fill='#c9a46c'/><path d='M30 32h6l3 17H27z' fill='#e3c793'/><path d='M12 27a5 5 0 1 1 1-9 7 7 0 0 1 13 2 4 4 0 1 1 1 7z' fill='#f4fbff'/></svg>\n"
   },
   {
    "id": "contactos",
@@ -300,11 +332,42 @@
      "file": "luces-1.1.0.vanta",
      "size": 7882,
      "sha256": "fea25e06b0121863921e20e9ffb4047b90844977a7eadea13dcbd8755636060a"
+    },
+    {
+     "version": "1.2.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.11,<1",
+     "requires": {},
+     "events": [
+      "CUARTO_AVISO",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "LUZ_*",
+      "PECERA_*",
+      "POWER_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [],
+     "devices": [
+      "luz"
+     ],
+     "talks": [
+      "sensores"
+     ],
+     "data": "La escena, el brillo y a qué reaccionan.",
+     "data_version": 1,
+     "changes": "Ya maneja focos de CozyLife: se buscan desde aquí mismo. Y tiene sus propias secciones en la barra de abajo.",
+     "file": "luces-1.2.0.vanta",
+     "size": 8418,
+     "sha256": "299c68a8438fc3f810cd5c4e2c829de4583d32e906e7b5d547ce422e7ab13963"
     }
    ],
    "name": "Luces",
-   "summary": "Tus tiras RGBIC con escenas que reaccionan a la pecera y a la casa.",
-   "description": "Elige una escena o un color y deja que las luces reaccionen: ola verde cuando comen tus peces, azul profundo cuando se duermen, ámbar con los avisos y rojo suave si se va la corriente. Lo urgente siempre gana a lo decorativo. Con el módulo Sensores se apagan solas cuando no hay nadie.",
+   "summary": "Tus focos y tiras con escenas que reaccionan a la pecera y a la casa.",
+   "description": "Elige una escena o un color y deja que las luces reaccionen: ola verde cuando comen tus peces, azul profundo cuando se duermen, ámbar con los avisos y rojo suave si se va la corriente. Lo urgente siempre gana a lo decorativo. Maneja focos de CozyLife, tiras con WLED y las tiras de VANTA. Con el módulo Sensores se apagan solas cuando no hay nadie.",
    "category": "Casa",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#253a7a'/><path d='M12 44c9-24 14 8 22-10s11-12 18-16' fill='none' stroke='#12b8c9' stroke-width='7' stroke-linecap='round'/><circle cx='14' cy='40' r='5' fill='#ffb454'/><circle cx='33' cy='36' r='5' fill='#ff5a9a'/><circle cx='51' cy='19' r='5' fill='#8fe36b'/></svg>",
@@ -343,6 +406,7 @@
      "Regresa a Módulos y toca «Activar»."
     ],
     "warnings": [
+     "Esta guía es para las tiras. Un foco de CozyLife no lleva cables: se busca en Luces, Ajustes.",
      "La tira nunca se alimenta de los pines de la placa.",
      "Las tiras de 4 cables (+, R, G, B) no sirven: todas sus luces van del mismo color.",
      "Si parpadea con cable largo, hace falta un convertidor 74AHCT125."
@@ -480,6 +544,35 @@
      "file": "sensores-1.0.1.vanta",
      "size": 6209,
      "sha256": "afeac5e27a8d7e269bb9cf57729500f1adb1680977afbd6eae4d3d2f86fffda1"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.11,<1",
+     "requires": {},
+     "events": [
+      "SENSOR_READING"
+     ],
+     "publishes": [
+      "LUZ_*",
+      "PRESENCIA_*"
+     ],
+     "devices": [
+      "corriente",
+      "distancia",
+      "exterior",
+      "humedad",
+      "movimiento",
+      "oscuro",
+      "temperatura"
+     ],
+     "data": "Cuánto esperar para dar el cuarto por vacío.",
+     "data_version": 1,
+     "changes": "Ahora, Historial y Presencia tienen su propio lugar en la barra de abajo.",
+     "file": "sensores-1.1.0.vanta",
+     "size": 6476,
+     "sha256": "43478e9fa7922b640500b92c4fb8a87192858194c1f426188fadce9f397df301"
     }
    ],
    "name": "Sensores",
@@ -697,6 +790,41 @@
      "file": "vanta_ai-0.3.0.vanta",
      "size": 31620,
      "sha256": "11d2624a44179476c9e75aa4d18419e9baf3c93116d8a72ab4310fae05ec3fe8"
+    },
+    {
+     "version": "0.3.1",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.11,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "contactos",
+      "luces",
+      "pendientes",
+      "sensores",
+      "temporizadores"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, la personalidad y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Charla, Materiales y Memoria pasan a la barra de abajo.",
+     "file": "vanta_ai-0.3.1.vanta",
+     "size": 31564,
+     "sha256": "d886af0efa4d1b54a886eb612f46a0020cc34003f30a120689d144f80b6b4aec"
     }
    ],
    "name": "VANTA AI",
@@ -749,6 +877,16 @@
     "file": "core-0.10.1.vanta",
     "size": 138960,
     "sha256": "073a72a46bfd1554272a453192e88fedda485e06f0ff05cbd739cb02ed185ea6"
+   },
+   {
+    "version": "0.11.0",
+    "channel": "stable",
+    "date": "2026-12-28",
+    "schema": 3,
+    "changes": "El menú de CORE ya no se asoma dentro de la app. Los módulos ponen sus propias partes abajo. Focos de CozyLife.",
+    "file": "core-0.11.0.vanta",
+    "size": 144535,
+    "sha256": "de81a4a04ae84762cae9fe481e7670f5db4b55b06b8f58546e8a8638aec02339"
    }
   ]
  },
@@ -803,6 +941,16 @@
     "file": "app-0.14.0.apk",
     "size": 317750,
     "sha256": "79344bb5d7f938715b0ec2e66145664f8b9fc677df2d8f2fe21df3430f7e2f1d"
+   },
+   {
+    "code": 18,
+    "version": "0.15.0",
+    "channel": "stable",
+    "date": "2026-12-28",
+    "changes": "Las dos peceras juntas en el inicio, menú lateral y barra a tu gusto, cada módulo con sus botones abajo, widget del clima e icono con adorno de temporada. Ya no dice que se desconectó por cualquier tropiezo del WiFi.",
+    "file": "app-0.15.0.apk",
+    "size": 520793,
+    "sha256": "fc12b58f015ba79407e9bd4856d95345360244803c6ae57b016fc76971632f76"
    }
   ]
  }
