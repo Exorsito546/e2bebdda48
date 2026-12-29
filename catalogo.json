@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 8,
+ "number": 9,
  "modules": [
   {
    "id": "avisos_cuarto",
@@ -793,6 +793,16 @@
     "file": "app-0.13.2.apk",
     "size": 313655,
     "sha256": "a1bfffe521514a8afe27e325bf6057d360720a1db5bced7ce15dd5481c107372"
+   },
+   {
+    "code": 17,
+    "version": "0.14.0",
+    "channel": "stable",
+    "date": "2026-12-28",
+    "changes": "Se actualiza con un solo botón. En Ajustes puedes hacer que se actualice sola.",
+    "file": "app-0.14.0.apk",
+    "size": 317750,
+    "sha256": "79344bb5d7f938715b0ec2e66145664f8b9fc677df2d8f2fe21df3430f7e2f1d"
    }
   ]
  }
