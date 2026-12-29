@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 24,
+ "number": 26,
  "modules": [
   {
    "id": "accesos",
@@ -587,13 +587,52 @@
   },
   {
    "id": "creador",
-   "versions": [],
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "talks": [
+      "rutinas"
+     ],
+     "data": "Las apps que armes y lo que anotes en ellas.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "creador-1.0.0.vanta",
+     "size": 7232,
+     "sha256": "8aa7f9a14d2481662e6ec97c53ec87a10b43e99529d5f1bf5d07a84a268f1c2d"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "talks": [
+      "rutinas"
+     ],
+     "data": "Las apps que armes y lo que anotes en ellas.",
+     "data_version": 1,
+     "changes": "Tu IA ya puede armarte una: «hazme una app para contar vasos de agua, 8 al día, y una lista de compras».",
+     "file": "creador-1.1.0.vanta",
+     "size": 9762,
+     "sha256": "01102c5cb8c0409f6e7311e11b98dbb509f7138a40d1b33debded5e781127c5e"
+    }
+   ],
    "name": "Creador de apps",
-   "summary": "Pide una app y VANTA la arma.",
-   "description": "Le dices a tu IA «hazme una app para contar mis vasos de agua» y te la deja lista para probar. Ya arma apps con textos, contadores, listas y botones que ponen tus modos. Falta el modelo de IA que entienda lo que pides, que llega con Mente.",
+   "summary": "Arma tus propias apps con piezas, sin programar.",
+   "description": "Eliges un nombre, un color y hasta doce piezas: textos, contadores con meta que pueden empezar en cero cada día, listas para ir tachando y botones que ponen tus modos. Trae ejemplos para empezar, como Vasos de agua o La compra. Puedes cambiar una app cuando quieras sin perder lo que ya anotaste. También se la puedes pedir a tu IA: «hazme una app para contar vasos de agua, 8 al día».",
    "category": "Creación",
    "author": "VANTA",
-   "icon": ""
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#7a4fd0'/><rect x='12' y='12' width='18' height='18' rx='5' fill='#ffd166'/><rect x='12' y='34' width='18' height='18' rx='5' fill='#6fd3a3'/><rect x='34' y='34' width='18' height='18' rx='5' fill='#7cc4ff'/><path d='M43 12v18M34 21h18' stroke='#fff' stroke-width='6' stroke-linecap='round'/></svg>\n"
   },
   {
    "id": "cuarto",
@@ -1331,7 +1370,7 @@
    "versions": [],
    "name": "Mente",
    "summary": "Que tus IA piensen de verdad.",
-   "description": "Un modelo de inteligencia para Martes, Helios, Iris, Atenea y Argos: que entiendan cualquier frase y platiquen de lo que sea, con la misma memoria y forma de ser. Ya está hecha la parte que revisa lo que propone el modelo y pide permiso antes de tocar algo delicado. Falta la Raspberry Pi y elegir el modelo.",
+   "description": "Un modelo de inteligencia para Martes, Helios, Iris, Atenea y Argos: que entiendan cualquier frase y platiquen de lo que sea, con la misma memoria y forma de ser. Ya está hecha la parte que revisa lo que propone el modelo y pide permiso antes de tocar algo delicado. También podrás pedirles una app del Creador con tus palabras. Falta la Raspberry Pi y elegir el modelo.",
    "category": "Asistente",
    "author": "VANTA",
    "icon": "",
@@ -2722,6 +2761,51 @@
      "file": "vanta_ai-0.7.2.vanta",
      "size": 65988,
      "sha256": "4c5b55effb2be12a1529d677d47c21b9b0536c6ab26b71a0dd81508d4d35d507"
+    },
+    {
+     "version": "0.8.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "creador",
+      "demo_movimiento",
+      "luces",
+      "nas",
+      "notas",
+      "observatorio",
+      "pendientes",
+      "rutinas",
+      "sensores",
+      "temporizadores",
+      "tiempo",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, lo que Martes te va a preguntar, tus atajos, lo programado, con quién hablas y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Les puedes pedir una app con tus palabras: «hazme una app para contar vasos de agua, 8 al día, y una lista de compras».",
+     "file": "vanta_ai-0.8.0.vanta",
+     "size": 66342,
+     "sha256": "e9b070d556e2c70cbe1dd4039733b6f65753e92fc72a2d3983170c2fb09618cb"
     }
    ],
    "name": "VANTA AI",
