@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 7,
+ "number": 8,
  "modules": [
   {
    "id": "avisos_cuarto",
@@ -783,6 +783,16 @@
     "file": "app-0.13.1.apk",
     "size": 313652,
     "sha256": "8e2483031882384d5f2ad0f494aedd72bb3bbdb4cc4ff37558ce3d7037fcb1a4"
+   },
+   {
+    "code": 16,
+    "version": "0.13.2",
+    "channel": "stable",
+    "date": "2026-12-28",
+    "changes": "Entra a CORE también desde fuera de casa con Tailscale, sin escribir la dirección.",
+    "file": "app-0.13.2.apk",
+    "size": 313655,
+    "sha256": "a1bfffe521514a8afe27e325bf6057d360720a1db5bced7ce15dd5481c107372"
    }
   ]
  }
