@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 10,
+ "number": 11,
  "modules": [
   {
    "id": "avisos_cuarto",
@@ -218,11 +218,38 @@
      "file": "demo_movimiento-1.2.0.vanta",
      "size": 1984,
      "sha256": "ab40d09a5adc51ef7ac117a9e30600f941b1917cc0b31e331d750dcd0f0509ee"
+    },
+    {
+     "version": "2.0.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.8,<1",
+     "requires": {},
+     "events": [
+      "MOTION_DETECTED"
+     ],
+     "publishes": [
+      "DEMO_*"
+     ],
+     "devices": [
+      "luz",
+      "movimiento",
+      "oscuro"
+     ],
+     "talks": [
+      "luces"
+     ],
+     "data": "Sus ajustes y cuántas veces ha visto movimiento.",
+     "data_version": 1,
+     "changes": "Ya trabaja con el módulo Luces: enciende tu escena si estaba apagada, se apaga sola y tiene sus ajustes. Empieza apagado: se enciende en su pantalla.",
+     "file": "demo_movimiento-2.0.0.vanta",
+     "size": 4166,
+     "sha256": "0334406dd0f3cc4e1ff5b6ee92f7602ba7b168f42d6b56b509f6554ebb25aa29"
     }
    ],
    "name": "Luz con movimiento",
-   "summary": "Un destello de luz cuando alguien se mueve.",
-   "description": "Cuando un sensor detecta movimiento, pide un destello a la tira de luz que haya. Sin tira conectada solo lleva la cuenta. Sirve de ejemplo para hacer otros módulos.",
+   "summary": "Las luces se encienden al pasar y se apagan solas.",
+   "description": "Cuando el sensor de movimiento te ve, enciende las luces con la escena que tengas en el módulo Luces y las apaga un rato después. Puede ser solo si está oscuro o solo a ciertas horas. Si apagas las luces a mano, no estorba.",
    "category": "Casa",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#5b4312'/><path d='M36 8L16 36h13l-3 20 22-30H34z' fill='#ffb454'/></svg>"
@@ -363,11 +390,42 @@
      "file": "luces-1.2.0.vanta",
      "size": 8418,
      "sha256": "299c68a8438fc3f810cd5c4e2c829de4583d32e906e7b5d547ce422e7ab13963"
+    },
+    {
+     "version": "1.3.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.12,<1",
+     "requires": {},
+     "events": [
+      "CUARTO_AVISO",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "LUZ_*",
+      "PECERA_*",
+      "POWER_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [],
+     "devices": [
+      "luz"
+     ],
+     "talks": [
+      "sensores"
+     ],
+     "data": "La escena, el brillo y a qué reaccionan.",
+     "data_version": 1,
+     "changes": "Las reacciones son un color por unos segundos y la luz vuelve a como estaba; eliges el color y cuánto dura. Descansan desde las 10 de la noche (se cambia en Ajustes) y los sensores ya no las mueven. La tira tiene su apartado y el foco se agrega paso a paso.",
+     "file": "luces-1.3.0.vanta",
+     "size": 12238,
+     "sha256": "1275bbe0b4475b5e420882a932f9fa90b5a78f91eae616780f4bce229850c175"
     }
    ],
    "name": "Luces",
    "summary": "Tus focos y tiras con escenas que reaccionan a la pecera y a la casa.",
-   "description": "Elige una escena o un color y deja que las luces reaccionen: ola verde cuando comen tus peces, azul profundo cuando se duermen, ámbar con los avisos y rojo suave si se va la corriente. Lo urgente siempre gana a lo decorativo. Maneja focos de CozyLife, tiras con WLED y las tiras de VANTA. Con el módulo Sensores se apagan solas cuando no hay nadie.",
+   "description": "Elige una escena o un color y deja que las luces reaccionen: verde cuando comen tus peces, dorado cuando el cangrejo da monedas, rojo si empieza una batalla. Dura unos segundos y la luz vuelve a como estaba. De noche nada se mueve solo, y los sensores no tocan tus luces a menos que tú lo pidas. Maneja focos de CozyLife, tiras con WLED y las tiras de VANTA.",
    "category": "Casa",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#253a7a'/><path d='M12 44c9-24 14 8 22-10s11-12 18-16' fill='none' stroke='#12b8c9' stroke-width='7' stroke-linecap='round'/><circle cx='14' cy='40' r='5' fill='#ffb454'/><circle cx='33' cy='36' r='5' fill='#ff5a9a'/><circle cx='51' cy='19' r='5' fill='#8fe36b'/></svg>",
@@ -825,6 +883,42 @@
      "file": "vanta_ai-0.3.1.vanta",
      "size": 31564,
      "sha256": "d886af0efa4d1b54a886eb612f46a0020cc34003f30a120689d144f80b6b4aec"
+    },
+    {
+     "version": "0.4.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.11,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "contactos",
+      "luces",
+      "pendientes",
+      "sensores",
+      "temporizadores",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, la personalidad y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "La charla ocupa menos espacio, entiende «foco» y «lámpara», y se le puede escribir desde el inicio de CORE y de la app.",
+     "file": "vanta_ai-0.4.0.vanta",
+     "size": 32165,
+     "sha256": "eaeb0ceca5ee984c0eb9267374bf18edcea672d23ceba12ad24322ea8417b507"
     }
    ],
    "name": "VANTA AI",
@@ -836,14 +930,34 @@
   },
   {
    "id": "vls",
-   "versions": [],
-   "name": "VLS",
-   "summary": "El ecosistema vivo de tus peces.",
-   "description": "Un mundo que continúa viviendo, incluso cuando no lo estás mirando. Dos peceras conectadas, clima, música, juegos y sorpresas.",
+   "versions": [
+    {
+     "version": "0.1.0",
+     "channel": "stable",
+     "date": "2026-12-28",
+     "core": ">=0.12,<1",
+     "requires": {},
+     "events": [
+      "PECERA_*"
+     ],
+     "publishes": [
+      "VLS_*"
+     ],
+     "devices": [],
+     "data": "Tu mundo: peces, monedas, cultivos, hallazgos y diario.",
+     "data_version": 1,
+     "changes": "Primera versión: mina, cultivos, expediciones, robos, batallas, taller y Codex.",
+     "file": "vls-0.1.0.vanta",
+     "size": 27040,
+     "sha256": "90e32d622bc0f5c861163c953c60afda19bdc409ec586afd6575df054553e58e"
+    }
+   ],
+   "name": "Mundo VLS",
+   "summary": "La mina, los cultivos, las expediciones y las batallas de tus peces.",
+   "description": "Un mundo que continúa viviendo, incluso cuando no lo estás mirando. Tus dos peces salen a explorar, siembran, descubren cosas y a veces se topan con alguien. Un cangrejo minero puede quedarse a trabajar, los ladrones intentan llevarse lo del almacén y las batallas se juegan apuntando con el dedo. Nada es obligatorio y nadie se pierde: si no entras, ellos se las arreglan.",
    "category": "Vida virtual",
    "author": "VANTA",
-   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1673b8'/><path d='M9 21q12-7 23 0t23 0v28a6 6 0 0 1-6 6H15a6 6 0 0 1-6-6z' fill='#2fa3e6'/><path d='M43 36c-5-7-15-8-22-2l-7-5v14l7-5c7 6 17 5 22-2z' fill='#ffb454'/><circle cx='35' cy='34' r='2' fill='#0b1d26'/></svg>",
-   "note": "Ya funciona: tus peces viven en las placas y se manejan desde la app, en Inicio › VLS. No hay nada que instalar aquí."
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1673b8'/><path d='M9 21q12-7 23 0t23 0v28a6 6 0 0 1-6 6H15a6 6 0 0 1-6-6z' fill='#2fa3e6'/><path d='M43 36c-5-7-15-8-22-2l-7-5v14l7-5c7 6 17 5 22-2z' fill='#ffb454'/><circle cx='35' cy='34' r='2' fill='#0b1d26'/></svg>\n"
   }
  ],
  "core": {
@@ -887,6 +1001,16 @@
     "file": "core-0.11.0.vanta",
     "size": 144535,
     "sha256": "de81a4a04ae84762cae9fe481e7670f5db4b55b06b8f58546e8a8638aec02339"
+   },
+   {
+    "version": "0.12.0",
+    "channel": "stable",
+    "date": "2026-12-28",
+    "schema": 3,
+    "changes": "Un chat en el inicio para pedirle cosas a VANTA AI (se quita en Ajustes › Pantalla). Los focos se apagan desde la pared sin que VANTA avise ni se los cambie, y se encuentran aunque cambien de dirección.",
+    "file": "core-0.12.0.vanta",
+    "size": 146110,
+    "sha256": "de6862a17ac72596062b1633451671855c68a2f051d4a94ab953658662c1707a"
    }
   ]
  },
@@ -951,6 +1075,16 @@
     "file": "app-0.15.0.apk",
     "size": 520793,
     "sha256": "fc12b58f015ba79407e9bd4856d95345360244803c6ae57b016fc76971632f76"
+   },
+   {
+    "code": 19,
+    "version": "0.16.0",
+    "channel": "stable",
+    "date": "2026-12-28",
+    "changes": "Un chat en el inicio para pedirle cosas a VANTA AI, como «apaga la luz» (se quita en Ajustes). Preparada para Android más nuevos.",
+    "file": "app-0.16.0.apk",
+    "size": 525036,
+    "sha256": "e2d2de1271085111a8acf91a12092f48fd9f1578e3e10cf85c16c4437d3c77a3"
    }
   ]
  }
