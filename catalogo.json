@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 26,
+ "number": 31,
  "modules": [
   {
    "id": "accesos",
@@ -1274,6 +1274,82 @@
      "file": "luces-1.7.0.vanta",
      "size": 18962,
      "sha256": "ccb85b9f70dd27972d6e2c5b04a31b20241f80883d7af448d34c16849a4d3b8b"
+    },
+    {
+     "version": "1.8.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.0,<1",
+     "requires": {},
+     "events": [
+      "CALENDARIO_AVISO",
+      "CUARTO_AVISO",
+      "DESCANSO_AVISO",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "INTERNET_*",
+      "LUZ_*",
+      "NETS_TESTED",
+      "PECERA_*",
+      "PENDIENTE_AVISO",
+      "POWER_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [
+      "LUCES_*"
+     ],
+     "devices": [
+      "luz"
+     ],
+     "talks": [
+      "sensores"
+     ],
+     "data": "La escena, el brillo y a qué reaccionan.",
+     "data_version": 1,
+     "changes": "Si una reacción se repite seguido, su color se queda en vez de ir y venir. Se cambia para todas en Ajustes, o en cada reacción.",
+     "file": "luces-1.8.0.vanta",
+     "size": 19319,
+     "sha256": "d82f1e24a2c099c9d9e03b3ac9847251a55784ec256c75b011325f559c6e4633"
+    },
+    {
+     "version": "1.8.1",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15.0,<1",
+     "requires": {},
+     "events": [
+      "CALENDARIO_AVISO",
+      "CUARTO_AVISO",
+      "DESCANSO_AVISO",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "INTERNET_*",
+      "LUZ_*",
+      "NETS_TESTED",
+      "PECERA_*",
+      "PENDIENTE_AVISO",
+      "POWER_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [
+      "LUCES_*"
+     ],
+     "devices": [
+      "luz"
+     ],
+     "talks": [
+      "sensores"
+     ],
+     "data": "La escena, el brillo y a qué reaccionan.",
+     "data_version": 1,
+     "changes": "Si tu foco se traba, ahora lo dice y te explica cómo arreglarlo.",
+     "file": "luces-1.8.1.vanta",
+     "size": 19344,
+     "sha256": "94a3874adbf297c5751ce8d67aaed2a1c31ea3743bcbcb4ee3fa7df63a0bfa3a"
     }
    ],
    "name": "Luces",
@@ -2806,11 +2882,101 @@
      "file": "vanta_ai-0.8.0.vanta",
      "size": 66342,
      "sha256": "e9b070d556e2c70cbe1dd4039733b6f65753e92fc72a2d3983170c2fb09618cb"
+    },
+    {
+     "version": "0.8.1",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "creador",
+      "demo_movimiento",
+      "luces",
+      "nas",
+      "notas",
+      "observatorio",
+      "pendientes",
+      "rutinas",
+      "sensores",
+      "temporizadores",
+      "tiempo",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, lo que Martes te va a preguntar, tus atajos, lo programado, con quién hablas y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Helios ahora termina siempre sus frases con «capitán».",
+     "file": "vanta_ai-0.8.1.vanta",
+     "size": 66574,
+     "sha256": "c44fca77533f8ef12258ad09324b7ff4b87435980a9d2a4af321267a712ab33a"
+    },
+    {
+     "version": "0.9.0",
+     "channel": "stable",
+     "date": "2026-12-29",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "creador",
+      "demo_movimiento",
+      "luces",
+      "nas",
+      "notas",
+      "observatorio",
+      "pendientes",
+      "rutinas",
+      "sensores",
+      "temporizadores",
+      "tiempo",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, lo que Martes te va a preguntar, tus atajos, lo programado, con quién hablas y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Entienden mucho más: preguntas de peces, electrónica y el mundo, «¿y eso por qué?», cómo te fue, adivinanzas, el número secreto, la hora en otros países y a qué hora sale el sol. Y cada IA tiene muchas más respuestas propias.",
+     "file": "vanta_ai-0.9.0.vanta",
+     "size": 92932,
+     "sha256": "c7e79140154a3ab9e037015c684f24f79f7e449d0217ffba2f0bf07d22a4def0"
     }
    ],
    "name": "VANTA AI",
    "summary": "Cinco IA que te ayudan y platican contigo. Funcionan sin internet.",
-   "description": "Martes, Helios, Iris, Atenea y Argos. Comparten la misma memoria y hacen lo mismo, pero cada quien es distinto: Martes se acuerda de lo que le cuentas y luego te pregunta, Helios da reportes, Iris propone ideas, Atenea compara y Argos se fija en todo. Los llamas por su nombre: «Oye Helios, dame el reporte». Entienden órdenes y preguntas sobre tu casa: luces, contactos, sensores, clima, temporizadores, pendientes, calendario y peces. Hacen varias cosas de una frase, las dejan para después y aprenden tus atajos. Llevan la cuenta de tus materiales y te escriben cuando llegas, nunca de noche. Todavía no llevan un modelo de inteligencia: ese llega con la Raspberry Pi.",
+   "description": "Martes, Helios, Iris, Atenea y Argos. Comparten la misma memoria y hacen lo mismo, pero cada quien es distinto: Martes se acuerda de lo que le cuentas y luego te pregunta, Helios da reportes, Iris propone ideas, Atenea compara y Argos se fija en todo. Los llamas por su nombre: «Oye Helios, dame el reporte». Entienden órdenes y preguntas sobre tu casa: luces, contactos, sensores, clima, temporizadores, pendientes, calendario y peces. Hacen varias cosas de una frase, las dejan para después y aprenden tus atajos. Contestan preguntas de todos los días, juegan adivinanzas y siguen el hilo de la plática. Llevan la cuenta de tus materiales y te escriben cuando llegas, nunca de noche. Todavía no llevan un modelo de inteligencia: ese llega con la Raspberry Pi.",
    "category": "Asistente",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#4a3b6b'/><path d='M14 18h36v24H32l-10 9v-9h-8z' fill='#e9f1f0'/><circle cx='25' cy='30' r='3' fill='#4a3b6b'/><circle cx='39' cy='30' r='3' fill='#4a3b6b'/></svg>"
@@ -3067,6 +3233,16 @@
     "file": "core-0.15.2.vanta",
     "size": 172110,
     "sha256": "36ea36415fe37e1cd1948b92acf58c7905943ed9d5771e585ffd80e9b1b39143"
+   },
+   {
+    "version": "0.15.3",
+    "channel": "stable",
+    "date": "2026-12-29",
+    "schema": 3,
+    "changes": "Si un foco WiFi se traba, CORE lo dice y te explica cómo destrabarlo, y le da más descanso entre intentos.",
+    "file": "core-0.15.3.vanta",
+    "size": 172294,
+    "sha256": "166197b3b2ac06ebe6da7b0cebe286ce89aa0be3f5883f88fc8227f68781ab97"
    }
   ]
  },
