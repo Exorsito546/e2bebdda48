@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 34,
+ "number": 35,
  "modules": [
   {
    "id": "accesos",
@@ -3597,6 +3597,16 @@
     "file": "app-0.20.0.apk",
     "size": 570652,
     "sha256": "58c5b1ad0c3bdd1c86156cd641c279c14e664246852f5afd07243d95bd9a0b45"
+   },
+   {
+    "code": 25,
+    "version": "0.20.1",
+    "channel": "stable",
+    "date": "2026-12-30",
+    "changes": "Las peceras vuelven solas en un par de segundos cuando entras con Tailscale; antes se podían quedar en «Buscando a VANTA…» un buen rato.",
+    "file": "app-0.20.1.apk",
+    "size": 570652,
+    "sha256": "42ffe1080265b927e46ef1cb46c694f77d799295b530c3264054a6e48eb38992"
    }
   ]
  }
