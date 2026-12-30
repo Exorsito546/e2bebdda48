@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 31,
+ "number": 34,
  "modules": [
   {
    "id": "accesos",
@@ -90,12 +90,28 @@
      "file": "arcade-1.0.0.vanta",
      "size": 8835,
      "sha256": "5f7ed0695cab2658fea752b8f6c4bea832f8f877e46e9d76f3daadb850d450e4"
+    },
+    {
+     "version": "2.0.0",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus récords y hasta qué nivel has llegado.",
+     "data_version": 1,
+     "changes": "Nuevo aspecto, siete juegos más y niveles en todos: mapas con paredes, bloques que se mueven, jefes, piedras y premios. Ahora tienen sonido, y puedes seguir desde tu último nivel.",
+     "file": "arcade-2.0.0.vanta",
+     "size": 24359,
+     "sha256": "b7e79207af1bb535f731801d6a730605ae79fc3fc4fef71313f8764a0e0c732e"
     }
    ],
    "name": "Arcade",
-   "summary": "Cinco juegos rápidos bajo el agua.",
-   "description": "Anguila: come y crece sin chocar. Perlas: junta las iguales hasta llegar a la más grande. Memoria: encuentra los pares. Coral: rompe los bloques con la perla. Corriente: nada entre las rocas. Se juegan con el dedo o con el teclado y guardan tu récord.",
-   "category": "Vida virtual",
+   "summary": "Doce juegos rápidos, con niveles que no se acaban.",
+   "description": "Víbora, Rompebloques, Vuela, Caída, Invasores, Brincos, Topos, 2048, Memoria, Minas, Cuatro en línea y Secuencia. Cada uno sube de nivel con mapas y trucos nuevos, y puedes empezar desde el último al que llegaste. Se juegan con el dedo o con el teclado y guardan tu récord.",
+   "category": "Juegos",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#5a3fb0'/><rect x='9' y='21' width='46' height='26' rx='13' fill='#efe8ff'/><path d='M21 28v12M15 34h12' stroke='#5a3fb0' stroke-width='5' stroke-linecap='round'/><circle cx='42' cy='38' r='3.600' fill='#e8574f'/><circle cx='48' cy='30' r='3.600' fill='#2fa3e6'/><path d='M32 21v-8' stroke='#efe8ff' stroke-width='4' stroke-linecap='round'/></svg>\n"
   },
@@ -160,11 +176,27 @@
      "file": "arena-1.0.0.vanta",
      "size": 6064,
      "sha256": "c1f64dfc5713ee063040c04b7895caf71c8e05ba940be23c4c1a79495b6f24cf"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los mundos que guardas y lo que ya descubriste.",
+     "data_version": 1,
+     "changes": "Con sonidos. Nueve materiales nuevos: nieve, sal, metal, chispas, nubes, hormigas, peces, cera y cohetes. Viento, terremoto, tormenta y gravedad al revés. Seis mundos para empezar y 16 descubrimientos.",
+     "file": "arena-1.1.0.vanta",
+     "size": 12688,
+     "sha256": "26ec01683e938e5cd0525ac9536d74cd9102d62fb47ce5166816efa9e6d06447"
     }
    ],
    "name": "Arena",
    "summary": "Arena, agua, fuego, plantas y lava que se mueven de verdad.",
-   "description": "Dibuja con el dedo y mira qué pasa: el agua apaga el fuego, las plantas crecen si beben, la lava se vuelve piedra, el aceite arde. Hay catorce materiales y combinaciones por descubrir. Guarda tus mejores mundos.",
+   "description": "Dibuja con el dedo y mira qué pasa: el agua apaga el fuego, las plantas crecen si beben, la lava se vuelve piedra, el aceite arde. Hay 23 materiales, seres vivos, electricidad y 16 cosas por descubrir. Suena según lo que pasa. Guarda tus mejores mundos.",
    "category": "Juegos",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#5b3f2b'/><path d='M8 50q12-22 24-14t24-6v26H8z' fill='#e9bd6a'/><path d='M8 56V46q14 4 24 0t24 2v8z' fill='#3f9fe0'/><g fill='#e9bd6a'><circle cx='34' cy='11' r='3'/><circle cx='31' cy='19' r='3'/><circle cx='36' cy='26' r='3'/></g></svg>\n"
@@ -1350,6 +1382,44 @@
      "file": "luces-1.8.1.vanta",
      "size": 19344,
      "sha256": "94a3874adbf297c5751ce8d67aaed2a1c31ea3743bcbcb4ee3fa7df63a0bfa3a"
+    },
+    {
+     "version": "1.9.0",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15.0,<1",
+     "requires": {},
+     "events": [
+      "CALENDARIO_AVISO",
+      "CUARTO_AVISO",
+      "DESCANSO_AVISO",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "INTERNET_*",
+      "LUZ_*",
+      "NETS_TESTED",
+      "PECERA_*",
+      "PENDIENTE_AVISO",
+      "POWER_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [
+      "LUCES_*"
+     ],
+     "devices": [
+      "luz"
+     ],
+     "talks": [
+      "sensores"
+     ],
+     "data": "La escena, el brillo y a qué reaccionan.",
+     "data_version": 1,
+     "changes": "Las luces pueden acompañar algunas ocurrencias de las IA durante unos segundos, solo si ya estaban prendidas.",
+     "file": "luces-1.9.0.vanta",
+     "size": 19505,
+     "sha256": "ab443dd2f2833ed6fa845e7ed7b6610e0a025cffb3c6747250d4697ea4bd2731"
     }
    ],
    "name": "Luces",
@@ -1432,11 +1502,30 @@
      "file": "mapa-1.0.0.vanta",
      "size": 9134,
      "sha256": "302e38670228abaca0c5290ffd99b10219fd8eb2da979b8e97b67bc251563ca5"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "talks": [
+      "clima"
+     ],
+     "data": "Tus lugares, dónde dejaste el mapa y los pedazos de mapa que ya viste.",
+     "data_version": 1,
+     "changes": "Ahora sabe dónde estás y reconoce los lugares: toca un punto y te dice qué es, su dirección, horario y teléfono si los tiene. Botón Cerca para encontrar comida, tiendas, farmacias, veterinarias, refacciones y más. Tu ubicación en el teléfono necesita la app 0.20.",
+     "file": "mapa-1.1.0.vanta",
+     "size": 14266,
+     "sha256": "f3c9cd2c8fc6e93fd904fe6059f7fdd38661a3272128f181a5082adfaff2bfad"
     }
    ],
    "name": "Mapa",
-   "summary": "Un mapa del mundo con tus lugares, para buscar y medir.",
-   "description": "Muévete por el mapa, busca una dirección, guarda tus lugares y mide distancias tocando puntos. Tiene modo noche. Lo que ya viste se queda guardado y se ve sin internet. El mapa es de OpenStreetMap: a ellos les llega qué zona miras y lo que buscas, pero no tus lugares guardados.",
+   "summary": "Dónde estás, qué hay cerca y todos tus lugares en un mapa.",
+   "description": "Mira dónde estás, toca cualquier punto para saber qué es y busca lo que hay cerca: comida, tiendas, farmacias, veterinarias y más. También busca direcciones, guarda tus lugares y mide distancias. Tiene modo noche. Tu ubicación solo se usa mientras tienes el mapa abierto y no se guarda. Lo que ya viste se queda guardado y se ve sin internet. El mapa es de OpenStreetMap: a ellos les llega qué zona miras, lo que buscas y los puntos por los que preguntas, incluido el tuyo si activas tu ubicación; tus lugares guardados no.",
    "category": "Herramientas",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#2b7a5b'/><path d='M12 18l13-5 14 5 13-5v33l-13 5-14-5-13 5z' fill='#d7f0dc'/><path d='M25 13v33M39 18v33' stroke='#8cc3a0' stroke-width='3'/><path d='M32 42c-6-7-9-11-9-15a9 9 0 0 1 18 0c0 4-3 8-9 15z' fill='#e8574f'/><circle cx='32' cy='27' r='3.500' fill='#fff'/></svg>\n"
@@ -1571,11 +1660,30 @@
      "file": "observatorio-1.0.0.vanta",
      "size": 10576,
      "sha256": "f13d7a6447ba152b90ae9fd325475d9b0a0caf4e3a8f3f7769aaf3f56bab2fba"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "talks": [
+      "clima"
+     ],
+     "data": "Nada: todo se calcula.",
+     "data_version": 1,
+     "changes": "Ya puedes levantar el teléfono y mirar el cielo a través de él: te dice qué estás viendo, y si buscas algo una flecha te lleva hasta ahí. Para que se mueva con el teléfono necesita la app 0.20.",
+     "file": "observatorio-1.1.0.vanta",
+     "size": 15036,
+     "sha256": "f2440684b9983b61eef86f789f5e044b23e08a6c494ce00d6c652d7075ffca63"
     }
    ],
    "name": "Observatorio",
    "summary": "El cielo de esta noche sobre tu casa: estrellas, planetas y Luna.",
-   "description": "Mira qué hay ahora mismo en tu cielo: constelaciones, planetas y la Luna, calculado para tu lugar de Clima y sin internet. Adelanta o atrasa la hora, toca una estrella para saber cuál es, y revisa la próxima luna llena y las lluvias de estrellas del año.",
+   "description": "Mira qué hay ahora mismo en tu cielo: constelaciones, planetas y la Luna, calculado para tu lugar de Clima y sin internet. Apunta el teléfono hacia arriba para saber qué estás viendo, o elige una estrella o un planeta y sigue la flecha. Adelanta o atrasa la hora, toca una estrella para saber cuál es, y revisa la próxima luna llena y las lluvias de estrellas del año.",
    "category": "Ciencia",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1b2350'/><path d='M15 20l14 8 9-12 11 9-7 14-13-11' fill='none' stroke='#5f74d6' stroke-width='2.500'/><g fill='#fff'><circle cx='15' cy='20' r='3'/><circle cx='29' cy='28' r='4'/><circle cx='38' cy='16' r='3'/><circle cx='49' cy='25' r='4.500' fill='#ffd98a'/><circle cx='42' cy='39' r='3'/></g><path d='M8 54c10-9 38-9 48 0v10H8z' fill='#0b1026'/></svg>\n"
@@ -1731,11 +1839,27 @@
      "file": "radio-1.0.0.vanta",
      "size": 7052,
      "sha256": "bf73415a8ad3b9b91a78ee3223a8bd3a5a4492692d0f18f3c7fc20435d1fc615"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus radios favoritas.",
+     "data_version": 1,
+     "changes": "Ahora siempre va al momento: si se atrasa o se corta, regresa sola a lo que está al aire, y dice qué canción suena. Al abrir Buscar ya salen las más oídas de tu país.",
+     "file": "radio-1.1.0.vanta",
+     "size": 8488,
+     "sha256": "f99fdf4c4474893c32911f4bd6d6852c6fdb3e47e000c58e416cfac8bbb16472"
     }
    ],
    "name": "Radio",
-   "summary": "Miles de radios de todo el mundo, con tus favoritas a la mano.",
-   "description": "Busca una estación por nombre, género o país, ponla con un toque y guarda las que te gusten. Se puede apagar sola después de un rato. Suena en el teléfono o la compu donde la abras. La búsqueda usa Radio Browser, un directorio público: a ellos les llega lo que buscas y a la estación, que alguien la escucha.",
+   "summary": "Miles de radios de todo el mundo, en vivo.",
+   "description": "Radio en vivo por internet: lo mismo que está saliendo al aire en ese momento, con el nombre de la canción cuando la estación lo dice. No usa la antena FM del teléfono, porque Android no se la presta a las apps. Busca una estación por nombre, género o país, ponla con un toque y guarda las que te gusten. Se puede apagar sola después de un rato. Suena en el teléfono o la compu donde la abras. La búsqueda usa Radio Browser, un directorio público: a ellos les llega lo que buscas y a la estación, que alguien la escucha.",
    "category": "Entretenimiento",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#c4502f'/><path d='M18 20L46 9' stroke='#ffe3b8' stroke-width='4' stroke-linecap='round'/><rect x='10' y='20' width='44' height='32' rx='7' fill='#ffe3b8'/><circle cx='24' cy='36' r='9' fill='#7a2f1b'/><circle cx='24' cy='36' r='3.500' fill='#ffe3b8'/><path d='M38 29h11M38 36h11' stroke='#7a2f1b' stroke-width='4' stroke-linecap='round'/><circle cx='47' cy='44' r='3' fill='#7a2f1b'/></svg>\n"
@@ -2450,11 +2574,27 @@
      "file": "universo-1.0.0.vanta",
      "size": 10893,
      "sha256": "a31050f3a9d2a7da7fb185199b2e01d2245327d70034fb6669865fec6c7eefb0"
+    },
+    {
+     "version": "1.1.0",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los planetas que guardas, cuántos has visitado, lo que encuentras y tus misiones.",
+     "data_version": 1,
+     "changes": "Ahora puedes bajar a los planetas, caminar, brincar y encontrar cosas. Hay agujeros negros, púlsares, estaciones y cometas, 14 misiones, y cada planeta tiene su canción. Acerca el mapa con dos dedos y gira los planetas con uno.",
+     "file": "universo-1.1.0.vanta",
+     "size": 21863,
+     "sha256": "eec35516785255b411ff0ca93cf1dbb22721316f5208cf883ee17f71590b62b1"
     }
    ],
    "name": "Universo",
    "summary": "Un universo entero para explorar, siempre con mundos nuevos.",
-   "description": "Viaja entre estrellas, entra a sus sistemas y visita planetas que nadie ha visto: con mares, anillos, tormentas o seres propios. Cada estrella siempre es la misma, así que puedes volver. Ponle nombre a tus planetas favoritos y quédate con ellos. Dicen que hay algunos lugares muy raros.",
+   "description": "Viaja entre estrellas, entra a sus sistemas y visita planetas que nadie ha visto: con mares, anillos, tormentas o seres propios. Cada estrella siempre es la misma, así que puedes volver. Ponle nombre a tus planetas favoritos y quédate con ellos. Baja a caminar, saluda a quien viva ahí, oye su canción y cumple misiones. Dicen que hay algunos lugares muy raros.",
    "category": "Ciencia",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#241447'/><circle cx='32' cy='32' r='14' fill='#ff8f5a'/><path d='M20 27q12 6 25-1M19 35q13 6 26 0' stroke='#d9643a' stroke-width='3' fill='none'/><ellipse cx='32' cy='33' rx='26' ry='8' fill='none' stroke='#f3d6a4' stroke-width='4' transform='rotate(-18 32 33)' stroke-dasharray='58 28 200'/><g fill='#fff'><circle cx='12' cy='14' r='2'/><circle cx='52' cy='12' r='1.500'/><circle cx='50' cy='53' r='2'/></g></svg>\n"
@@ -2972,6 +3112,96 @@
      "file": "vanta_ai-0.9.0.vanta",
      "size": 92932,
      "sha256": "c7e79140154a3ab9e037015c684f24f79f7e449d0217ffba2f0bf07d22a4def0"
+    },
+    {
+     "version": "0.10.0",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "creador",
+      "demo_movimiento",
+      "luces",
+      "nas",
+      "notas",
+      "observatorio",
+      "pendientes",
+      "rutinas",
+      "sensores",
+      "temporizadores",
+      "tiempo",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, lo que Martes te va a preguntar, tus atajos, lo programado, con quién hablas y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Siempre te contestan con voz y texto, a la hora que sea. En la charla hay una bocina para silenciarlas, y en Voz eliges si quieres horas sin voz. Hay más respuestas grabadas, y un par de órdenes de broma: pídeles que activen el modo menea tu chapa.",
+     "file": "vanta_ai-0.10.0.vanta",
+     "size": 97054,
+     "sha256": "6df93a266f906a47901b441d7b13306e7983342b1b9c38c5a7d9dd7b41dbbb20"
+    },
+    {
+     "version": "0.10.1",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "creador",
+      "demo_movimiento",
+      "luces",
+      "nas",
+      "notas",
+      "observatorio",
+      "pendientes",
+      "rutinas",
+      "sensores",
+      "temporizadores",
+      "tiempo",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, lo que Martes te va a preguntar, tus atajos, lo programado, con quién hablas y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Las voces suenan como deben: había frases grabadas que el teléfono no alcanzaba a tocar, y otras de Helios que leía la voz del aparato. Siempre te contestan con voz y texto, a la hora que sea. En la charla hay una bocina para silenciarlas, y en Voz eliges si quieres horas sin voz. Hay más respuestas grabadas, y un par de órdenes de broma: pídeles que activen el modo menea tu chapa.",
+     "file": "vanta_ai-0.10.1.vanta",
+     "size": 97244,
+     "sha256": "13e2c74e08a4fae67106260e2a510d7437416efdde4e108d0c0e4917e4d566b9"
     }
    ],
    "name": "VANTA AI",
@@ -3357,6 +3587,16 @@
     "file": "app-0.19.0.apk",
     "size": 570650,
     "sha256": "ea92dcfadf1bbf1ac4ac62fcf89c06542063ba69d6e9456f1b4757a868c66d16"
+   },
+   {
+    "code": 24,
+    "version": "0.20.0",
+    "channel": "stable",
+    "date": "2026-12-30",
+    "changes": "El Mapa ya puede mostrar dónde estás, y el Observatorio se mueve con el teléfono para buscar estrellas y planetas. La primera vez te pide permiso de ubicación. Actualiza también los módulos en la Tienda.",
+    "file": "app-0.20.0.apk",
+    "size": 570652,
+    "sha256": "58c5b1ad0c3bdd1c86156cd641c279c14e664246852f5afd07243d95bd9a0b45"
    }
   ]
  }
