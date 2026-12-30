@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 35,
+ "number": 39,
  "modules": [
   {
    "id": "accesos",
@@ -3202,6 +3202,186 @@
      "file": "vanta_ai-0.10.1.vanta",
      "size": 97244,
      "sha256": "13e2c74e08a4fae67106260e2a510d7437416efdde4e108d0c0e4917e4d566b9"
+    },
+    {
+     "version": "0.11.0",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "creador",
+      "demo_movimiento",
+      "luces",
+      "nas",
+      "notas",
+      "observatorio",
+      "pendientes",
+      "rutinas",
+      "sensores",
+      "temporizadores",
+      "tiempo",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, lo que Martes te va a preguntar, tus atajos, lo programado, con quién hablas y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Hablan más como ellos mismos: se reescribieron sus respuestas, con más opciones por tema y sin remates forzados. Helios ya no dice «capitán» en cada frase. En el modo menea tu chapa ahora cuentan el ritmo, y a Perú a veces sí lo alcanzan.",
+     "file": "vanta_ai-0.11.0.vanta",
+     "size": 99071,
+     "sha256": "f86858b72821ca5773275eb3dbead05b58680b888c283f79627a23df1a64ad63"
+    },
+    {
+     "version": "0.11.1",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "creador",
+      "demo_movimiento",
+      "luces",
+      "nas",
+      "notas",
+      "observatorio",
+      "pendientes",
+      "rutinas",
+      "sensores",
+      "temporizadores",
+      "tiempo",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, lo que Martes te va a preguntar, tus atajos, lo programado, con quién hablas y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Hablan más como ellos mismos: se reescribieron sus respuestas, con más opciones por tema y sin remates forzados. Helios ya no dice «capitán» en cada frase. En el modo menea tu chapa ahora cuentan el ritmo, y a Perú a veces sí lo alcanzan. Helios te recibe con «Bienvenido a bordo, capitán».",
+     "file": "vanta_ai-0.11.1.vanta",
+     "size": 99089,
+     "sha256": "69b282157dc328d631e9da97eb0a0657de3428f5346050cc5898a12e9bc0c3f3"
+    },
+    {
+     "version": "0.11.2",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "creador",
+      "demo_movimiento",
+      "luces",
+      "nas",
+      "notas",
+      "observatorio",
+      "pendientes",
+      "rutinas",
+      "sensores",
+      "temporizadores",
+      "tiempo",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, lo que Martes te va a preguntar, tus atajos, lo programado, con quién hablas y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Hablan más como ellos mismos: se reescribieron sus respuestas, con más opciones por tema y sin remates forzados. Helios ya no dice «capitán» en cada frase. En el modo menea tu chapa ahora cuentan el ritmo, y a Perú a veces sí lo alcanzan. Helios te recibe con «Bienvenido a bordo, capitán».",
+     "file": "vanta_ai-0.11.2.vanta",
+     "size": 99182,
+     "sha256": "7af0ce9902cffc04df23eaa8df3341d03987cf89eb5a262f9245cdd2ec627ea0"
+    },
+    {
+     "version": "0.11.3",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "creador",
+      "demo_movimiento",
+      "luces",
+      "nas",
+      "notas",
+      "observatorio",
+      "pendientes",
+      "rutinas",
+      "sensores",
+      "temporizadores",
+      "tiempo",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, lo que Martes te va a preguntar, tus atajos, lo programado, con quién hablas y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Hablan más como ellos mismos: se reescribieron sus respuestas, con más opciones por tema y sin remates forzados. Helios ya no dice «capitán» en cada frase. En el modo menea tu chapa ahora cuentan el ritmo, y a Perú a veces sí lo alcanzan. Helios te recibe con «Bienvenido a bordo, capitán». Iris, Atenea y Argos tienen más frases con su propia voz.",
+     "file": "vanta_ai-0.11.3.vanta",
+     "size": 99204,
+     "sha256": "13df7392a44c9ce6c78a06aa21b51e69ba881c718d432fec9c8deff55912a5e5"
     }
    ],
    "name": "VANTA AI",
