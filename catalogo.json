@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 39,
+ "number": 41,
  "modules": [
   {
    "id": "accesos",
@@ -149,6 +149,22 @@
      "file": "archivos-1.0.1.vanta",
      "size": 7403,
      "sha256": "8e81528a50c6dc9eb2d4ef96ca8398c82058ff205d8ab1c04146bb4a03dc4f33"
+    },
+    {
+     "version": "1.0.2",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.13,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los archivos que subas y las notas que escribas.",
+     "data_version": 1,
+     "changes": "Tus canciones de aquí se pueden usar en el baile de VANTA AI. A los otros módulos solo les dice el nombre de las canciones, nada más.",
+     "file": "archivos-1.0.2.vanta",
+     "size": 7583,
+     "sha256": "d473d36b58dd3b3dd6b5f30f2356651912fe221e59768a478209f51b1435b140"
     }
    ],
    "name": "Archivos",
@@ -3382,6 +3398,97 @@
      "file": "vanta_ai-0.11.3.vanta",
      "size": 99204,
      "sha256": "13df7392a44c9ce6c78a06aa21b51e69ba881c718d432fec9c8deff55912a5e5"
+    },
+    {
+     "version": "0.11.4",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "calendario",
+      "clima",
+      "contactos",
+      "creador",
+      "demo_movimiento",
+      "luces",
+      "nas",
+      "notas",
+      "observatorio",
+      "pendientes",
+      "rutinas",
+      "sensores",
+      "temporizadores",
+      "tiempo",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, lo que Martes te va a preguntar, tus atajos, lo programado, con quién hablas y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Hablan más como ellos mismos: se reescribieron sus respuestas, con más opciones por tema y sin remates forzados. Helios ya no dice «capitán» en cada frase. En el modo menea tu chapa ahora cuentan el ritmo (y entre todos, un número cada quien), eliges cuánto dura el baile y a Perú a veces sí lo alcanzan. Helios te recibe con «Bienvenido a bordo, capitán». Iris, Atenea y Argos tienen más frases con su propia voz.",
+     "file": "vanta_ai-0.11.4.vanta",
+     "size": 99866,
+     "sha256": "36ca0c566e9b3f1997408d9bf0ab8c2688a02e6b30845c7bca35282d1f81d8f7"
+    },
+    {
+     "version": "0.11.5",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "archivos",
+      "calendario",
+      "clima",
+      "contactos",
+      "creador",
+      "demo_movimiento",
+      "luces",
+      "nas",
+      "notas",
+      "observatorio",
+      "pendientes",
+      "rutinas",
+      "sensores",
+      "temporizadores",
+      "tiempo",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, lo que Martes te va a preguntar, tus atajos, lo programado, con quién hablas y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "Hablan más como ellos mismos: se reescribieron sus respuestas, con más opciones por tema y sin remates forzados. Helios ya no dice «capitán» en cada frase. En el modo menea tu chapa ahora cuentan el ritmo (y entre todos, un número cada quien), eliges cuánto dura el baile y con qué canción de Archivos, y a Perú a veces sí lo alcanzan. Helios te recibe con «Bienvenido a bordo, capitán». Iris, Atenea y Argos tienen más frases con su propia voz.",
+     "file": "vanta_ai-0.11.5.vanta",
+     "size": 100480,
+     "sha256": "f7e0917ea50cb718e2c05838c98ae34d7ddf4be260588caa27203177ee3fb41e"
     }
    ],
    "name": "VANTA AI",
