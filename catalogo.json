@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 51,
+ "number": 54,
  "modules": [
   {
    "id": "accesos",
@@ -1799,6 +1799,49 @@
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#2b7a5b'/><path d='M12 18l13-5 14 5 13-5v33l-13 5-14-5-13 5z' fill='#d7f0dc'/><path d='M25 13v33M39 18v33' stroke='#8cc3a0' stroke-width='3'/><path d='M32 42c-6-7-9-11-9-15a9 9 0 0 1 18 0c0 4-3 8-9 15z' fill='#e8574f'/><circle cx='32' cy='27' r='3.500' fill='#fff'/></svg>\n"
   },
   {
+   "id": "maquinitas",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-31",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus estrellas, tu mejor costo y tiempo en cada nivel, y las máquinas que guardas. La que estás armando se queda en el aparato donde juegas.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "maquinitas-1.0.0.vanta",
+     "size": 32011,
+     "sha256": "df787e93cae0df4050cd3b8cf989b2ca109961f848a111a8ed810544c26b43b8"
+    },
+    {
+     "version": "1.0.1",
+     "channel": "stable",
+     "date": "2026-12-31",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus estrellas, tu mejor costo y tiempo en cada nivel, y las máquinas que guardas. La que estás armando se queda en el aparato donde juegas.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "maquinitas-1.0.1.vanta",
+     "size": 32011,
+     "sha256": "8006308de9120d2b5e4c49e52d2f3f2da6161aecf85e407bf55ee8f3502fd186"
+    }
+   ],
+   "name": "Maquinitas",
+   "summary": "Arma máquinas con el dedo y ponlas a trabajar.",
+   "description": "Une madera, acero, cuerdas, resortes, pistones, ruedas, motores, globos y hélices para llegar a la bandera, entregar la carga, cuidar un huevo, cruzar un barranco o volar por un aro. Todo pesa, se dobla y se rompe de verdad. Los niveles no se acaban y cada ocho cambia el lugar: dunas, nieve, la Luna, viento o un planeta pesado. Si te atoras, pide una idea. También puedes armar libre y guardar tus máquinas.",
+   "category": "Juegos",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#2b6f8f'/><path d='M0 50h64v-1l0 0v0A15 15 0 0 1 49 64H15A15 15 0 0 1 0 49z' fill='#58a24e'/><path d='M17 40L32 17l15 23z' fill='none' stroke='#e2ae6b' stroke-width='6' stroke-linejoin='round'/><circle cx='17' cy='41' r='10' fill='#20262c'/><circle cx='47' cy='41' r='10' fill='#20262c'/><circle cx='17' cy='41' r='4' fill='#ffb454'/><circle cx='47' cy='41' r='4' fill='#c9d3d8'/><circle cx='32' cy='17' r='4.500' fill='#f4f7f8'/></svg>\n"
+  },
+  {
    "id": "mente",
    "versions": [],
    "name": "Mente",
@@ -1808,6 +1851,33 @@
    "author": "VANTA",
    "icon": "",
    "extends": "vanta_ai"
+  },
+  {
+   "id": "mutantes",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-31",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus criaturas, las muestras que te quedan, lo que has descubierto y hasta qué prueba llegaste.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "mutantes-1.0.0.vanta",
+     "size": 30126,
+     "sha256": "d2bd6cb9da515a676074a9555b67a6d8b496ea7442ffd7c2b17772c97f71728d"
+    }
+   ],
+   "name": "Mutantes",
+   "summary": "Cruza criaturas, mira qué heredan y mándalas a las pruebas.",
+   "description": "Cada criatura lleva dos copias de cada rasgo, una de cada padre: unas se ven y otras se esconden hasta la siguiente generación. Crúzalas, ponle algo a la incubadora para provocar cambios y quédate con las mejores. Luego forma un equipo y pásalo por agua, nieve, brasas, muros, hoyos y cuevas, cambiando de criatura en el momento justo. Hay más de treinta rasgos, especies por descubrir y pruebas que no se acaban.",
+   "category": "Juegos",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#33285a'/><path d='M14 40q-9-3-6-13 6 6 12 5zM50 40q9-3 6-13-6 6-12 5z' fill='#ffb454'/><ellipse cx='32' cy='38' rx='19' ry='16' fill='#6fd3a0'/><path d='M22 53v6M42 53v6' stroke='#3f9a70' stroke-width='6' stroke-linecap='round'/><path d='M25 24q-3-9-8-10M39 24q3-9 8-10' stroke='#3f9a70' stroke-width='3.500' fill='none' stroke-linecap='round'/><circle cx='17' cy='13' r='4' fill='#ff7a6b'/><circle cx='47' cy='13' r='4' fill='#ff7a6b'/><circle cx='32' cy='34' r='8.500' fill='#fff'/><circle cx='34' cy='35' r='4' fill='#1d2433'/><path d='M25 46q7 4 14 0' stroke='#1d2433' stroke-width='2.500' fill='none' stroke-linecap='round'/></svg>\n"
   },
   {
    "id": "nas",
