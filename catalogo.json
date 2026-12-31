@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 46,
+ "number": 47,
  "modules": [
   {
    "id": "accesos",
@@ -288,11 +288,27 @@
      "file": "arena-2.1.0.vanta",
      "size": 54995,
      "sha256": "8e5056aa388a78670716edd6f2ba3449783b2113a20370d60d96e016f4e0b761"
+    },
+    {
+     "version": "2.2.0",
+     "channel": "stable",
+     "date": "2026-12-31",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los mundos que guardas, lo que ya descubriste y los retos que cumpliste. El último mundo se queda en el aparato donde juegas.",
+     "data_version": 1,
+     "changes": "Tuberías que se trazan con el dedo. Turbinas, bombas, baterías, focos, resistencias, interruptores y válvulas ya vienen armados: se ponen con un toque, se giran y se arrastran. Toca uno para ver sus datos; la batería enseña cuánta carga tiene. Un bloque que solo deja pasar líquidos y otro que solo deja pasar gases. El agua pasa por detrás de tubos y cables. En Física: lava eterna, que se fundan o no las cosas, y tubos por delante. Si sales, tu mundo se queda como estaba. Un mundo nuevo, el Acueducto.",
+     "file": "arena-2.2.0.vanta",
+     "size": 66722,
+     "sha256": "d24a62c56377639b5c1e25605fa418ef5aaaf8f85adf516fdb558a15d35856f3"
     }
    ],
    "name": "Arena",
    "summary": "Un mundo de arena con calor, química, electricidad y hasta un reactor.",
-   "description": "Dibuja con el dedo y mira qué pasa. El calor pasa de una cosa a otra: el metal se pone al rojo y se funde, el agua hierve o se congela, el vidrio caliente truena si lo mojas. Lo que no se apoya se cae, lo pesado se hunde, la madera flota, la goma rebota y las vigas largas se vencen. Puedes filtrar agua sucia, mover turbinas con agua o vapor, prender focos y armar un reactor nuclear. Hay 67 materiales, 59 cosas por descubrir y catorce retos. En Física apagas o prendes cada cosa. Guarda tus mejores mundos.",
+   "description": "Dibuja con el dedo y mira qué pasa. El calor pasa de una cosa a otra: el metal se pone al rojo y se funde, el agua hierve o se congela, el vidrio caliente truena si lo mojas. Lo que no se apoya se cae, lo pesado se hunde, la madera flota, la goma rebota y las vigas largas se vencen. Traza tuberías, pon bombas, turbinas, válvulas, baterías y focos con un toque, gíralos y muévelos. Puedes filtrar agua sucia y armar un reactor nuclear. Hay 70 materiales y piezas, 60 cosas por descubrir y catorce retos. En Física apagas o prendes cada cosa. El mundo se queda como lo dejaste y puedes guardar los mejores.",
    "category": "Juegos",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#5b3f2b'/><path d='M8 50q12-22 24-14t24-6v26H8z' fill='#e9bd6a'/><path d='M8 56V46q14 4 24 0t24 2v8z' fill='#3f9fe0'/><g fill='#e9bd6a'><circle cx='34' cy='11' r='3'/><circle cx='31' cy='19' r='3'/><circle cx='36' cy='26' r='3'/></g></svg>\n"
