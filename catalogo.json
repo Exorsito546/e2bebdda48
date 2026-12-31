@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 44,
+ "number": 45,
  "modules": [
   {
    "id": "accesos",
@@ -3985,6 +3985,16 @@
     "file": "core-0.15.4.vanta",
     "size": 173335,
     "sha256": "dc4b71faf47029857fc827e0101ecdb1483a8e4940ade01bb35d22793e6e17de"
+   },
+   {
+    "version": "0.15.5",
+    "channel": "stable",
+    "date": "2026-12-31",
+    "schema": 3,
+    "changes": "Una sorpresa para esta noche.",
+    "file": "core-0.15.5.vanta",
+    "size": 177455,
+    "sha256": "4a7516089e0dc4d87e9a65c11be1d1c06443aee393ea59f2b17d38f54decb1f8"
    }
   ]
  },
@@ -4119,6 +4129,16 @@
     "file": "app-0.20.1.apk",
     "size": 570652,
     "sha256": "42ffe1080265b927e46ef1cb46c694f77d799295b530c3264054a6e48eb38992"
+   },
+   {
+    "code": 26,
+    "version": "0.20.2",
+    "channel": "stable",
+    "date": "2026-12-31",
+    "changes": "Una sorpresa para esta noche.",
+    "file": "app-0.20.2.apk",
+    "size": 578843,
+    "sha256": "c26bf1395ece8b4c24d4838cf50cf93b77192a036bce0274d497bdef36760c96"
    }
   ]
  }
