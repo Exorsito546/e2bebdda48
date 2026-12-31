@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 47,
+ "number": 48,
  "modules": [
   {
    "id": "accesos",
@@ -304,6 +304,22 @@
      "file": "arena-2.2.0.vanta",
      "size": 66722,
      "sha256": "d24a62c56377639b5c1e25605fa418ef5aaaf8f85adf516fdb558a15d35856f3"
+    },
+    {
+     "version": "2.2.1",
+     "channel": "stable",
+     "date": "2026-12-31",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los mundos que guardas, lo que ya descubriste y los retos que cumpliste. El último mundo se queda en el aparato donde juegas.",
+     "data_version": 1,
+     "changes": "En la computadora, las barras de materiales y de opciones se mueven con la rueda del mouse o arrastrándolas.",
+     "file": "arena-2.2.1.vanta",
+     "size": 66916,
+     "sha256": "2a47aabb74e7cd1eee692ea5987ae5485e531b727b0cf27e4c51e78e4cc7483e"
     }
    ],
    "name": "Arena",
