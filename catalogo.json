@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 45,
+ "number": 46,
  "modules": [
   {
    "id": "accesos",
@@ -272,11 +272,27 @@
      "file": "arena-2.0.0.vanta",
      "size": 42705,
      "sha256": "2c09a029eaf655228e59d833e94d7799ad89cd10d18d3db2e9ba5f3659d8dc7e"
+    },
+    {
+     "version": "2.1.0",
+     "channel": "stable",
+     "date": "2026-12-31",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los mundos que guardas, lo que ya descubriste y los retos que cumpliste.",
+     "data_version": 1,
+     "changes": "Mallas, compuertas y filtros de verdad para limpiar agua sucia. Energía: turbinas, cables, focos, baterías, bombas, resistencias e interruptores, con un medidor que lleva las cuentas. Cloro, gas cloro, hidrógeno, oxígeno y agua oxigenada. Un reactor nuclear con uranio y barras de control. La energía ahora se conserva, y en Física puedes apagar esa ley. Tres mundos y tres retos nuevos.",
+     "file": "arena-2.1.0.vanta",
+     "size": 54995,
+     "sha256": "8e5056aa388a78670716edd6f2ba3449783b2113a20370d60d96e016f4e0b761"
     }
    ],
    "name": "Arena",
-   "summary": "Un mundo de arena con calor, química y cosas que pesan, rebotan y se rompen.",
-   "description": "Dibuja con el dedo y mira qué pasa. El calor pasa de una cosa a otra: el metal se pone al rojo y se funde, el agua hierve o se congela, el vidrio caliente truena si lo mojas. Lo que no se apoya se cae, lo pesado se hunde, la madera flota, la goma rebota y las vigas largas se vencen. Hay 45 materiales, reacciones químicas, 47 cosas por descubrir y once retos. En Física apagas o prendes cada cosa. Guarda tus mejores mundos.",
+   "summary": "Un mundo de arena con calor, química, electricidad y hasta un reactor.",
+   "description": "Dibuja con el dedo y mira qué pasa. El calor pasa de una cosa a otra: el metal se pone al rojo y se funde, el agua hierve o se congela, el vidrio caliente truena si lo mojas. Lo que no se apoya se cae, lo pesado se hunde, la madera flota, la goma rebota y las vigas largas se vencen. Puedes filtrar agua sucia, mover turbinas con agua o vapor, prender focos y armar un reactor nuclear. Hay 67 materiales, 59 cosas por descubrir y catorce retos. En Física apagas o prendes cada cosa. Guarda tus mejores mundos.",
    "category": "Juegos",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#5b3f2b'/><path d='M8 50q12-22 24-14t24-6v26H8z' fill='#e9bd6a'/><path d='M8 56V46q14 4 24 0t24 2v8z' fill='#3f9fe0'/><g fill='#e9bd6a'><circle cx='34' cy='11' r='3'/><circle cx='31' cy='19' r='3'/><circle cx='36' cy='26' r='3'/></g></svg>\n"
@@ -3704,6 +3720,52 @@
      "file": "vanta_ai-0.11.5.vanta",
      "size": 100480,
      "sha256": "f7e0917ea50cb718e2c05838c98ae34d7ddf4be260588caa27203177ee3fb41e"
+    },
+    {
+     "version": "0.11.6",
+     "channel": "stable",
+     "date": "2026-12-31",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [
+      "DEVICE_ALLOWED",
+      "PRESENCIA_HAY",
+      "PRESENCIA_NADIE"
+     ],
+     "publishes": [
+      "IA_*"
+     ],
+     "devices": [
+      "distancia",
+      "exterior",
+      "humedad",
+      "pecera",
+      "temperatura"
+     ],
+     "talks": [
+      "archivos",
+      "calendario",
+      "clima",
+      "contactos",
+      "creador",
+      "demo_movimiento",
+      "luces",
+      "nas",
+      "notas",
+      "observatorio",
+      "pendientes",
+      "rutinas",
+      "sensores",
+      "temporizadores",
+      "tiempo",
+      "vls"
+     ],
+     "data": "Tus materiales, lo que le pides recordar, lo que Martes te va a preguntar, tus atajos, lo programado, con quién hablas y los últimos 100 mensajes.",
+     "data_version": 1,
+     "changes": "En «menea tu chapa» y las demás bromas, lo que se ve ahora empieza junto con la voz y no antes. La app también pregunta con quién hablas, para que el inicio diga su nombre.",
+     "file": "vanta_ai-0.11.6.vanta",
+     "size": 100579,
+     "sha256": "80f8b0241a1f8d5af2314ba7100948e2524d4fc652ec4e9467f2c4a21fc0044f"
     }
    ],
    "name": "VANTA AI",
@@ -4139,6 +4201,16 @@
     "file": "app-0.20.2.apk",
     "size": 578843,
     "sha256": "c26bf1395ece8b4c24d4838cf50cf93b77192a036bce0274d497bdef36760c96"
+   },
+   {
+    "code": 27,
+    "version": "0.20.3",
+    "channel": "stable",
+    "date": "2026-12-31",
+    "changes": "La voz ya no se queda callada entre frases: baja todo antes de hablar y habla de corrido. En las bromas, la voz y el efecto empiezan juntos. El inicio dice el nombre de la IA que elegiste, aunque la cambies en otra pantalla.",
+    "file": "app-0.20.3.apk",
+    "size": 582940,
+    "sha256": "a2f075f2845ae59dee1a080e8a049150e34684b99958e18c661eb61c00ee9dce"
    }
   ]
  }
