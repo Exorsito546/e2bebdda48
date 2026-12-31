@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 42,
+ "number": 44,
  "modules": [
   {
    "id": "accesos",
@@ -122,6 +122,22 @@
      "file": "arcade-3.0.0.vanta",
      "size": 37393,
      "sha256": "2a60880e7c701a01df1b20eeb9b182faf76360b4daa80fa80aec82f5c1d19528"
+    },
+    {
+     "version": "3.0.1",
+     "channel": "stable",
+     "date": "2026-12-31",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus récords, hasta qué nivel has llegado, tus monedas y tu reto del día.",
+     "data_version": 1,
+     "changes": "Sonidos nuevos: ahora suenan a madera, cuerdas y aire, no a videojuego viejo.",
+     "file": "arcade-3.0.1.vanta",
+     "size": 39143,
+     "sha256": "5266e7381a732b6fbf7f1f3157e99484849c741855b5f01e2b27265181dbe4b7"
     }
    ],
    "name": "Arcade",
@@ -240,11 +256,27 @@
      "file": "arena-1.2.0.vanta",
      "size": 15813,
      "sha256": "0d3b8508f350e010dff2cfcb70123b9821a347c5e3550f427ef622ca050a8fed"
+    },
+    {
+     "version": "2.0.0",
+     "channel": "stable",
+     "date": "2026-12-31",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los mundos que guardas, lo que ya descubriste y los retos que cumpliste.",
+     "data_version": 1,
+     "changes": "Física de verdad: frío y calor que se transmiten, reacciones químicas, peso, presión, cosas elásticas y cosas que se quiebran. Catorce materiales nuevos, una mano para agarrar y lanzar, cinco retos más y vista de calor. El giroscopio viene apagado; en Física decides qué se usa. Y los sonidos ahora suenan a agua, piedra, vidrio y trueno, no a videojuego viejo.",
+     "file": "arena-2.0.0.vanta",
+     "size": 42705,
+     "sha256": "2c09a029eaf655228e59d833e94d7799ad89cd10d18d3db2e9ba5f3659d8dc7e"
     }
    ],
    "name": "Arena",
-   "summary": "Arena, agua, fuego, plantas y lava que se mueven de verdad.",
-   "description": "Dibuja con el dedo y mira qué pasa: el agua apaga el fuego, las plantas crecen si beben, la lava se vuelve piedra, el aceite arde. Hay 30 materiales, seres vivos, electricidad, 23 cosas por descubrir y seis retos con meta. Suena según lo que pasa. Guarda tus mejores mundos.",
+   "summary": "Un mundo de arena con calor, química y cosas que pesan, rebotan y se rompen.",
+   "description": "Dibuja con el dedo y mira qué pasa. El calor pasa de una cosa a otra: el metal se pone al rojo y se funde, el agua hierve o se congela, el vidrio caliente truena si lo mojas. Lo que no se apoya se cae, lo pesado se hunde, la madera flota, la goma rebota y las vigas largas se vencen. Hay 45 materiales, reacciones químicas, 47 cosas por descubrir y once retos. En Física apagas o prendes cada cosa. Guarda tus mejores mundos.",
    "category": "Juegos",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#5b3f2b'/><path d='M8 50q12-22 24-14t24-6v26H8z' fill='#e9bd6a'/><path d='M8 56V46q14 4 24 0t24 2v8z' fill='#3f9fe0'/><g fill='#e9bd6a'><circle cx='34' cy='11' r='3'/><circle cx='31' cy='19' r='3'/><circle cx='36' cy='26' r='3'/></g></svg>\n"
@@ -951,6 +983,22 @@
      "file": "duelo-1.0.0.vanta",
      "size": 9917,
      "sha256": "a90663effc088fe04c5f1850e25217bdcbb5dfb4cccfa9157c279fb50ce57171"
+    },
+    {
+     "version": "1.0.1",
+     "channel": "stable",
+     "date": "2026-12-31",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los nombres de los dos y cuántas ha ganado cada quien.",
+     "data_version": 1,
+     "changes": "Sonidos nuevos: ahora suenan a madera, cuerdas y aire, no a videojuego viejo.",
+     "file": "duelo-1.0.1.vanta",
+     "size": 11782,
+     "sha256": "d9f82cf8ce44324e95e8edeba59b4ecda13135ed4ae6498e4ea804bbe389d464"
     }
    ],
    "name": "Duelo",
@@ -1522,6 +1570,44 @@
      "file": "luces-1.9.0.vanta",
      "size": 19505,
      "sha256": "ab443dd2f2833ed6fa845e7ed7b6610e0a025cffb3c6747250d4697ea4bd2731"
+    },
+    {
+     "version": "1.9.1",
+     "channel": "stable",
+     "date": "2026-12-31",
+     "core": ">=0.15.0,<1",
+     "requires": {},
+     "events": [
+      "CALENDARIO_AVISO",
+      "CUARTO_AVISO",
+      "DESCANSO_AVISO",
+      "DEVICE_CONNECTED",
+      "DEVICE_DISCONNECTED",
+      "INTERNET_*",
+      "LUZ_*",
+      "NETS_TESTED",
+      "PECERA_*",
+      "PENDIENTE_AVISO",
+      "POWER_*",
+      "PRESENCIA_*",
+      "TEMPORIZADOR_LISTO",
+      "VLS_*"
+     ],
+     "publishes": [
+      "LUCES_*"
+     ],
+     "devices": [
+      "luz"
+     ],
+     "talks": [
+      "sensores"
+     ],
+     "data": "La escena, el brillo y a qué reaccionan.",
+     "data_version": 1,
+     "changes": "Avisa si a tu foco le llega poca señal de WiFi.",
+     "file": "luces-1.9.1.vanta",
+     "size": 19517,
+     "sha256": "befd9b8dcf693ee6d94a64ae312548b5fea719e4c4b67a17561c4711a5f36614"
     }
    ],
    "name": "Luces",
@@ -2719,6 +2805,22 @@
      "file": "universo-1.1.0.vanta",
      "size": 21863,
      "sha256": "eec35516785255b411ff0ca93cf1dbb22721316f5208cf883ee17f71590b62b1"
+    },
+    {
+     "version": "1.1.1",
+     "channel": "stable",
+     "date": "2026-12-31",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los planetas que guardas, cuántos has visitado, lo que encuentras y tus misiones.",
+     "data_version": 1,
+     "changes": "Sonidos nuevos: ahora suenan a madera, cuerdas y aire, no a videojuego viejo.",
+     "file": "universo-1.1.1.vanta",
+     "size": 23632,
+     "sha256": "421ec88af7c3ee33f88ed2a29f8d832af724045d8a43ab41a98961ea82770c3e"
     }
    ],
    "name": "Universo",
@@ -3873,6 +3975,16 @@
     "file": "core-0.15.3.vanta",
     "size": 172294,
     "sha256": "166197b3b2ac06ebe6da7b0cebe286ce89aa0be3f5883f88fc8227f68781ab97"
+   },
+   {
+    "version": "0.15.4",
+    "channel": "stable",
+    "date": "2026-12-31",
+    "schema": 3,
+    "changes": "El foco CozyLife aguanta mejor la poca señal: CORE ya no le abre conexiones de más y sabe si está trabado o sin corriente.",
+    "file": "core-0.15.4.vanta",
+    "size": 173335,
+    "sha256": "dc4b71faf47029857fc827e0101ecdb1483a8e4940ade01bb35d22793e6e17de"
    }
   ]
  },
