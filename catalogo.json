@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 48,
+ "number": 50,
  "modules": [
   {
    "id": "accesos",
@@ -320,11 +320,43 @@
      "file": "arena-2.2.1.vanta",
      "size": 66916,
      "sha256": "2a47aabb74e7cd1eee692ea5987ae5485e531b727b0cf27e4c51e78e4cc7483e"
+    },
+    {
+     "version": "2.2.2",
+     "channel": "stable",
+     "date": "2026-12-31",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los mundos que guardas, lo que ya descubriste y los retos que cumpliste. El último mundo se queda en el aparato donde juegas.",
+     "data_version": 1,
+     "changes": "Las baterías y las demás piezas ya se pueden pegar para hacer una enorme: se acomodan solas al lado y cada una se dibuja completa. Al tocar una batería también dice cuánto guardan todas las conectadas. Al borrar una pieza se desintegra completa, ya no queda a pedazos. El botón Regresar vuelve a decir Limpiar en cuanto dibujas algo.",
+     "file": "arena-2.2.2.vanta",
+     "size": 68747,
+     "sha256": "9d80f8c8b468daee9df965c645906801f893b2de274fd9adc7200ffbde00939e"
+    },
+    {
+     "version": "2.3.0",
+     "channel": "stable",
+     "date": "2026-12-31",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los mundos que guardas, lo que ya descubriste y los retos que cumpliste. El último mundo se queda en el aparato donde juegas.",
+     "data_version": 1,
+     "changes": "Las piezas ahora se trazan como una figura: arrastra para darles el tamaño que quieras, y toca una para estirarla de las esquinas o moverla. Si pones una encima de otra igual se hacen una sola, y las baterías toman la forma de todas juntas con un solo contorno y un solo nivel. Las turbinas y bombas más grandes también trabajan más. Al borrar una pieza se desintegra completa. El botón Regresar vuelve a decir Limpiar en cuanto dibujas algo.",
+     "file": "arena-2.3.0.vanta",
+     "size": 73420,
+     "sha256": "e3663a76bea64330343de811e9beeba2830dc61ffc319f17378401666baa34ac"
     }
    ],
    "name": "Arena",
    "summary": "Un mundo de arena con calor, química, electricidad y hasta un reactor.",
-   "description": "Dibuja con el dedo y mira qué pasa. El calor pasa de una cosa a otra: el metal se pone al rojo y se funde, el agua hierve o se congela, el vidrio caliente truena si lo mojas. Lo que no se apoya se cae, lo pesado se hunde, la madera flota, la goma rebota y las vigas largas se vencen. Traza tuberías, pon bombas, turbinas, válvulas, baterías y focos con un toque, gíralos y muévelos. Puedes filtrar agua sucia y armar un reactor nuclear. Hay 70 materiales y piezas, 60 cosas por descubrir y catorce retos. En Física apagas o prendes cada cosa. El mundo se queda como lo dejaste y puedes guardar los mejores.",
+   "description": "Dibuja con el dedo y mira qué pasa. El calor pasa de una cosa a otra: el metal se pone al rojo y se funde, el agua hierve o se congela, el vidrio caliente truena si lo mojas. Lo que no se apoya se cae, lo pesado se hunde, la madera flota, la goma rebota y las vigas largas se vencen. Traza tuberías, pon bombas, turbinas, válvulas, baterías y focos con un toque o trázalos del tamaño que quieras, gíralos y muévelos. Puedes filtrar agua sucia y armar un reactor nuclear. Hay 70 materiales y piezas, 60 cosas por descubrir y catorce retos. En Física apagas o prendes cada cosa. El mundo se queda como lo dejaste y puedes guardar los mejores.",
    "category": "Juegos",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#5b3f2b'/><path d='M8 50q12-22 24-14t24-6v26H8z' fill='#e9bd6a'/><path d='M8 56V46q14 4 24 0t24 2v8z' fill='#3f9fe0'/><g fill='#e9bd6a'><circle cx='34' cy='11' r='3'/><circle cx='31' cy='19' r='3'/><circle cx='36' cy='26' r='3'/></g></svg>\n"
