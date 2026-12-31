@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 41,
+ "number": 42,
  "modules": [
   {
    "id": "accesos",
@@ -106,11 +106,27 @@
      "file": "arcade-2.0.0.vanta",
      "size": 24359,
      "sha256": "b7e79207af1bb535f731801d6a730605ae79fc3fc4fef71313f8764a0e0c732e"
+    },
+    {
+     "version": "3.0.0",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus récords, hasta qué nivel has llegado, tus monedas y tu reto del día.",
+     "data_version": 1,
+     "changes": "Seis juegos nuevos: Burbujas, Asteroides, Corredor, Cajas, Tuberías y Focos. En todos hay rachas que multiplican tus puntos, modos (rápido, al revés, apagones, contrarreloj o una sola vida), medallas y monedas para comprar ayudas o seguir cuando pierdes. Y cada día hay un reto.",
+     "file": "arcade-3.0.0.vanta",
+     "size": 37393,
+     "sha256": "2a60880e7c701a01df1b20eeb9b182faf76360b4daa80fa80aec82f5c1d19528"
     }
    ],
    "name": "Arcade",
-   "summary": "Doce juegos rápidos, con niveles que no se acaban.",
-   "description": "Víbora, Rompebloques, Vuela, Caída, Invasores, Brincos, Topos, 2048, Memoria, Minas, Cuatro en línea y Secuencia. Cada uno sube de nivel con mapas y trucos nuevos, y puedes empezar desde el último al que llegaste. Se juegan con el dedo o con el teclado y guardan tu récord.",
+   "summary": "Dieciocho juegos con niveles sin fin, reto diario y modos para complicarlos.",
+   "description": "Víbora, Rompebloques, Vuela, Caída, Invasores, Brincos, Topos, 2048, Memoria, Minas, Cuatro en línea, Secuencia, Burbujas, Asteroides, Corredor, Cajas, Tuberías y Focos. Cada uno sube de nivel con mapas y trucos nuevos, y puedes empezar desde el último al que llegaste. Se juegan con el dedo o con el teclado y guardan tu récord.",
    "category": "Juegos",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#5a3fb0'/><rect x='9' y='21' width='46' height='26' rx='13' fill='#efe8ff'/><path d='M21 28v12M15 34h12' stroke='#5a3fb0' stroke-width='5' stroke-linecap='round'/><circle cx='42' cy='38' r='3.600' fill='#e8574f'/><circle cx='48' cy='30' r='3.600' fill='#2fa3e6'/><path d='M32 21v-8' stroke='#efe8ff' stroke-width='4' stroke-linecap='round'/></svg>\n"
@@ -208,11 +224,27 @@
      "file": "arena-1.1.0.vanta",
      "size": 12688,
      "sha256": "26ec01683e938e5cd0525ac9536d74cd9102d62fb47ce5166816efa9e6d06447"
+    },
+    {
+     "version": "1.2.0",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los mundos que guardas, lo que ya descubriste y los retos que cumpliste.",
+     "data_version": 1,
+     "changes": "Siete materiales nuevos: fuente (repite lo que la toca), hoyo, virus, nitro, cemento, abejas y flores. Y retos: apaga un bosque, lleva el agua, lanza cohetes sin fuego, cría un cardumen, cura un virus y haz un jardín, con materiales y tinta contados.",
+     "file": "arena-1.2.0.vanta",
+     "size": 15813,
+     "sha256": "0d3b8508f350e010dff2cfcb70123b9821a347c5e3550f427ef622ca050a8fed"
     }
    ],
    "name": "Arena",
    "summary": "Arena, agua, fuego, plantas y lava que se mueven de verdad.",
-   "description": "Dibuja con el dedo y mira qué pasa: el agua apaga el fuego, las plantas crecen si beben, la lava se vuelve piedra, el aceite arde. Hay 23 materiales, seres vivos, electricidad y 16 cosas por descubrir. Suena según lo que pasa. Guarda tus mejores mundos.",
+   "description": "Dibuja con el dedo y mira qué pasa: el agua apaga el fuego, las plantas crecen si beben, la lava se vuelve piedra, el aceite arde. Hay 30 materiales, seres vivos, electricidad, 23 cosas por descubrir y seis retos con meta. Suena según lo que pasa. Guarda tus mejores mundos.",
    "category": "Juegos",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#5b3f2b'/><path d='M8 50q12-22 24-14t24-6v26H8z' fill='#e9bd6a'/><path d='M8 56V46q14 4 24 0t24 2v8z' fill='#3f9fe0'/><g fill='#e9bd6a'><circle cx='34' cy='11' r='3'/><circle cx='31' cy='19' r='3'/><circle cx='36' cy='26' r='3'/></g></svg>\n"
@@ -902,6 +934,33 @@
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#9c4a5c'/><rect x='15' y='11' width='35' height='42' rx='5' fill='#fff4e6'/><path d='M22 11v42' stroke='#e0a9a9' stroke-width='3'/><circle cx='31' cy='28' r='2.500' fill='#5c2c38'/><circle cx='42' cy='28' r='2.500' fill='#5c2c38'/><path d='M29 36q7.500 8 15 0' fill='none' stroke='#5c2c38' stroke-width='3.500' stroke-linecap='round'/></svg>\n"
   },
   {
+   "id": "duelo",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los nombres de los dos y cuántas ha ganado cada quien.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "duelo-1.0.0.vanta",
+     "size": 9917,
+     "sha256": "a90663effc088fe04c5f1850e25217bdcbb5dfb4cccfa9157c279fb50ce57171"
+    }
+   ],
+   "name": "Duelo",
+   "summary": "Cinco juegos para dos en el mismo teléfono.",
+   "description": "Gato gigante, Reversi, Puntos y cajas, Reflejos y Jalón. Pon el teléfono en medio y jueguen por turnos o al mismo tiempo. Si estás solo, los tres primeros también se juegan contra VANTA. Lleva la cuenta de quién va ganando.",
+   "category": "Juegos",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#22304a'/><path d='M0 15A15 15 0 0 1 15 0h34L15 64A15 15 0 0 1 0 49z' fill='#3f8fe8'/><circle cx='20' cy='24' r='9' fill='#eaf3ff'/><path d='M38 36l14 14M52 36L38 50' stroke='#ff7a6b' stroke-width='6' stroke-linecap='round'/></svg>\n"
+  },
+  {
    "id": "estudio",
    "versions": [
     {
@@ -927,6 +986,33 @@
    "category": "Creación",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#6a2f8a'/><g fill='#a56cc6'><rect x='11' y='11' width='12' height='12' rx='3'/><rect x='26' y='26' width='12' height='12' rx='3'/><rect x='41' y='11' width='12' height='12' rx='3'/><rect x='11' y='41' width='12' height='12' rx='3'/><rect x='41' y='41' width='12' height='12' rx='3'/></g><g fill='#ffd36a'><rect x='11' y='26' width='12' height='12' rx='3'/><rect x='26' y='11' width='12' height='12' rx='3'/><rect x='41' y='26' width='12' height='12' rx='3'/><rect x='26' y='41' width='12' height='12' rx='3'/></g></svg>\n"
+  },
+  {
+   "id": "gastos",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus gastos, con su fecha y su nota, y tu límite del mes.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "gastos-1.0.0.vanta",
+     "size": 5470,
+     "sha256": "cee15ef9787c396c45ce8ee7c493a1ec1a949a6e7964f8dbc76624a06ed42c4c"
+    }
+   ],
+   "name": "Gastos",
+   "summary": "Apunta lo que gastas y mira en qué se va.",
+   "description": "Escribe cuánto y en qué, y listo. Ves lo que llevas en el mes, en qué se va más, cómo vas contra el mes pasado y, si pones un límite, cuánto te queda por día. Todo se queda en tu casa.",
+   "category": "Vida diaria",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#1f6f5c'/><path d='M17 12h30v40l-5-4-5 4-5-4-5 4-5-4-5 4z' fill='#f3f7ee'/><path d='M24 23h16M24 31h16M24 39h9' stroke='#1f6f5c' stroke-width='4' stroke-linecap='round'/></svg>\n"
   },
   {
    "id": "habitos",
@@ -2442,6 +2528,33 @@
    "category": "Herramientas",
    "author": "VANTA",
    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#b8324f'/><rect x='14' y='14' width='36' height='36' rx='9' fill='#fff4ea' transform='rotate(-10 32 32)'/><g fill='#b8324f'><circle cx='23' cy='26' r='3.800'/><circle cx='41' cy='22' r='3.800'/><circle cx='32' cy='32' r='3.800'/><circle cx='23' cy='42' r='3.800'/><circle cx='41' cy='38' r='3.800'/></g></svg>\n"
+  },
+  {
+   "id": "tarjetas",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "channel": "stable",
+     "date": "2026-12-30",
+     "core": ">=0.15,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Tus mazos, sus tarjetas y qué tan bien te sabes cada una.",
+     "data_version": 1,
+     "changes": "Primera versión.",
+     "file": "tarjetas-1.0.0.vanta",
+     "size": 6538,
+     "sha256": "03b026742fdf63a940ddd03ef14e42bb49148022b5a81788d322f6f791349753"
+    }
+   ],
+   "name": "Tarjetas",
+   "summary": "Aprende lo que sea con tarjetas que vuelven justo a tiempo.",
+   "description": "Haz mazos de pregunta y respuesta: inglés, un examen, los pines de tu ESP32. Lo que te sabes vuelve cada vez más tarde y lo que se te olvida vuelve pronto, así estudias pocos minutos al día. Puedes voltearlas, escribir la respuesta o estudiar al revés, y pegar una lista completa de un jalón.",
+   "category": "Vida diaria",
+   "author": "VANTA",
+   "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='#c4553f'/><rect x='21' y='11' width='30' height='38' rx='5' fill='#f0b8a6' transform='rotate(10 36 30)'/><rect x='13' y='15' width='30' height='38' rx='5' fill='#fff4ec'/><path d='M22 28a6 6 0 1 1 8 5.600c-1.500.6-2 1.500-2 3.400' stroke='#c4553f' stroke-width='4' fill='none' stroke-linecap='round'/><circle cx='28' cy='44' r='2.600' fill='#c4553f'/></svg>\n"
   },
   {
    "id": "tele",
