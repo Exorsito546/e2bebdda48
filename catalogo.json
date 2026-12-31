@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 50,
+ "number": 51,
  "modules": [
   {
    "id": "accesos",
@@ -3949,10 +3949,32 @@
      "file": "vls-0.4.0.vanta",
      "size": 38460,
      "sha256": "4ba1782fd71bff0930ac8196ae48c2aeea863fe963e08897ede8db2bde2d17f8"
+    },
+    {
+     "version": "0.5.0",
+     "channel": "stable",
+     "date": "2026-12-31",
+     "core": ">=0.15,<1",
+     "requires": {
+      "pecera": ">=1.2"
+     },
+     "events": [
+      "PECERA_*"
+     ],
+     "publishes": [
+      "VLS_*"
+     ],
+     "devices": [],
+     "data": "Tu mundo: peces, monedas, cultivos, hallazgos y diario.",
+     "data_version": 1,
+     "changes": "Ahora el mar cambia solo: hay corrientes, nubes de plancton, marejadas y noches en que el agua brilla. Pasan vecinos nuevos según el mar, la hora y lo que siembres; puedes saludarlos y tus peces se hacen amigos de ellos. Y lo de tus placas se nota abajo: si les das de comer llegan más vecinos, y si tu cuarto está caliente o frío cambia el mar. Tu mundo se conserva.",
+     "file": "vls-0.5.0.vanta",
+     "size": 45037,
+     "sha256": "166201fcdcc67c3ce40ecf19986735ca53d888b02d858e1d275faa49a5beaf00"
     }
    ],
    "name": "World",
-   "summary": "Lo que hay debajo de la arena: mina, cultivos, expediciones, batallas y ayudantes.",
+   "summary": "Lo que hay debajo de la arena: mina, cultivos, expediciones, batallas, ayudantes y un mar que cambia.",
    "description": "Extra de VLS. Tu pecera continúa debajo de la arena y sigue viviendo aunque no la mires. Tus dos peces salen a explorar, siembran, descubren cosas y a veces se topan con alguien. Un cangrejo minero puede quedarse a trabajar y de vez en cuando llegan ayudantes que hacen lo suyo solos: si los tratas bien, algunos se quedan a vivir. Nada es obligatorio y nadie se pierde.",
    "category": "Vida virtual",
    "author": "VANTA",
@@ -4121,6 +4143,16 @@
     "file": "core-0.15.5.vanta",
     "size": 177455,
     "sha256": "4a7516089e0dc4d87e9a65c11be1d1c06443aee393ea59f2b17d38f54decb1f8"
+   },
+   {
+    "version": "0.16.0",
+    "channel": "stable",
+    "date": "2026-12-31",
+    "schema": 3,
+    "changes": "La Raspberry Pi ya puede dar su propia red WiFi a tus placas y a tu foco, para que sigan con VANTA aunque se caiga el módem: se crea en Ajustes, Red y teléfonos. CORE busca placas y focos en todas las redes donde esté, no solo en una.",
+    "file": "core-0.16.0.vanta",
+    "size": 181484,
+    "sha256": "efaeb7df62e98f624fc4dd3aa3f8514f3dd7e123f91aa5a4d13387fb7de6cf8d"
    }
   ]
  },
