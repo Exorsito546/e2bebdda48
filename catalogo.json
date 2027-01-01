@@ -1,6 +1,6 @@
 {
  "format": 1,
- "number": 54,
+ "number": 55,
  "modules": [
   {
    "id": "accesos",
@@ -352,6 +352,22 @@
      "file": "arena-2.3.0.vanta",
      "size": 73420,
      "sha256": "e3663a76bea64330343de811e9beeba2830dc61ffc319f17378401666baa34ac"
+    },
+    {
+     "version": "2.4.0",
+     "channel": "stable",
+     "date": "2026-12-31",
+     "core": ">=0.15.1,<1",
+     "requires": {},
+     "events": [],
+     "publishes": [],
+     "devices": [],
+     "data": "Los mundos que guardas, lo que ya descubriste y los retos que cumpliste. El último mundo se queda en el aparato donde juegas.",
+     "data_version": 1,
+     "changes": "El vapor ya cruza las turbinas siempre, también si están llenas de energía o si va por una tubería. Las turbinas son de forma libre: trázalas tan largas o tan altas como quieras. Si una gira pero ya está llena, al tocarla te lo dice. En el reto Ingeniero nuclear hay más tinta, porque ahora el vapor se va más rápido.",
+     "file": "arena-2.4.0.vanta",
+     "size": 73858,
+     "sha256": "2fd0eed6359428638ea796288a481d514d90907ae596e17549a328f806f80750"
     }
    ],
    "name": "Arena",
